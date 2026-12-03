@@ -25,6 +25,15 @@ const GROUP_ORDER = ["Lyric & satire", "Religious & devotional", "Didactic & tre
 const FORM_ORDER = ["verse", "prose", "prosimetrum", "mixed"];
 const SEQ = ["#cce3fd", "#9dc8f7", "#6aabf1", "#338ced", "#2370cd", "#1757ac", "#0e3d7e"]; // one-hue ramp
 
+// The 3D map needs WebGL. Without it (switched off, blocked driver, some remote desktops) the
+// same points are drawn as a 2D SVG chart on the x and y axes; `?2d` in the address forces this.
+const HAS_WEBGL = (() => {
+  try { const c = document.createElement("canvas"); return !!(window.WebGLRenderingContext && (c.getContext("webgl") || c.getContext("experimental-webgl"))); }
+  catch (e) { return false; }
+})();
+const FLAT = !HAS_WEBGL || new URLSearchParams(location.search).has("2d");
+const FLAT_LABELS = 60;
+
 const S = {
   meta: null, sections: null, nb: {}, points: {}, detail: {}, // detail: work index -> Map(section id -> {excerpt, url, quality}) | 'loading' | 'error'
   set: null, model: "B", axes: [0, 1, 2], levels: { work: true, section: true, fine: false }, labels: true,
@@ -259,14 +268,16 @@ function buildTraces(P) {
   const add = (name, rows, opts) => {
     if (!rows.length) return;
     const t = {
-      type: "scatter3d", mode: "markers", name, showlegend: false,
-      x: rows.map((r) => r.p[0]), y: rows.map((r) => r.p[1]), z: rows.map((r) => r.p[2]),
+      type: FLAT ? "scatter" : "scatter3d", mode: "markers", name, showlegend: false,
+      x: rows.map((r) => r.p[0]), y: rows.map((r) => r.p[1]),
       customdata: rows.map((r) => r.cd), hovertext: rows.map((r) => r.h), hoverinfo: "text",
       marker: { size: opts.size, color: rows.map((r) => r.c), opacity: opts.opacity, line: opts.line || { width: 0 } },
     };
     if (opts.text) { t.mode = "markers+text"; t.text = rows.map((r) => r.t || ""); t.textposition = "top center";
       t.textfont = { size: 11, color: css("--ink") }; }
     if (opts.symbol) t.marker.symbol = opts.symbol;
+    if (!FLAT) t.z = rows.map((r) => r.p[2]);
+    else t.marker.size = opts.size * 1.4; // SVG markers draw smaller than 3D ones at the same size
     traces.push(t);
   };
   const layers = [[P, false]];
@@ -309,7 +320,8 @@ function buildTraces(P) {
           h: `<b>${esc(workLabel(w))}</b>${tag}<br>${dateStr(w)} · ${esc(w.genre)} · ${esc(periodLabel(w.period))}` });
       });
       add("works-dim" + tag, dim, { size: 7, opacity: 0.35, symbol: proj ? "diamond" : undefined });
-      add("works" + tag, live, { size: proj ? 8 : 9, opacity: 1, text: S.labels, symbol: proj ? "diamond" : undefined,
+      // in 2D, labels of more than FLAT_LABELS works overprint each other (no rotation to separate them)
+      add("works" + tag, live, { size: proj ? 8 : 9, opacity: 1, text: S.labels && (!FLAT || live.length <= FLAT_LABELS), symbol: proj ? "diamond" : undefined,
         line: { width: 1, color: css("--surface") } });
     }
   }
@@ -369,6 +381,16 @@ function layout() {
     backgroundcolor: surf, showbackground: false, showticklabels: isPCA(),
   });
   const rev = `${S.set}/${S.model}`;
+  if (FLAT) {
+    const ax2 = (k) => ({ title: { text: axisTitle(k), font: { size: 11, color: ink2 }, standoff: 6 }, gridcolor: hair,
+      zerolinecolor: css("--axis"), tickfont: { size: 10, color: ink2 }, showticklabels: isPCA(), automargin: true });
+    return {
+      paper_bgcolor: surf, plot_bgcolor: surf, margin: { l: 10, r: 10, t: 10, b: 10 }, uirevision: rev, dragmode: "pan",
+      hovermode: "closest", hoverlabel: { bgcolor: surf, bordercolor: hair, font: { color: ink, size: 12 } },
+      xaxis: ax2(0), yaxis: ax2(1),
+      font: { family: 'system-ui, -apple-system, "Segoe UI", sans-serif', color: ink },
+    };
+  }
   return {
     paper_bgcolor: surf, plot_bgcolor: surf, margin: { l: 0, r: 0, t: 0, b: 0 },
     uirevision: rev, hoverlabel: { bgcolor: surf, bordercolor: hair, font: { color: ink, size: 12 } },
@@ -396,7 +418,8 @@ function renderFoot(P) {
     `${nVis} of ${P.work.idx.length} works${nProj ? ` + ${nProj} projected (◆)` : ""} · ${P.section.idx.length.toLocaleString()} sections · ` +
     `${P.fine.id.length.toLocaleString()} ${P.fine.level}s in this model. ${chrono}` +
     (isPCA() ? `Axis titles marked * carry a human interpretation (see the panel). ` : `UMAP axes have no meaning. `) +
-    `Neighbour lists are computed in the full space (${esc(m.neighbour_space)}), not from the 3D view.`;
+    (FLAT && S.labels && nVis > FLAT_LABELS ? `Work labels appear when ${FLAT_LABELS} works or fewer are shown (narrow the years or filters); hover for names. ` : "") +
+    `Neighbour lists are computed in the full space (${esc(m.neighbour_space)}), not from the ${FLAT ? "2D" : "3D"} view.`;
 }
 
 /* ---------- side panels ---------- */
@@ -842,6 +865,16 @@ function bindSearch() {
 
 /* ---------- init ---------- */
 async function init() {
+  if (FLAT) {
+    $("ax2").closest("label").style.display = "none";
+    const n = $("flatnote");
+    n.innerHTML = HAS_WEBGL
+      ? `2D view (opened with <code>?2d</code>). <a href="${location.pathname}${location.hash}">Switch to the 3D map</a>.`
+      : `This browser has 3D graphics (WebGL) switched off, so the map is shown in 2D: choose the two axes under Axes. ` +
+        `To see it in 3D, turn on hardware acceleration in the browser settings (Chrome and Edge: Settings → System → ` +
+        `"Use graphics acceleration when available") and reload.`;
+    n.hidden = false;
+  }
   [S.meta, S.sections] = await Promise.all([getJSON("data/meta.json"), getJSON("data/sections.json")]);
   S.set = S.meta.default_set;
   [S.dateFrom, S.dateTo] = dateBounds();

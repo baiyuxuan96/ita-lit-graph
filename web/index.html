@@ -6,7 +6,7 @@
 <title>Atlante della Letteratura Italiana</title>
 <meta name="description" content="Interactive 3D map of Italian literature computed from the texts (stylometry and semantic embeddings).">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=23">
+<link rel="stylesheet" href="style.css?v=25">
 <script defer src="https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.35.2/plotly.min.js"></script>
 </head>
 <body>
@@ -98,7 +98,8 @@
 
   <div class="plotwrap">
     <div class="selchip" id="selchip" role="status"><span class="t" id="selchip-t"></span><button type="button" id="selchip-go">Details ↓</button><button type="button" id="selchip-x" aria-label="Clear selection">✕</button></div>
-    <div id="plot" aria-label="3D map"></div>
+    <div class="flatnote" id="flatnote" role="note" hidden></div>
+    <div id="plot" aria-label="Map"></div>
     <div class="plotfoot muted" id="plotfoot"></div>
   </div>
 
@@ -108,6 +109,6 @@
   </aside>
 </main>
 
-<script defer src="app.js?v=23"></script>
+<script defer src="app.js?v=25"></script>
 </body>
 </html>
