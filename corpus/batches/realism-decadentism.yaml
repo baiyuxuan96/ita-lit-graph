@@ -1,0 +1,166 @@
+# Batch 4 of Phase 4: Late Romanticism, Realism, Verismo, Decadentism and Symbolism (c. 1861-1915).
+#
+# Catalogue entries (works) and Wikisource locations (recipes). Research done on
+# 2026-12-02 against it.wikisource: Autore: pages of 85 authors, and the subpage
+# structure, proofreading level and "Anno di pubblicazione" of every candidate
+# (see corpus/acquisition_log.jsonl and docs/PHASE4_BATCH4_REPORT.md).
+#
+# Labels (genre, movement, tradition, variety) are conventional literary-historical
+# categories, used only for colour, filters and evaluation, never as analysis input.
+# Dates: conventional first-publication ranges; where the Wikisource edition is later,
+# the note says so.
+# Rights: every author below died before 1956 (latest: Ada Negri 1945, Deledda 1936,
+# D'Annunzio 1938, Pascarella 1940, Campana 1932), so the works are in the public
+# domain in Italy as of 2026. The Wikisource transcriptions are CC BY-SA 3.0 / GFDL.
+#
+# Proofreading: works whose root page is at 25% (transcribed, not proofread) carry
+# the flag `unproofread`.
+#
+# Pirandello's novels (L'esclusa 1901, Il fu Mattia Pascal 1904) are left to batch 5
+# (early 20th century) with the other authors whose work mostly falls after 1900.
+
+batch:
+  id: realism-decadentism
+  order: 4
+  period: realism
+  title: "Realism, Verismo, Decadentism and Symbolism (c. 1861-1915)"
+  researched: 2026-12-02
+  state: complete
+  exclude:
+    - "(^|/)Errori\\b.*"
+    - "(^|/)Errata\\b.*"
+    - "(^|/)Correzioni\\b.*"
+    - "(^|/)Annotazioni\\b.*"
+    - "(^|/)Indic[ei]\\b.*"
+    - "(^|/)Interlocutori$"
+    - "(^|/)Personaggi$"
+    - "(^|/)Le persone della tragedia$"
+    - "(^|/)Note\\b.*"
+    - "(^|/)Nota\\b.*"
+    - "(^|/)Notizia\\b.*"
+    - "(^|/)Nota bibliografica$"
+    - "(^|/)Sommario\\b.*"
+    - "(^|/)Copertina$"
+
+works:
+  # --- Verse: Carducci, Pascoli, D'Annunzio ------------------------------------
+  - {id: carducci-odi-barbare, author: Giosuè Carducci, title: "Odi barbare", date: {from: 1877, to: 1889, note: "first collection 1877; Wikisource text from the collected Poesie"}, genre: lyric verse, movement: Classicism (Carducci), tradition: classical metres, form: verse, variety: literary Italian, region: Tuscany, period: realism, flags: [selection], status_note: "The 'Versioni' (translations) are excluded."}
+  - {id: carducci-rime-nuove, author: Giosuè Carducci, title: "Rime nuove", date: {from: 1861, to: 1887, note: "printed 1887; Wikisource header 1906"}, genre: lyric verse, movement: Classicism (Carducci), tradition: lyric collection, form: verse, variety: literary Italian, region: Tuscany, period: realism}
+  - {id: pascoli-myricae, author: Giovanni Pascoli, title: "Myricae", date: {from: 1891, to: 1903, note: "first edition 1891"}, genre: lyric verse, movement: Symbolism, tradition: lyric collection, form: verse, variety: literary Italian, region: Romagna, period: decadentism}
+  - {id: pascoli-castelvecchio, author: Giovanni Pascoli, title: "Canti di Castelvecchio", date: {from: 1903, to: 1907, note: "first edition 1903; Wikisource header 1907"}, genre: lyric verse, movement: Symbolism, tradition: lyric collection, form: verse, variety: literary Italian, region: "Romagna, Tuscany", period: decadentism, status_note: "The page of 'Il compagno dei taglialegna' shows the scan pages of 'L''uccellino del freddo' at source (checked 2026-12-02); the repeat is dropped at extraction, so that poem is missing."}
+  - {id: dannunzio-alcyone, author: Gabriele D'Annunzio, title: "Alcyone", date: {from: 1903, to: 1903, note: "printed 1903"}, genre: lyric verse, movement: Decadentism, tradition: lyric collection, form: verse, variety: literary Italian, region: "Abruzzo, Tuscany", period: decadentism}
+  - {id: dannunzio-paradisiaco, author: Gabriele D'Annunzio, title: "Poema paradisiaco", date: {from: 1892, to: 1893, note: "Wikisource header 1892"}, genre: lyric verse, movement: Decadentism, tradition: lyric collection, form: verse, variety: literary Italian, region: Abruzzo, period: decadentism}
+  - {id: negri-fatalita, author: Ada Negri, title: "Fatalità", date: {from: 1892, to: 1895, note: "first edition 1892; Wikisource edition 1895"}, genre: lyric verse, movement: Late Romanticism, tradition: social lyric, form: verse, variety: literary Italian, region: Lombardy, period: realism, flags: [woman_author]}
+  - {id: campana-canti-orfici, author: Dino Campana, title: "Canti orfici", date: {from: 1914, to: 1914, note: "printed 1914 (Marradi, Ravagli)"}, genre: lyric verse, movement: Symbolism, tradition: prose poem and lyric, form: mixed, variety: literary Italian, region: "Tuscany, Romagna", period: decadentism}
+  # --- Verse: Scapigliatura, late Romanticism, dialect -------------------------
+  - {id: aboito-libro-versi, author: Arrigo Boito, title: "Il libro dei versi", date: {from: 1862, to: 1877, note: "poems 1862-67, collected 1877; Wikisource edition 1902"}, genre: lyric verse, movement: Scapigliatura, tradition: lyric collection, form: verse, variety: literary Italian, region: Lombardy, period: realism}
+  - {id: praga-penombre, author: Emilio Praga, title: "Penombre", date: {from: 1864, to: 1864, note: "printed 1864"}, genre: lyric verse, movement: Scapigliatura, tradition: lyric collection, form: verse, variety: literary Italian, region: Lombardy, period: realism}
+  - {id: stecchetti-postuma, author: Olindo Guerrini (Lorenzo Stecchetti), title: "Postuma", date: {from: 1877, to: 1877, note: "first edition 1877; Wikisource edition 1905"}, genre: lyric verse, movement: Verismo, tradition: lyric collection, form: verse, variety: literary Italian, region: Romagna, period: realism, flags: [unproofread]}
+  - {id: rapisardi-lucifero, author: Mario Rapisardi, title: "Lucifero", date: {from: 1877, to: 1877, note: "printed 1877"}, genre: narrative verse, movement: Late Romanticism, tradition: philosophical poem, form: verse, variety: literary Italian, region: Sicily, period: realism}
+  - {id: graf-danaidi, author: Arturo Graf, title: "Le Danaidi", date: {from: 1897, to: 1903, note: "Wikisource edition 1903"}, genre: lyric verse, movement: Decadentism, tradition: lyric collection, form: verse, variety: literary Italian, region: Piedmont, period: decadentism}
+  - {id: lara-versi, author: Contessa Lara (Evelina Cattermole), title: "Versi", date: {from: 1883, to: 1883, note: "printed 1883"}, genre: lyric verse, movement: Late Romanticism, tradition: love lyric, form: verse, variety: literary Italian, region: Tuscany, period: realism, flags: [woman_author]}
+  - {id: aganoor-leggenda-eterna, author: Vittoria Aganoor, title: "Leggenda eterna", date: {from: 1900, to: 1903, note: "first edition 1900; Wikisource edition 1903"}, genre: lyric verse, movement: Late Romanticism, tradition: love lyric, form: verse, variety: literary Italian, region: Veneto, period: decadentism, flags: [woman_author]}
+  - {id: pascarella-sonetti, author: Cesare Pascarella, title: "Sonetti (with Villa Gloria)", date: {from: 1881, to: 1906, note: "sonnets of the 1880s; Wikisource edition 1906"}, genre: satirical verse, movement: Verismo, tradition: dialect sonnet, form: verse, variety: Roman (romanesco), region: Lazio (Rome), period: realism, flags: [dialect]}
+  - {id: pascarella-scoperta, author: Cesare Pascarella, title: "La scoperta de l'America", date: {from: 1894, to: 1894, note: "printed 1894"}, genre: satirical verse, movement: Verismo, tradition: dialect sonnet cycle, form: verse, variety: Roman (romanesco), region: Lazio (Rome), period: realism, flags: [dialect]}
+  # --- Verismo -----------------------------------------------------------------
+  - {id: verga-capinera, author: Giovanni Verga, title: "Storia di una capinera", date: {from: 1871, to: 1871, note: "printed 1871; Wikisource edition 1894"}, genre: narrative prose, movement: Late Romanticism, tradition: epistolary novel, form: prose, variety: literary Italian, region: Sicily, period: realism}
+  - {id: verga-vita-dei-campi, author: Giovanni Verga, title: "Vita dei campi", date: {from: 1880, to: 1881, note: "first edition 1880; Wikisource edition 1881"}, genre: narrative prose, movement: Verismo, tradition: novella, form: prose, variety: literary Italian, region: Sicily, period: realism}
+  - {id: verga-malavoglia, author: Giovanni Verga, title: "I Malavoglia", date: {from: 1881, to: 1881, note: "printed 1881"}, genre: narrative prose, movement: Verismo, tradition: novel, form: prose, variety: literary Italian, region: Sicily, period: realism}
+  - {id: verga-novelle-rusticane, author: Giovanni Verga, title: "Novelle rusticane", date: {from: 1883, to: 1883, note: "printed 1883"}, genre: narrative prose, movement: Verismo, tradition: novella, form: prose, variety: literary Italian, region: Sicily, period: realism}
+  - {id: verga-cavalleria, author: Giovanni Verga, title: "Cavalleria rusticana (dramma)", date: {from: 1884, to: 1884, note: "staged 1884; Wikisource text from Teatro, 1912"}, genre: theatre, movement: Verismo, tradition: prose drama, form: prose, variety: literary Italian, region: Sicily, period: realism}
+  - {id: verga-mastro-don-gesualdo, author: Giovanni Verga, title: "Mastro-don Gesualdo", date: {from: 1889, to: 1889, note: "printed 1889; Wikisource edition 1890"}, genre: narrative prose, movement: Verismo, tradition: novel, form: prose, variety: literary Italian, region: Sicily, period: realism}
+  - {id: capuana-giacinta, author: Luigi Capuana, title: "Giacinta", date: {from: 1879, to: 1879, note: "printed 1879"}, genre: narrative prose, movement: Verismo, tradition: novel, form: prose, variety: literary Italian, region: Sicily, period: realism}
+  - {id: capuana-roccaverdina, author: Luigi Capuana, title: "Il marchese di Roccaverdina", date: {from: 1901, to: 1901, note: "printed 1901"}, genre: narrative prose, movement: Verismo, tradition: novel, form: prose, variety: literary Italian, region: Sicily, period: realism}
+  - {id: deroberto-vicere, author: Federico De Roberto, title: "I Viceré", date: {from: 1894, to: 1894, note: "printed 1894"}, genre: narrative prose, movement: Verismo, tradition: novel, form: prose, variety: literary Italian, region: Sicily, period: realism}
+  - {id: serao-fantasia, author: Matilde Serao, title: "Fantasia", date: {from: 1883, to: 1883, note: "printed 1883; Wikisource edition 1892"}, genre: narrative prose, movement: Verismo, tradition: novel, form: prose, variety: literary Italian, region: Campania (Naples), period: realism, flags: [woman_author]}
+  - {id: serao-ventre-napoli, author: Matilde Serao, title: "Il ventre di Napoli", date: {from: 1884, to: 1884, note: "printed 1884"}, genre: journalism, movement: Verismo, tradition: reportage, form: prose, variety: literary Italian, region: Campania (Naples), period: realism, flags: [woman_author]}
+  - {id: serao-paese-cuccagna, author: Matilde Serao, title: "Il paese di cuccagna", date: {from: 1891, to: 1891, note: "printed 1891"}, genre: narrative prose, movement: Verismo, form: prose, period: realism, flags: [woman_author], status: excluded_source, status_note: "Not on it.wikisource (checked 2026-12-02); Serao is represented by Fantasia and Il ventre di Napoli."}
+  # --- Late Romanticism, Scapigliatura and realist prose -----------------------
+  - {id: tarchetti-fosca, author: Iginio Ugo Tarchetti, title: "Fosca", date: {from: 1869, to: 1869, note: "printed 1869; Wikisource edition 1874"}, genre: narrative prose, movement: Scapigliatura, tradition: novel, form: prose, variety: literary Italian, region: "Piedmont, Lombardy", period: realism}
+  - {id: cboito-senso, author: Camillo Boito, title: "Senso. Nuove storielle vane", date: {from: 1883, to: 1883, note: "printed 1883"}, genre: narrative prose, movement: Scapigliatura, tradition: novella, form: prose, variety: literary Italian, region: "Veneto, Lombardy", period: realism}
+  - {id: dossi-altrieri, author: Carlo Dossi, title: "L'Altrieri. Nero su bianco", date: {from: 1868, to: 1868, note: "printed 1868"}, genre: narrative prose, movement: Scapigliatura, tradition: autobiographical fiction, form: prose, variety: literary Italian, region: Lombardy, period: realism}
+  - {id: imbriani-orsenigo, author: Vittorio Imbriani, title: "Dio ne scampi dagli Orsenigo", date: {from: 1876, to: 1876, note: "printed 1876"}, genre: narrative prose, movement: Scapigliatura, tradition: novel, form: prose, variety: literary Italian, region: Campania, period: realism}
+  - {id: deamicis-cuore, author: Edmondo De Amicis, title: "Cuore", date: {from: 1886, to: 1886, note: "printed 1886; Wikisource edition 1889"}, genre: narrative prose, movement: Late Romanticism, tradition: children's literature, form: prose, variety: literary Italian, region: "Liguria, Piedmont", period: realism}
+  - {id: collodi-pinocchio, author: Carlo Collodi, title: "Le avventure di Pinocchio", date: {from: 1881, to: 1883, note: "serialised 1881-83; Wikisource edition 1892"}, genre: narrative prose, movement: Late Romanticism, tradition: children's literature, form: prose, variety: literary Italian, region: Tuscany, period: realism}
+  - {id: demarchi-cappello-prete, author: Emilio De Marchi, title: "Il cappello del prete", date: {from: 1888, to: 1888, note: "printed 1888; Wikisource edition 1918"}, genre: narrative prose, movement: Verismo, tradition: novel, form: prose, variety: literary Italian, region: "Lombardy, Campania", period: realism}
+  - {id: neera-teresa, author: Neera (Anna Radius Zuccari), title: "Teresa", date: {from: 1886, to: 1886, note: "first edition 1886; Wikisource edition 1897"}, genre: narrative prose, movement: Verismo, tradition: novel, form: prose, variety: literary Italian, region: Lombardy, period: realism, flags: [woman_author, unproofread]}
+  - {id: colombi-matrimonio, author: Marchesa Colombi (Maria Antonietta Torriani), title: "Un matrimonio in provincia", date: {from: 1885, to: 1885, note: "printed 1885"}, genre: narrative prose, movement: Verismo, tradition: novel, form: prose, variety: literary Italian, region: Piedmont, period: realism, flags: [woman_author]}
+  - {id: sperani-fabbrica, author: Bruno Sperani (Beatrice Speraz), title: "La fabbrica", date: {from: 1894, to: 1894, note: "printed 1894"}, genre: narrative prose, movement: Verismo, tradition: social novel, form: prose, variety: literary Italian, region: Lombardy, period: realism, flags: [woman_author]}
+  - {id: salgari-corsaro-nero, author: Emilio Salgari, title: "Il Corsaro Nero", date: {from: 1898, to: 1898, note: "printed 1898"}, genre: narrative prose, movement: Late Romanticism, tradition: adventure novel, form: prose, variety: literary Italian, region: "Veneto, Piedmont", period: realism}
+  # --- Decadentism and the turn of the century: prose and drama ----------------
+  - {id: fogazzaro-malombra, author: Antonio Fogazzaro, title: "Malombra", date: {from: 1881, to: 1881, note: "printed 1881"}, genre: narrative prose, movement: Decadentism, tradition: novel, form: prose, variety: literary Italian, region: "Veneto, Lombardy", period: decadentism}
+  - {id: fogazzaro-piccolo-mondo, author: Antonio Fogazzaro, title: "Piccolo mondo antico", date: {from: 1895, to: 1895, note: "printed 1895"}, genre: narrative prose, movement: Decadentism, tradition: novel, form: prose, variety: literary Italian, region: "Lombardy, Veneto", period: decadentism}
+  - {id: dannunzio-piacere, author: Gabriele D'Annunzio, title: "Il piacere", date: {from: 1889, to: 1889, note: "printed 1889"}, genre: narrative prose, movement: Decadentism, tradition: novel, form: prose, variety: literary Italian, region: "Abruzzo, Lazio", period: decadentism}
+  - {id: dannunzio-figlia-iorio, author: Gabriele D'Annunzio, title: "La figlia di Iorio", date: {from: 1904, to: 1904, note: "printed 1904"}, genre: theatre, movement: Decadentism, tradition: verse tragedy, form: verse, variety: literary Italian, region: Abruzzo, period: decadentism}
+  - {id: giacosa-partita-scacchi, author: Giuseppe Giacosa, title: "Una partita a scacchi", date: {from: 1873, to: 1873, note: "staged 1873"}, genre: theatre, movement: Late Romanticism, tradition: verse comedy, form: verse, variety: literary Italian, region: Piedmont, period: realism, flags: [unproofread]}
+  - {id: svevo-una-vita, author: Italo Svevo, title: "Una vita", date: {from: 1892, to: 1892, note: "printed 1892; Wikisource edition 1938"}, genre: narrative prose, movement: Decadentism, tradition: novel, form: prose, variety: literary Italian, region: Friuli-Venezia Giulia (Trieste), period: decadentism}
+  - {id: svevo-senilita, author: Italo Svevo, title: "Senilità", date: {from: 1898, to: 1927, note: "printed 1898; Wikisource text from the revised 1927 edition"}, genre: narrative prose, movement: Decadentism, tradition: novel, form: prose, variety: literary Italian, region: Friuli-Venezia Giulia (Trieste), period: decadentism}
+  - {id: deledda-elias-portolu, author: Grazia Deledda, title: "Elias Portolu", date: {from: 1903, to: 1903, note: "printed 1903; Wikisource edition 1920"}, genre: narrative prose, movement: Verismo and Decadentism, tradition: novel, form: prose, variety: literary Italian, region: Sardinia, period: decadentism, flags: [woman_author]}
+  - {id: deledda-canne-vento, author: Grazia Deledda, title: "Canne al vento", date: {from: 1913, to: 1913, note: "printed 1913"}, genre: narrative prose, movement: Verismo and Decadentism, tradition: novel, form: prose, variety: literary Italian, region: Sardinia, period: decadentism, flags: [woman_author]}
+  # --- Memoir, criticism, prose of ideas ---------------------------------------
+  - {id: settembrini-ricordanze, author: Luigi Settembrini, title: "Ricordanze della mia vita", date: {from: 1859, to: 1876, note: "written 1859-76; printed 1879; Wikisource edition 1934"}, genre: autobiography, movement: Risorgimento, tradition: memoir, form: prose, variety: literary Italian, region: Campania (Naples), period: realism}
+  - {id: abba-quarto-volturno, author: Giuseppe Cesare Abba, title: "Da Quarto al Volturno. Noterelle d'uno dei Mille", date: {from: 1880, to: 1891, note: "first version 1880; definitive 1891"}, genre: autobiography, movement: Risorgimento, tradition: memoir, form: prose, variety: literary Italian, region: "Liguria, Sicily", period: realism}
+  - {id: belgioioso-condizione-donne, author: Cristina Trivulzio di Belgioioso, title: "Della presente condizione delle donne e del loro avvenire", date: {from: 1866, to: 1866, note: "Nuova Antologia 1866; Wikisource header gives 1860"}, genre: political prose, movement: Risorgimento, tradition: essay, form: prose, variety: literary Italian, region: Lombardy, period: realism, flags: [woman_author]}
+  - {id: desanctis-storia, author: Francesco De Sanctis, title: "Storia della letteratura italiana", date: {from: 1870, to: 1871, note: "printed 1870-71; Wikisource text from the 1912 edition (Croce)"}, genre: literary criticism, movement: Realism, tradition: literary history, form: prose, variety: literary Italian, region: Campania, period: realism}
+  # --- Catalogued, not acquired ------------------------------------------------
+  - {id: zanella-versi, author: Giacomo Zanella, title: "Versi", date: {from: 1868, to: 1868, note: approx}, genre: lyric verse, movement: Late Romanticism, form: verse, period: realism, status: excluded_source, status_note: "Only the dedication of 'Versi di Giacomo Zanella' is transcribed on it.wikisource (checked 2026-12-02)."}
+  - {id: lombroso-uomo-delinquente, author: Cesare Lombroso, title: "L'uomo delinquente", date: {from: 1876, to: 1876, note: "first edition 1876"}, genre: scientific prose, movement: Positivism, form: prose, period: realism, status: excluded_source, status_note: "Only the introduction and postface are on it.wikisource (checked 2026-12-02)."}
+  - {id: digiacomo-poesie, author: Salvatore Di Giacomo, title: "Poesie", date: {from: 1884, to: 1907, note: approx}, genre: lyric verse, movement: Verismo, form: verse, variety: Neapolitan, period: realism, flags: [dialect], status: excluded_source, status_note: "The Autore: page lists no transcribed texts (checked 2026-12-02)."}
+  - {id: fucini-sonetti, author: Renato Fucini, title: "Cento sonetti in vernacolo pisano", date: {from: 1872, to: 1872, note: approx}, genre: satirical verse, movement: Verismo, form: verse, variety: Pisan, period: realism, flags: [dialect], status: excluded_source, status_note: "The Autore: page lists no transcribed texts (checked 2026-12-02)."}
+
+recipes:
+  carducci-odi-barbare: {mode: tree, root: "Odi barbare", verse_only: true, exclude: ["^Versioni"]}
+  carducci-rime-nuove: {mode: tree, root: "Rime nuove", verse_only: true}
+  pascoli-myricae: {mode: tree, root: "Myricae"}
+  pascoli-castelvecchio: {mode: tree, root: "Canti di Castelvecchio"}
+  dannunzio-alcyone: {mode: tree, root: "Alcyone", verse_only: true}
+  dannunzio-paradisiaco: {mode: tree, root: "Poema paradisiaco", verse_only: true}
+  negri-fatalita: {mode: tree, root: "Fatalità (1895)"}
+  campana-canti-orfici: {mode: tree, root: "Canti Orfici"}
+  aboito-libro-versi: {mode: tree, root: "Il libro dei versi", verse_only: true}
+  praga-penombre: {mode: tree, root: "Penombre", verse_only: true}
+  stecchetti-postuma: {mode: tree, root: "Postuma (1905)", verse_only: true}
+  rapisardi-lucifero: {mode: tree, root: "Lucifero"}
+  graf-danaidi: {mode: tree, root: "Le Danaidi", verse_only: true}
+  lara-versi: {mode: tree, root: "Versi (Cattermole)", verse_only: true}
+  aganoor-leggenda-eterna: {mode: tree, root: "Leggenda eterna"}
+  pascarella-sonetti: {mode: tree, root: "Sonetti (Pascarella)", verse_only: true}
+  pascarella-scoperta: {mode: tree, root: "La scoperta de l'America", verse_only: true}
+  verga-capinera: {mode: tree, root: "Storia di una capinera"}
+  verga-vita-dei-campi: {mode: tree, root: "Vita dei campi (1881)"}
+  verga-malavoglia: {mode: tree, root: "I Malavoglia"}
+  verga-novelle-rusticane: {mode: tree, root: "Novelle rusticane"}
+  verga-cavalleria: {mode: pages, pages: ["Cavalleria rusticana (dramma)"]}
+  verga-mastro-don-gesualdo: {mode: tree, root: "Mastro-don Gesualdo"}
+  capuana-giacinta: {mode: tree, root: "Giacinta", exclude: ["^A Neera$"]}
+  capuana-roccaverdina: {mode: tree, root: "Il Marchese di Roccaverdina"}
+  deroberto-vicere: {mode: tree, root: "I Viceré"}
+  serao-fantasia: {mode: tree, root: "Fantasia (Serao)"}
+  serao-ventre-napoli: {mode: tree, root: "Il ventre di Napoli"}
+  tarchetti-fosca: {mode: tree, root: "Fosca"}
+  cboito-senso: {mode: tree, root: "Senso"}
+  dossi-altrieri: {mode: tree, root: "L'Altrieri"}
+  imbriani-orsenigo: {mode: tree, root: "Dio ne scampi dagli Orsenigo"}
+  deamicis-cuore: {mode: tree, root: "Cuore (1889)"}
+  collodi-pinocchio: {mode: tree, root: "Le avventure di Pinocchio (1892)"}
+  demarchi-cappello-prete: {mode: tree, root: "Il cappello del prete"}
+  neera-teresa: {mode: tree, root: "Teresa"}
+  colombi-matrimonio: {mode: pages, pages: ["Un matrimonio in provincia"]}
+  sperani-fabbrica: {mode: tree, root: "La fabbrica"}
+  salgari-corsaro-nero: {mode: tree, root: "Il Corsaro Nero"}
+  fogazzaro-malombra: {mode: tree, root: "Malombra"}
+  fogazzaro-piccolo-mondo: {mode: tree, root: "Piccolo mondo antico"}
+  dannunzio-piacere: {mode: tree, root: "Il piacere"}
+  # verse drama typed as <dl><dt>speaker</dt><dd>line</dd>: read with dl_verse (without it, verse_only
+  # dropped every line); stage directions are dropped by verse_only as for Alfieri and Manzoni
+  dannunzio-figlia-iorio: {mode: tree, root: "La figlia di Iorio", verse_only: true, dl_verse: true}
+  giacosa-partita-scacchi: {mode: tree, root: "Una partita a scacchi", verse_only: true, dl_verse: true, exclude: ["^Al Conte Federigo Pastoris pittore$"]}
+  svevo-una-vita: {mode: tree, root: "Una vita"}
+  svevo-senilita: {mode: tree, root: "Senilità"}
+  deledda-elias-portolu: {mode: tree, root: "Elias Portolu"}
+  deledda-canne-vento: {mode: tree, root: "Canne al vento"}
+  # the appendices are documents and letters by others; the editor's note and name index are excluded batch-wide
+  settembrini-ricordanze: {mode: tree, root: "Ricordanze della mia vita", exclude: ["^Appendici"]}
+  abba-quarto-volturno: {mode: pages, pages: ["Da Quarto al Volturno"]}
+  belgioioso-condizione-donne: {mode: pages, pages: ["Della presente condizione delle donne e del loro avvenire"]}
+  desanctis-storia: {mode: tree, root: "Storia della letteratura italiana (De Sanctis 1912)"}

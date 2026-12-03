@@ -1,0 +1,335 @@
+{
+ "batch": "baroque-enlightenment",
+ "stats": {
+  "marino-adone": {
+   "sections": 20,
+   "words": 279660
+  },
+  "tassoni-secchia": {
+   "sections": 12,
+   "words": 47787
+  },
+  "lippi-malmantile": {
+   "sections": 12,
+   "words": 51376
+  },
+  "andreini-rime": {
+   "sections": 362,
+   "words": 49631
+  },
+  "marinisti-lirica": {
+   "sections": 52,
+   "words": 10931
+  },
+  "basile-cunto": {
+   "sections": 23,
+   "words": 57991
+  },
+  "campanella-citta-sole": {
+   "sections": 1,
+   "words": 13330
+  },
+  "galilei-saggiatore": {
+   "sections": 53,
+   "words": 78112
+  },
+  "galilei-dialogo": {
+   "sections": 4,
+   "words": 181774
+  },
+  "redi-esperienze": {
+   "sections": 1,
+   "words": 38497
+  },
+  "magalotti-china": {
+   "sections": 1,
+   "words": 12673
+  },
+  "sarpi-concilio": {
+   "sections": 67,
+   "words": 436464
+  },
+  "boccalini-ragguagli": {
+   "sections": 11,
+   "words": 12478
+  },
+  "tarabotti-inferno": {
+   "sections": 4,
+   "words": 25428
+  },
+  "marinella-nobilta": {
+   "sections": 6,
+   "words": 10774
+  },
+  "andreini-lettere": {
+   "sections": 150,
+   "words": 73495
+  },
+  "bartoli-uomo-lettere": {
+   "sections": 40,
+   "words": 68553
+  },
+  "arcadia-lirica": {
+   "sections": 45,
+   "words": 10770
+  },
+  "maratti-rime": {
+   "sections": 38,
+   "words": 3769
+  },
+  "paolini-rime": {
+   "sections": 10,
+   "words": 3303
+  },
+  "frugoni-versi-sciolti": {
+   "sections": 20,
+   "words": 20989
+  },
+  "maffei-merope": {
+   "sections": 5,
+   "words": 14646
+  },
+  "metastasio-didone": {
+   "sections": 3,
+   "words": 8647
+  },
+  "metastasio-olimpiade": {
+   "sections": 4,
+   "words": 9589
+  },
+  "goldoni-locandiera": {
+   "sections": 3,
+   "words": 18889
+  },
+  "goldoni-rusteghi": {
+   "sections": 3,
+   "words": 16730
+  },
+  "goldoni-baruffe": {
+   "sections": 3,
+   "words": 15588
+  },
+  "gozzi-turandot": {
+   "sections": 5,
+   "words": 18002
+  },
+  "alfieri-saul": {
+   "sections": 24,
+   "words": 11821
+  },
+  "alfieri-mirra": {
+   "sections": 5,
+   "words": 10865
+  },
+  "parini-giorno": {
+   "sections": 4,
+   "words": 21860
+  },
+  "parini-odi": {
+   "sections": 25,
+   "words": 13385
+  },
+  "meli-don-chisciotti": {
+   "sections": 13,
+   "words": 56535
+  },
+  "vico-scienza-nuova": {
+   "sections": 80,
+   "words": 134714
+  },
+  "muratori-difetti": {
+   "sections": 20,
+   "words": 67061
+  },
+  "muratori-cristianesimo": {
+   "sections": 29,
+   "words": 96000
+  },
+  "algarotti-newtonianismo": {
+   "sections": 6,
+   "words": 75180
+  },
+  "galiani-moneta": {
+   "sections": 24,
+   "words": 86436
+  },
+  "beccaria-delitti": {
+   "sections": 48,
+   "words": 27144
+  },
+  "verri-tortura": {
+   "sections": 18,
+   "words": 25081
+  },
+  "verri-piacere": {
+   "sections": 14,
+   "words": 20028
+  },
+  "gasparo-gozzi-novellette": {
+   "sections": 88,
+   "words": 65456
+  },
+  "gozzi-memorie": {
+   "sections": 93,
+   "words": 184488
+  },
+  "alfieri-vita": {
+   "sections": 33,
+   "words": 57964
+  }
+ },
+ "flags": {
+  "andreini-rime": [
+   [
+    "Madrigale IX",
+    "short",
+    "39 words"
+   ],
+   [
+    "Madrigale XI",
+    "short",
+    "32 words"
+   ],
+   [
+    "Madrigale XIII",
+    "short",
+    "30 words"
+   ],
+   [
+    "Madrigale XV",
+    "short",
+    "34 words"
+   ],
+   [
+    "Madrigale XXXIII",
+    "short",
+    "34 words"
+   ],
+   [
+    "Madrigale XLVI",
+    "short",
+    "37 words"
+   ],
+   [
+    "Madrigale XLVII",
+    "short",
+    "34 words"
+   ],
+   [
+    "Madrigale XLVIII",
+    "short",
+    "39 words"
+   ],
+   [
+    "Madrigale LII",
+    "short",
+    "34 words"
+   ],
+   [
+    "Madrigale LVI",
+    "short",
+    "36 words"
+   ],
+   [
+    "Madrigale LXX",
+    "short",
+    "37 words"
+   ],
+   [
+    "Madrigale LXXI",
+    "short",
+    "37 words"
+   ],
+   [
+    "Madrigale LXXIV",
+    "short",
+    "29 words"
+   ],
+   [
+    "Madrigale LXXX",
+    "short",
+    "31 words"
+   ],
+   [
+    "Madrigale LXXXVI",
+    "short",
+    "38 words"
+   ],
+   [
+    "Madrigale XCI",
+    "short",
+    "37 words"
+   ],
+   [
+    "Madrigale XCIV",
+    "short",
+    "35 words"
+   ],
+   [
+    "Madrigale XCV",
+    "short",
+    "35 words"
+   ],
+   [
+    "Madrigale CXI",
+    "short",
+    "39 words"
+   ],
+   [
+    "Madrigale CXII",
+    "short",
+    "34 words"
+   ],
+   [
+    "Madrigale CXVIII",
+    "short",
+    "39 words"
+   ],
+   [
+    "Madrigale CXIX",
+    "short",
+    "38 words"
+   ]
+  ],
+  "marinella-nobilta": [
+   [
+    "Delle nobili attioni, & virtù delle donne, le quali quelle de gli huomini di gran lunga superano, come con ragioni, & essempi si prova. Cap. V.",
+    "untranscribed",
+    "103 scan pages not transcribed at source"
+   ]
+  ],
+  "alfieri-saul": [
+   [
+    "Scena VII",
+    "short",
+    "19 words"
+   ]
+  ],
+  "muratori-difetti": [
+   [
+    "Capitolo I",
+    "editorial",
+    "Introduzione.\nGIUSTO è bene, che chi pro"
+   ]
+  ],
+  "muratori-cristianesimo": [
+   [
+    "Decreto di Filippo V",
+    "untranscribed",
+    "42 scan pages not transcribed at source"
+   ],
+   [
+    "Giunta alle missioni del Paraguai",
+    "untranscribed",
+    "15 scan pages not transcribed at source"
+   ]
+  ],
+  "alfieri-vita": [
+   [
+    "Cap. II.",
+    "untranscribed",
+    "13 scan pages not transcribed at source"
+   ]
+  ]
+ }
+}

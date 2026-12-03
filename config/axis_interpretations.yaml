@@ -1,0 +1,423 @@
+# Human interpretation of axes and model descriptions shown in the web atlas.
+#
+# Everything in this file is INTERPRETATION written by people, not computed.
+# The atlas shows it next to (never in place of) the computed statistics for
+# each axis (explained variance, loadings, work-level correlations with
+# covariates, loading stability), which come from reports/validation.json and
+# data/reductions/*/model.json. Status values:
+#   none       no interpretation is offered
+#   descriptive restates what the computed correlates show, nothing more
+#   tentative  an interpretation that goes beyond the numbers; may be wrong
+# Source of the wording: docs/PHASE2_REPORT.md §4.
+
+note: >-
+  Axis labels marked "interpretation" are human readings of computed statistics.
+  The computed statistics are always shown beside them; where they disagree, trust the numbers.
+
+covariate_labels:
+  log_words: length of the work (log words)
+  verse_share: share of verse
+  date_mid: conventional date (manifest)
+  edition_year: year of the source edition
+  probe_religious: religious lexicon
+  probe_love: love lexicon
+  probe_political: political lexicon
+  probe_philosophical: philosophical lexicon
+  probe_mercantile: mercantile lexicon
+  probe_narrative_speech: verbs of speech
+
+descriptions:
+  A:
+    title: "A · Style (all works)"
+    short: Stylometric profile — how texts are written.
+    method: >-
+      455 measured features per passage of at least 300 words (lexical richness, word length,
+      punctuation, repetition, 150 most frequent words, 300 character 3-grams), standardised,
+      block-weighted, and reduced by PCA in which every work weighs the same.
+    warnings:
+      - The first axis is mostly verse versus prose. Use A-verse and A-prose to compare texts within one form.
+      - Axes 2 and 3 depend on punctuation, which is the modern editor's, not the author's.
+      - Only sections of at least 300 words have their own point; shorter poems appear through pooled passages.
+  A-verse:
+    title: "A-verse · Style of verse works"
+    short: Same stylometric method, fitted only on verse passages, with 6 metrical features added.
+    method: >-
+      As Model A, fitted on verse passages only, adding 6 verse features (words and approximate syllables per line,
+      share of lines in the hendecasyllable and settenario ranges, rhyme density).
+    warnings:
+      - Axes of this view carry computed correlations only; no human interpretation is offered.
+      - Syllable counts are an orthographic approximation.
+  A-prose:
+    title: "A-prose · Style of prose works"
+    short: Same stylometric method, fitted only on prose passages.
+    method: As Model A, fitted on prose passages only.
+    warnings:
+      - Axes of this view carry computed correlations only; no human interpretation is offered.
+      - Punctuation features reflect the modern editions.
+  B:
+    title: "B · Meaning (PCA)"
+    short: Semantic content — what texts are about.
+    method: >-
+      Every segment (up to ~600 words, never crossing a section) embedded with multilingual-e5-large
+      on the orthographically normalised text; segment length regressed out; PCA in which every
+      work weighs the same.
+    warnings:
+      - Three axes keep only a small share of the variance (see the axis panel). Neighbour lists use the full embedding and are more reliable than visual distance.
+      - The embedding model is modern and multilingual; texts in strongly non-standard spelling (e.g. Bonvesin, Giacomino, the Hypnerotomachia) may be placed by spelling rather than content.
+  C:
+    title: "C · Meaning (UMAP)"
+    short: Same embeddings as B, arranged to preserve local neighbourhoods.
+    method: >-
+      UMAP (3D, cosine, 30 neighbours, min_dist 0.1, seed 0) of the same length-adjusted e5 segment embeddings as Model B.
+    warnings:
+      - UMAP axes have no meaning, and distances between distant clusters are not interpretable.
+      - Work and section points are averages of segment positions — a visual approximation only.
+      - Fine-grained neighbourhoods change between UMAP seeds; work-level groupings are steadier (numbers on the Method page).
+
+# Interpretations are attached to one model set: an axis of another fit is a
+# different axis, even when it looks similar. Sets without an entry show only
+# computed statistics.
+sets:
+ medieval-v1:
+  A:
+    pc1:
+      status: tentative
+      label: verse ↔ prose
+      text: >-
+        Mostly form. Correlates −0.84 with verse share; loads on word length, long/short words,
+        elision and local repetition. Its correlations with the love, political and narrative
+        lexicons are most likely by-products of form.
+    pc2:
+      status: none
+      text: Loads on punctuation-derived features (sentence length, question and exclamation rates). No literary interpretation is offered.
+    pc3:
+      status: none
+      text: Punctuation-driven, no covariate reaches |ρ| ≥ 0.35. No interpretation is offered.
+  B:
+    pc1:
+      status: tentative
+      label: love lyric ↔ narration of events
+      text: >-
+        Love lexicon +0.75; political −0.63; mercantile −0.63; verbs of speech −0.54; verse share +0.60.
+        A thematic axis from amorous lyric to chronicle and novella, partly entangled with form.
+    pc2:
+      status: tentative
+      label: devotional and doctrinal
+      text: >-
+        Religious (+0.55) and philosophical (+0.54) lexicons. The positive end holds the Fioretti,
+        Caterina, Passavanti, Giamboni and the Convivio.
+    pc3:
+      status: none
+      text: Correlates with date (+0.55) and verbs of speech, but its loadings are unstable across resamples. No interpretation is offered.
+ global-v2:
+  # written 2026-12-02 from reports/validation.json and reports/axes.json (80 works: 33 medieval, 47 Renaissance)
+  A:
+    pc1:
+      status: tentative
+      label: verse ↔ prose
+      text: >-
+        As in the medieval model: verse share −0.86 [−0.88, −0.81], love lexicon −0.63; loads on word length
+        and long words against elision and short words; very stable (bootstrap congruence 0.99). Mostly form.
+    pc2:
+      status: none
+      text: >-
+        Loads on local repetition, exclamation and question rates against sentence length, lexical variety and
+        comma rate, i.e. largely on punctuation, which is the modern editors'. No covariate reaches |ρ| ≥ 0.35.
+        No interpretation is offered.
+    pc3:
+      status: none
+      text: >-
+        Correlates with conventional date (+0.46) and inversely with the year of the source edition (−0.43);
+        period explains 28% of its work-level variance. It loads on vocatives, lexical variety and punctuation
+        rates. Date, period and editorial conventions cannot be separated on this axis, so no literary
+        interpretation is offered.
+  B:
+    pc1:
+      status: tentative
+      label: love lyric ↔ narration of events
+      text: >-
+        As in the medieval model: love lexicon +0.66, verse share +0.67, political −0.52, verbs of speech −0.49,
+        mercantile −0.47; stable (congruence 0.97). Thematic, partly entangled with form.
+    pc2:
+      status: tentative
+      label: reflective and doctrinal prose (negative end)
+      text: >-
+        Philosophical lexicon −0.72 [−0.83, −0.58]. The negative end holds Guicciardini's Ricordi, Caterina,
+        Passavanti, the Convivio, the Galateo, Alberti's Famiglia and the Cortegiano. The positive end mixes
+        northern didactic verse (Bonvesin, Giacomino), Tornabuoni and narrative or didactic verse; the northern
+        texts may be placed by their spelling. Moderately stable (congruence 0.80, 5th pct 0.63).
+    pc3:
+      status: none
+      text: Weak correlation with the religious lexicon (+0.37) and unstable loadings (5th pct 0.57). No interpretation is offered.
+ global-v3:
+   # written 2026-12-02 from reports/validation.json and reports/axes.json (124 works: 33 medieval,
+   # 47 Renaissance, 17 Baroque, 27 Arcadia and Enlightenment). Axis signs are arbitrary per fit.
+   A:
+     pc1:
+       status: tentative
+       label: verse ↔ prose
+       text: >-
+         As in the earlier models: verse share −0.83 [−0.86, −0.76], love lexicon −0.61, philosophical +0.53;
+         word length and long words against elision, short words and exclamation/question marks; very
+         stable (bootstrap congruence 0.99). The prose end is now held by Enlightenment and historical prose
+         (Verri, Galileo, Beccaria, Sarpi, Guicciardini). Mostly form.
+     pc2:
+       status: tentative
+       label: lyric ↔ dramatic dialogue
+       text: >-
+         New with batch 2. The positive end holds the comedies (Goldoni's three plays, Mandragola, Calandria,
+         Cortigiana) and Metastasio; the negative end Petrarchan lyric (Bembo, Colonna, Morra, the
+         Canzoniere) and Frugoni's blank verse. Verse share −0.43, love lexicon −0.37. It loads on question
+         and exclamation rates and local repetition, which depend on the modern editors' punctuation, so
+         the reading is tentative.
+     pc3:
+       status: none
+       text: >-
+         Correlates with conventional date (+0.50) and inversely with the year of the source edition (−0.34);
+         period explains 36% of its work-level variance (28% in global-v2). The positive end is 18th-century
+         theatre (Alfieri, Metastasio, Maffei, Gozzi); the negative end early medieval prose and verse. It loads
+         on lexical variety, punctuation rates and the article "il" against "li" and elision. Language change,
+         period and editorial conventions cannot be separated here, so no literary interpretation is offered.
+   B:
+     pc1:
+       status: tentative
+       label: verse and love lyric ↔ history and politics
+       text: >-
+         Verse share −0.75, love lexicon −0.65, political +0.44, verbs of speech +0.44, philosophical +0.35;
+         very stable (congruence 0.97). The positive end is historiography (Villani, Sarpi, Guicciardini,
+         Machiavelli's Istorie, Compagni); the negative end verse, from Poliziano to Parini and Alfieri's Mirra.
+         The same axis as in the earlier models with its sign reversed; partly entangled with form.
+     pc2:
+       status: tentative
+       label: reflective and doctrinal prose (positive end)
+       text: >-
+         Philosophical lexicon +0.77 [+0.68, +0.83]. The positive end holds Verri's Discorso, Beccaria,
+         Passavanti, Caterina, the Convivio, Muratori and Galileo's Dialogo. The negative end mixes dialect and
+         comic texts (Goldoni's Venetian plays, Basile, Tassoni) with chronicles; the dialect texts may be placed
+         by their spelling. Moderately stable (congruence 0.89, 5th pct 0.74).
+     pc3:
+       status: none
+       text: >-
+         No covariate reaches |ρ| ≥ 0.35 and the loadings are unstable (5th pct 0.64). The positive end holds
+         scientific and didactic works (Vico, Galileo, Redi, Alamanni), the negative end comedy and novella.
+         No interpretation is offered.
+ global-v4:
+  # written 2026-12-02 from reports/validation.json and reports/axes.json (163 works: 33 medieval,
+  # 47 Renaissance, 17 Baroque, 27 Arcadia and Enlightenment, 39 Neoclassicism-Romanticism).
+  A:
+    pc1:
+      status: tentative
+      label: verse ↔ prose
+      text: >-
+        Unchanged from the earlier models: verse share −0.82 [−0.86, −0.76], love lexicon −0.61,
+        philosophical +0.57; word length against elision and short words; very stable (congruence 0.99).
+        Mostly form.
+    pc2:
+      status: tentative
+      label: lyric ↔ dramatic dialogue
+      text: >-
+        As in global-v3: comedies and melodrama (Goldoni, Calandria, Metastasio) and now Pellico's Francesca
+        at the positive end, Petrarchan lyric and blank verse at the negative end. Verse share −0.43, love
+        lexicon −0.36. Depends on question and exclamation rates, i.e. on editorial punctuation; tentative.
+    pc3:
+      status: none
+      text: >-
+        Correlates with conventional date (+0.61) and inversely with the year of the source edition (−0.33);
+        period explains 40% of its work-level variance (36% in global-v3, 28% in global-v2). The positive end
+        is late-18th and 19th-century verse and prose (Alfieri, Verri's Notti romane, Prati, Pellico), the
+        negative end early prose. Language change, period and editorial conventions are not separable here.
+  B:
+    pc1:
+      status: tentative
+      label: verse and love lyric ↔ history and politics
+      text: >-
+        Verse share −0.79, love lexicon −0.68, philosophical +0.45, political +0.38; very stable (congruence
+        0.98). Historiography (Sarpi, Guicciardini, Villani, Cuoco) at one end; Pindemonte, Foscolo's carmi,
+        Poliziano, Alfieri at the other. Partly entangled with form.
+    pc2:
+      status: tentative
+      label: reflective and doctrinal prose (positive end)
+      text: >-
+        Philosophical lexicon +0.71 [+0.62, +0.78]. Positive end: Mazzini's Doveri, Verri, Manzoni's
+        Morale cattolica, Beccaria, Leopardi's Operette, Caterina. Negative end: Goldoni's Venetian plays,
+        Tassoni and the chronicles. Fairly stable (congruence 0.93, 5th pct 0.80).
+    pc3:
+      status: none
+      text: >-
+        Weak correlations (political +0.31, verbs of speech −0.32) and moderately unstable loadings (5th pct
+        0.75). Meditative and didactic verse and Vico at one end, novels and memoirs at the other. No
+        interpretation is offered.
+ global-v5:
+  # written 2026-12-03 from reports/validation.json and reports/axes.json (215 works: 33 medieval,
+  # 47 Renaissance, 17 Baroque, 27 Arcadia and Enlightenment, 39 Neoclassicism-Romanticism,
+  # 37 Realism and 15 Decadentism).
+  A:
+    pc1:
+      status: tentative
+      label: verse ↔ prose
+      text: >-
+        Unchanged from the earlier models: verse share −0.80 [−0.84, −0.75], love lexicon −0.53,
+        philosophical +0.48; very stable (congruence 0.99). Mostly form. Pascarella's dialect sonnet cycle
+        joins Angiolieri and Petrarca at the verse end; Belgioioso's essay sits with Beccaria and Sarpi.
+    pc2:
+      status: tentative
+      label: lyric ↔ dramatic dialogue
+      text: >-
+        As in global-v3 and v4: comedies (Goldoni, Calandria) and now Verga's Cavalleria rusticana at the
+        positive end, Petrarchan lyric at the negative end. Verse share −0.39, conventional date +0.40.
+        Depends on question and exclamation rates, i.e. partly on editorial punctuation; tentative.
+    pc3:
+      status: none
+      text: >-
+        Correlates with conventional date (+0.59) and inversely with the year of the source edition (−0.23);
+        period explains 36% of its work-level variance. The positive end is now the 19th-century novel
+        (Capuana, Verga's Mastro-don Gesualdo) with Pellico and Verri, the negative end the medieval
+        chronicles. Language change, period and editorial conventions are not separable here.
+  B:
+    pc1:
+      status: tentative
+      label: verse and love lyric ↔ history and politics
+      text: >-
+        Verse share −0.77, love lexicon −0.62, narrative speech +0.41, political +0.30; stable (congruence
+        0.97). Historiography (Sarpi, Guicciardini, Villani, Cuoco) at one end; Pindemonte, Foscolo's carmi,
+        Poliziano and Rapisardi's Lucifero at the other. Partly entangled with form.
+    pc2:
+      status: tentative
+      label: political and doctrinal treatise ↔ novel of private life
+      text: >-
+        New with batch 4. Philosophical −0.48, political −0.38, narrative speech +0.39, love +0.29. Negative
+        end: Machiavelli's Discorsi and Principe, Vico, Muratori, Beccaria, Gioberti. Positive end: the
+        realist and psychological novel (Mastro-don Gesualdo, Marchesa Colombi, Svevo's Senilità, Neera,
+        Serao, Capuana). Period explains 43% of its work-level variance, and within narrative prose alone
+        the axis correlates +0.82 with date: it separates the 19th-century novel from earlier narrative,
+        not only novels from treatises. Whether this is subject matter (domestic and inner life) or the
+        encoder's response to modern Italian cannot be decided with these models. Less stable than pc1
+        (congruence 0.94, 5th pct 0.80).
+    pc3:
+      status: tentative
+      label: reflective and doctrinal prose (negative end)
+      text: >-
+        The axis that was pc2 in global-v4 (sign is arbitrary): philosophical lexicon −0.61. Negative end:
+        Belgioioso, Verri's Discorso sul piacere, Manzoni's Morale cattolica, Mazzini, Beccaria. Positive
+        end: chronicles and narrative poems (Villani, Compagni, Boiardo, Tassoni). Congruence 0.93
+        (5th pct 0.80).
+ global-v6:
+  # written 2026-12-03 from reports/validation.json and reports/axes.json (248 works: the 215 of
+  # global-v5 plus 33 early-20th-century works).
+  A:
+    pc1:
+      status: tentative
+      label: verse ↔ prose
+      text: >-
+        Unchanged: verse share −0.76 [−0.82, −0.70], love lexicon −0.50, philosophical +0.45; very stable
+        (congruence 0.99). Mostly form. Exception: Pirandello's Liolà, a prose comedy in Sicilian, sits at
+        the verse end, which reflects its spelling (elisions, short words), not its form. Marinetti's
+        manifestos and Slataper's essay join Beccaria and Sarpi at the prose end.
+    pc2:
+      status: tentative
+      label: lyric ↔ dramatic dialogue
+      text: >-
+        As in global-v3 to v5: Goldoni's comedies, Pirandello's Liolà and Così è (se vi pare), Verga's
+        Cavalleria, the Calandria and Benelli's Tignola at the positive end, Petrarchan lyric at the
+        negative end. Verse share −0.44, conventional date +0.49. Depends on question and exclamation
+        rates, i.e. partly on editorial punctuation; tentative.
+    pc3:
+      status: none
+      text: >-
+        Correlates with conventional date (+0.52) and weakly inversely with the source edition year (−0.17);
+        period explains 31% of its work-level variance (53% within prose). Positive end: the late
+        19th-century novel (Mastro-don Gesualdo, Capuana) with Tozzi's Tre croci; negative end: medieval
+        prose (Villani, the Milione, the Convivio). Language change, period and editorial conventions are not
+        separable here.
+  B:
+    pc1:
+      status: tentative
+      label: verse and love lyric ↔ history and politics
+      text: >-
+        Verse share −0.77, love lexicon −0.58, narrative speech +0.46, political +0.25; congruence 0.94
+        (5th pct 0.77). Historiography (Sarpi, Guicciardini, Villani, Colletta) and now Slataper's essay on
+        Italy's borders at one end; Pindemonte, Foscolo's carmi, Poliziano at the other. Partly entangled
+        with form.
+    pc2:
+      status: tentative
+      label: political and doctrinal treatise ↔ novel of private life
+      text: >-
+        As in global-v5. Political −0.46, philosophical −0.41, love +0.35, narrative speech +0.31. Negative
+        end: Machiavelli, Sarpi, Vico, Muratori; positive end: Capuana's Giacinta, Deledda, Guglielminetti,
+        Serao, Neera, Svevo, Ada Negri. Period explains 47% of its work-level variance and, within narrative
+        prose (67 works), it correlates +0.70 with date (0.82 in global-v5). The early-20th-century novels
+        do not extend the trend: their mean equals the Realist novels' (0.10), and within the period
+        novels of domestic and inner life sit higher than Panzini or Pirandello's I vecchi e i giovani. This
+        is consistent with a subject-matter reading but does not exclude the encoder's response to modern
+        Italian. Congruence 0.93 (5th pct 0.78).
+    pc3:
+      status: tentative
+      label: reflective and doctrinal prose (positive end)
+      text: >-
+        As global-v5 pc3, sign flipped (sign is arbitrary): philosophical lexicon +0.67. Positive end:
+        Belgioioso, Verri's Discorso sul piacere, Mazzini, Manzoni's Morale cattolica, Beccaria and now
+        Michelstaedter's La persuasione e la rettorica. Negative end: Liolà, Goldoni's Baruffe, the chronicles
+        and narrative poems. Congruence 0.93 (5th pct 0.82).
+ global-v7:
+  # written 2026-12-03 from reports/validation.json and reports/axes.json (282 works: the 248 of
+  # global-v6 plus 34 interwar works). B pc1 and pc2 explain almost the same variance (4.8% and 4.7%):
+  # bootstrap shows the pc1-pc2 plane is stable (smallest principal-angle cosine 0.975, 5th pct 0.95)
+  # while the single axes rotate within it (congruence 0.88 / 0.87), so read them as a pair.
+  A:
+    pc1:
+      status: tentative
+      label: verse ↔ prose
+      text: >-
+        Unchanged: verse share −0.76 [−0.80, −0.70], love lexicon −0.50, philosophical +0.41; very stable
+        (congruence 0.99). Mostly form, with Liolà still the exception at the verse end. The interwar
+        political and critical prose (Gentile's manifesto, Gramsci's first notebook, Gobetti, Mussolini's
+        Dottrina, Marinetti's Cucina futurista) now holds the prose end. Pavese's Lavorare stanca lies at the
+        94th percentile of verse works (almost no elisions: 3rd percentile of verse), so its nearest works by
+        style are prose.
+    pc2:
+      status: tentative
+      label: lyric ↔ dramatic dialogue
+      text: >-
+        As in global-v3 to v6. The positive end is Goldoni's comedies and Pirandello's plays (Così è,
+        Liolà, Questa sera si recita a soggetto, Ciascuno a suo modo, Vestire gli ignudi); Petrarchan lyric
+        is at the negative end. Verse share −0.44, conventional date +0.54. Depends on question and
+        exclamation rates, i.e. partly on editorial punctuation; tentative.
+    pc3:
+      status: none
+      text: >-
+        As in global-v6. Correlates with conventional date (+0.44) and weakly inversely with source edition
+        year (−0.16); period explains 26% of work-level variance (64% within narrative prose). Positive end:
+        the late 19th-century novel (Mastro-don Gesualdo, Capuana) and Tozzi; negative end: Tilgher's
+        essay, medieval prose (Villani, the Milione, the Convivio). Language change, genre and editorial
+        conventions are not separable here.
+  B:
+    pc1:
+      status: tentative
+      label: verse and love lyric ↔ history and politics
+      text: >-
+        Verse share −0.77, love lexicon −0.55, narrative speech +0.40, date +0.43. The interwar political
+        texts (Gentile, Turati, Mussolini, Gramsci, Rosselli) now hold the positive end with Sarpi and
+        Guicciardini; Foscolo's carmi and Pindemonte the negative end. Partly entangled with form. Single
+        axis less stable than before (congruence 0.88, 5th pct 0.73) because it nearly ties with pc2;
+        the pc1-pc2 plane is stable.
+    pc2:
+      status: tentative
+      label: political and doctrinal treatise ↔ novel of private life
+      text: >-
+        As in global-v5 and v6. Political −0.47, philosophical −0.45, love +0.37, narrative speech +0.34.
+        Negative end: Mussolini's Dottrina, Machiavelli, Sarpi, Gentile, Gramsci; positive end: Capuana's
+        Giacinta, Pavese's Paesi tuoi and La spiaggia, Deledda. Period explains 34% of work-level variance
+        (47% in global-v6); within narrative prose (83 works) it correlates +0.62 with date (0.70 in
+        global-v6). The plateau since Realism continues: mean score of narrative prose is 0.09 for Realism,
+        early 20th century and interwar alike (Decadentism 0.10). Within the interwar novels, Pavese and
+        Deledda sit highest and Marinetti, Ojetti and Panzini lowest. Consistent with a subject-matter
+        reading; does not exclude the encoder's response to modern Italian. Congruence 0.87 (5th pct 0.72),
+        see the note on the pc1-pc2 plane.
+    pc3:
+      status: tentative
+      label: reflective and doctrinal prose (positive end)
+      text: >-
+        As in global-v6, same sign: philosophical lexicon +0.51, mercantile −0.34. Positive end: Mussolini's
+        Dottrina, Belgioioso, Mazzini, Verri, Tilgher, Turati, Beccaria, Manzoni's Morale cattolica.
+        Negative end: the chronicles (Anonimo romano, Villani, Compagni), Liolà, Goldoni. Congruence 0.92
+        (5th pct 0.76).

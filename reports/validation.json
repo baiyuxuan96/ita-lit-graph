@@ -1,0 +1,5707 @@
+{
+ "set": "global-v7 (every analysed work; see config/model_sets.yaml)",
+ "corpus": {
+  "n_works": 282,
+  "n_words": 17534459,
+  "n_sections": 19791,
+  "n_segments": 48897,
+  "n_passages": 37551,
+  "n_pooled_passages": 6449,
+  "tre_corone_share_of_words": 0.039,
+  "tre_corone_share_of_works": 0.035,
+  "words_per_work": {
+   "leopardi-zibaldone": 938891,
+   "bandello-novelle": 739840,
+   "guicciardini-storia": 595309,
+   "villani-nuova-cronica": 449163,
+   "sarpi-concilio": 436464,
+   "gioberti-rinnovamento": 335207,
+   "nievo-confessioni": 331769,
+   "colletta-storia-napoli": 282455,
+   "marino-adone": 279660,
+   "ariosto-furioso": 271981,
+   "boccaccio-decameron": 262365,
+   "desanctis-storia": 262187,
+   "boiardo-innamorato": 240489,
+   "manzoni-promessi-sposi": 218187,
+   "deroberto-vicere": 205885,
+   "pulci-morgante": 203850,
+   "belli-sonetti": 200108,
+   "sacchetti-trecentonovelle": 184890,
+   "gozzi-memorie": 184488,
+   "galilei-dialogo": 181774,
+   "cellini-vita": 163477,
+   "pirandello-vecchi-giovani": 148663,
+   "settembrini-ricordanze": 148615,
+   "colonna-hypnerotomachia": 147954,
+   "machiavelli-istorie": 145585,
+   "straparola-notti": 143611,
+   "guerrazzi-asino": 142263,
+   "svevo-coscienza": 141541,
+   "fogazzaro-malombra": 140198,
+   "daponte-memorie": 138795,
+   "caterina-lettere": 134981,
+   "vico-scienza-nuova": 134714,
+   "masuccio-novellino": 131684,
+   "aretino-ragionamenti": 126970,
+   "alberti-famiglia": 116976,
+   "machiavelli-discorsi": 116192,
+   "svevo-una-vita": 114251,
+   "castiglione-cortegiano": 113927,
+   "tasso-liberata": 111578,
+   "verga-mastro-don-gesualdo": 109079,
+   "fogazzaro-piccolo-mondo": 109033,
+   "collenuccio-compendio": 104942,
+   "dannunzio-piacere": 102467,
+   "lorenzo-opere": 100792,
+   "salgari-corsaro-nero": 98931,
+   "dante-commedia": 96686,
+   "savinio-narrate": 96271,
+   "muratori-cristianesimo": 96000,
+   "cuoco-saggio": 92223,
+   "dazeglio-fieramosca": 88568,
+   "verga-malavoglia": 88202,
+   "galiani-moneta": 86436,
+   "serao-fantasia": 85552,
+   "deamicis-cuore": 83968,
+   "grossi-marco-visconti": 80290,
+   "galilei-saggiatore": 78112,
+   "capuana-roccaverdina": 75802,
+   "algarotti-newtonianismo": 75180,
+   "cantu-novelle-lombarde": 74871,
+   "pirandello-mattia-pascal": 73614,
+   "andreini-lettere": 73495,
+   "dante-convivio": 72405,
+   "bartoli-uomo-lettere": 68553,
+   "porta-poesie": 67362,
+   "muratori-difetti": 67061,
+   "bembo-prose": 66679,
+   "svevo-senilita": 65732,
+   "gasparo-gozzi-novellette": 65456,
+   "leopardi-operette": 65414,
+   "boccaccio-teseida": 64001,
+   "dannunzio-notturno": 63050,
+   "rosmini-cinque-piaghe": 61958,
+   "pirandello-serafino-gubbio": 61640,
+   "ojetti-mio-figlio": 61600,
+   "rapisardi-lucifero": 61409,
+   "anonimo-romano-cronica": 60788,
+   "deledda-canne-vento": 60371,
+   "cboito-senso": 58424,
+   "leonardo-frammenti": 58089,
+   "basile-cunto": 57991,
+   "alfieri-vita": 57964,
+   "bembo-asolani": 57786,
+   "deledda-fuga-egitto": 57754,
+   "boccaccio-fiammetta": 57386,
+   "tarchetti-fosca": 57350,
+   "pirandello-esclusa": 57293,
+   "polo-milione-tuscan": 57085,
+   "demarchi-cappello-prete": 56826,
+   "meli-don-chisciotti": 56535,
+   "manzoni-morale-cattolica": 54964,
+   "petrarca-rvf": 53858,
+   "neera-teresa": 53672,
+   "deledda-marianna-sirca": 53121,
+   "deledda-annalena-bilsini": 51954,
+   "panzini-lanterna": 51674,
+   "pellico-prigioni": 51607,
+   "lippi-malmantile": 51376,
+   "jacopone-laude": 50604,
+   "averri-notti-romane": 50410,
+   "capuana-giacinta": 50285,
+   "andreini-rime": 49631,
+   "negri-solitarie": 49249,
+   "tozzi-giovani": 49157,
+   "svevo-novella-vecchio": 48959,
+   "guittone-rime": 48150,
+   "tassoni-secchia": 47787,
+   "abba-quarto-volturno": 47438,
+   "tozzi-occhi-chiusi": 46956,
+   "panzini-io-cerco-moglie": 46634,
+   "tommaseo-fede-bellezza": 46256,
+   "deledda-elias-portolu": 46137,
+   "serao-suor-giovanna": 46127,
+   "tasso-rime": 45755,
+   "pirandello-uno-nessuno": 45700,
+   "tozzi-podere": 44393,
+   "guglielminetti-porta-gioia": 44160,
+   "giusti-versi": 42681,
+   "foscolo-ortis": 42303,
+   "gramsci-quaderno-1": 41519,
+   "marinetti-manifesti": 41449,
+   "sperani-fabbrica": 41332,
+   "collodi-pinocchio": 41058,
+   "imbriani-orsenigo": 40326,
+   "corradini-nuovo-impero": 39778,
+   "deledda-cosima": 38787,
+   "verga-novelle-rusticane": 38563,
+   "sannazaro-arcadia": 38533,
+   "verga-vita-dei-campi": 38505,
+   "redi-esperienze": 38497,
+   "alamanni-coltivazione": 38367,
+   "panzini-viaggio": 38206,
+   "fioretti": 37967,
+   "colonna-rime": 37831,
+   "boccaccio-filostrato": 37472,
+   "gozzano-cuna-mondo": 37108,
+   "deledda-madre": 36654,
+   "rosselli-scritti": 36337,
+   "marinetti-cucina": 35139,
+   "bruno-cena": 34592,
+   "mazzini-doveri": 34452,
+   "compagni-cronica": 34391,
+   "stampa-rime": 34253,
+   "manzoni-colonna-infame": 34199,
+   "dannunzio-alcyone": 33095,
+   "vivanti-naja": 32358,
+   "pavese-paesi-tuoi": 31516,
+   "guglielminetti-ore-inutili": 31095,
+   "michelstaedter-persuasione": 31022,
+   "verga-capinera": 31002,
+   "giamboni-vizi-virtudi": 30136,
+   "guicciardini-ricordi": 29211,
+   "percoto-racconti": 28583,
+   "tozzi-tre-croci": 28365,
+   "franco-rime": 27709,
+   "petrolini-celia": 27277,
+   "beccaria-delitti": 27144,
+   "machiavelli-principe": 26900,
+   "berni-rime": 26782,
+   "negri-stella-mattutina": 26178,
+   "colombi-matrimonio": 26058,
+   "novellino": 26050,
+   "michelangelo-rime": 25547,
+   "tarabotti-inferno": 25428,
+   "gobetti-frusta-teatrale": 25308,
+   "pavese-lavorare-stanca": 25176,
+   "verri-tortura": 25081,
+   "leopardi-canti": 23741,
+   "aretino-cortigiana": 23579,
+   "pirandello-questa-sera": 23465,
+   "dellacasa-galateo": 22852,
+   "vivanti-sorella-messalina": 22426,
+   "balbo-speranze": 21958,
+   "parini-giorno": 21860,
+   "dossi-altrieri": 21678,
+   "fiore": 21557,
+   "frugoni-versi-sciolti": 20989,
+   "dante-rime": 20871,
+   "bibbiena-calandria": 20773,
+   "pascoli-castelvecchio": 20684,
+   "bembo-rime": 20143,
+   "verri-piacere": 20028,
+   "pavese-spiaggia": 19757,
+   "leopardi-paralipomeni": 19565,
+   "pirandello-ciascuno": 19471,
+   "carducci-rime-nuove": 18906,
+   "goldoni-locandiera": 18889,
+   "pirandello-vestire-ignudi": 18691,
+   "aganoor-leggenda-eterna": 18331,
+   "bruno-spaccio": 18019,
+   "bonvesin-tre-scritture": 18017,
+   "gozzi-turandot": 18002,
+   "passavanti-specchio": 17962,
+   "pirandello-enrico-iv": 16947,
+   "goldoni-rusteghi": 16730,
+   "dannunzio-figlia-iorio": 16723,
+   "berchet-lettera-semiseria": 16677,
+   "pirandello-giganti": 16580,
+   "manzoni-adelchi": 16525,
+   "praga-penombre": 16429,
+   "pirandello-liola": 16180,
+   "pirandello-sei-personaggi": 16167,
+   "negri-esilio": 16050,
+   "campana-canti-orfici": 16037,
+   "pascoli-myricae": 15934,
+   "marinetti-scatole-amore": 15761,
+   "graf-danaidi": 15744,
+   "goldoni-baruffe": 15588,
+   "pirandello-cosi-e": 15302,
+   "tozzi-bestie": 15206,
+   "morselli-favole": 14812,
+   "gelli-circe": 14766,
+   "cino-rime": 14745,
+   "grossi-ildegonda": 14727,
+   "maffei-merope": 14646,
+   "manzoni-carmagnola": 14607,
+   "benelli-tignola": 14238,
+   "petrarca-triumphi": 13960,
+   "serao-ventre-napoli": 13859,
+   "dannunzio-merope": 13838,
+   "lara-versi": 13782,
+   "machiavelli-mandragola": 13588,
+   "parini-odi": 13385,
+   "ariosto-satire": 13375,
+   "campanella-citta-sole": 13330,
+   "marinetti-tamburo-fuoco": 13255,
+   "carducci-odi-barbare": 13220,
+   "prati-edmenegarda": 13001,
+   "tasso-aminta": 12863,
+   "ariosto-lena": 12824,
+   "magalotti-china": 12673,
+   "angiolieri-rime": 12642,
+   "boccalini-ragguagli": 12478,
+   "dannunzio-paradisiaco": 12266,
+   "latini-tesoretto": 12052,
+   "negri-fatalita": 11857,
+   "foscolo-carmi": 11850,
+   "alfieri-saul": 11821,
+   "marinisti-lirica": 10931,
+   "alfieri-mirra": 10865,
+   "marinella-nobilta": 10774,
+   "arcadia-lirica": 10770,
+   "siciliani-rime": 10434,
+   "gozzano-colloqui": 10249,
+   "metastasio-olimpiade": 9589,
+   "corazzini-liriche": 9544,
+   "poliziano-stanze": 9368,
+   "pindemonte-poesie-campestri": 9250,
+   "onofri-liriche": 8880,
+   "metastasio-didone": 8647,
+   "teotochi-lettere": 8621,
+   "serra-esame": 8489,
+   "monti-bassvilliana": 8412,
+   "cavalcanti-rime": 7614,
+   "gozzano-via-rifugio": 7405,
+   "lentini-rime": 7250,
+   "stecchetti-postuma": 7067,
+   "pascarella-sonetti": 6930,
+   "pellico-francesca": 6825,
+   "belgioioso-condizione-donne": 6767,
+   "slataper-confini": 6667,
+   "mussolini-dottrina": 5951,
+   "savonarola-poesie": 5508,
+   "rustico-rime": 5472,
+   "giacomino-jerusalem-babilonia": 5285,
+   "giacosa-partita-scacchi": 5213,
+   "tilgher-caso": 5046,
+   "dante-vita-nuova": 4714,
+   "pascarella-scoperta": 4627,
+   "verga-cavalleria": 4283,
+   "grazzini-cene": 4019,
+   "saluzzo-ipazia": 3933,
+   "aboito-libro-versi": 3902,
+   "maratti-rime": 3769,
+   "sabadino-porretane": 3602,
+   "guinizzelli-rime": 3450,
+   "paolini-rime": 3303,
+   "manzoni-inni-sacri": 2936,
+   "michelstaedter-poesie": 2928,
+   "morra-rime": 2584,
+   "turati-pace-disarmo": 2559,
+   "gentile-manifesto": 2449,
+   "tornabuoni-laudi": 1577
+  },
+  "works_per_period": {
+   "renaissance": 47,
+   "neoclassicism-romanticism": 39,
+   "realism": 37,
+   "interwar": 34,
+   "medieval": 33,
+   "early-20th": 33,
+   "arcadia-enlightenment": 27,
+   "baroque": 17,
+   "decadentism": 15
+  },
+  "words_per_period": {
+   "arcadia-enlightenment": 1094940,
+   "baroque": 1448954,
+   "decadentism": 787003,
+   "early-20th": 1127210,
+   "interwar": 1173885,
+   "medieval": 1934403,
+   "neoclassicism-romanticism": 3696444,
+   "realism": 1948989,
+   "renaissance": 4322631
+  }
+ },
+ "covariates_note": "Work-level covariates used ONLY to interpret axes: verse share, log length, date (manifest), probe lexicon densities (tier I).",
+ "A": {
+  "explained_variance": [
+   0.182,
+   0.116,
+   0.072,
+   0.052,
+   0.048,
+   0.041,
+   0.038,
+   0.028,
+   0.025,
+   0.019
+  ],
+  "probe_correlations_work_level": {
+   "pc1": {
+    "log_words": {
+     "rho": 0.399,
+     "ci95": [
+      0.28,
+      0.496
+     ]
+    },
+    "verse_share": {
+     "rho": -0.759,
+     "ci95": [
+      -0.801,
+      -0.704
+     ]
+    },
+    "date_mid": {
+     "rho": 0.301,
+     "ci95": [
+      0.197,
+      0.4
+     ]
+    },
+    "edition_year": {
+     "rho": -0.047,
+     "ci95": [
+      -0.159,
+      0.075
+     ]
+    },
+    "probe_religious": {
+     "rho": -0.143,
+     "ci95": [
+      -0.251,
+      -0.019
+     ]
+    },
+    "probe_love": {
+     "rho": -0.504,
+     "ci95": [
+      -0.597,
+      -0.408
+     ]
+    },
+    "probe_political": {
+     "rho": 0.201,
+     "ci95": [
+      0.09,
+      0.306
+     ]
+    },
+    "probe_philosophical": {
+     "rho": 0.414,
+     "ci95": [
+      0.326,
+      0.512
+     ]
+    },
+    "probe_mercantile": {
+     "rho": 0.06,
+     "ci95": [
+      -0.057,
+      0.176
+     ]
+    },
+    "probe_narrative_speech": {
+     "rho": 0.186,
+     "ci95": [
+      0.091,
+      0.302
+     ]
+    }
+   },
+   "pc2": {
+    "log_words": {
+     "rho": -0.023,
+     "ci95": [
+      -0.142,
+      0.068
+     ]
+    },
+    "verse_share": {
+     "rho": -0.441,
+     "ci95": [
+      -0.531,
+      -0.328
+     ]
+    },
+    "date_mid": {
+     "rho": 0.541,
+     "ci95": [
+      0.461,
+      0.629
+     ]
+    },
+    "edition_year": {
+     "rho": 0.083,
+     "ci95": [
+      -0.04,
+      0.211
+     ]
+    },
+    "probe_religious": {
+     "rho": 0.035,
+     "ci95": [
+      -0.09,
+      0.13
+     ]
+    },
+    "probe_love": {
+     "rho": -0.243,
+     "ci95": [
+      -0.352,
+      -0.131
+     ]
+    },
+    "probe_political": {
+     "rho": -0.063,
+     "ci95": [
+      -0.182,
+      0.058
+     ]
+    },
+    "probe_philosophical": {
+     "rho": -0.049,
+     "ci95": [
+      -0.16,
+      0.063
+     ]
+    },
+    "probe_mercantile": {
+     "rho": 0.023,
+     "ci95": [
+      -0.108,
+      0.146
+     ]
+    },
+    "probe_narrative_speech": {
+     "rho": 0.257,
+     "ci95": [
+      0.131,
+      0.36
+     ]
+    }
+   },
+   "pc3": {
+    "log_words": {
+     "rho": -0.021,
+     "ci95": [
+      -0.127,
+      0.105
+     ]
+    },
+    "verse_share": {
+     "rho": 0.081,
+     "ci95": [
+      -0.028,
+      0.171
+     ]
+    },
+    "date_mid": {
+     "rho": 0.441,
+     "ci95": [
+      0.346,
+      0.521
+     ]
+    },
+    "edition_year": {
+     "rho": -0.162,
+     "ci95": [
+      -0.284,
+      -0.05
+     ]
+    },
+    "probe_religious": {
+     "rho": 0.143,
+     "ci95": [
+      0.02,
+      0.27
+     ]
+    },
+    "probe_love": {
+     "rho": 0.309,
+     "ci95": [
+      0.184,
+      0.427
+     ]
+    },
+    "probe_political": {
+     "rho": -0.157,
+     "ci95": [
+      -0.273,
+      -0.038
+     ]
+    },
+    "probe_philosophical": {
+     "rho": -0.329,
+     "ci95": [
+      -0.448,
+      -0.212
+     ]
+    },
+    "probe_mercantile": {
+     "rho": 0.124,
+     "ci95": [
+      0.008,
+      0.251
+     ]
+    },
+    "probe_narrative_speech": {
+     "rho": 0.156,
+     "ci95": [
+      0.021,
+      0.281
+     ]
+    }
+   }
+  },
+  "passage_level_confounds": {
+   "pc1": {
+    "eta2_form": 0.497,
+    "spearman_log_tokens": 0.144
+   },
+   "pc2": {
+    "eta2_form": 0.099,
+    "spearman_log_tokens": -0.145
+   },
+   "pc3": {
+    "eta2_form": 0.02,
+    "spearman_log_tokens": -0.102
+   }
+  },
+  "bootstrap_loading_congruence": {
+   "pc1": {
+    "mean": 0.993,
+    "p05": 0.983
+   },
+   "pc2": {
+    "mean": 0.99,
+    "p05": 0.977
+   },
+   "pc3": {
+    "mean": 0.986,
+    "p05": 0.972
+   }
+  },
+  "feature_set_sensitivity": {
+   "no_freq_blocks(lex,struct,rhet)": {
+    "n_common_works": 282,
+    "procrustes_disparity_3d": 0.003,
+    "knn5_jaccard_full_space": 0.578
+   },
+   "no_punctuation(struct removed)": {
+    "n_common_works": 282,
+    "procrustes_disparity_3d": 0.278,
+    "knn5_jaccard_full_space": 0.428
+   },
+   "no_char_ngrams": {
+    "n_common_works": 282,
+    "procrustes_disparity_3d": 0.001,
+    "knn5_jaccard_full_space": 0.788
+   },
+   "mfw_only": {
+    "n_common_works": 282,
+    "procrustes_disparity_3d": 0.568,
+    "knn5_jaccard_full_space": 0.249
+   }
+  },
+  "original_vs_normalised": {
+   "n_common_works": 282,
+   "procrustes_disparity_3d": 0.0,
+   "knn5_jaccard_full_space": 0.955
+  }
+ },
+ "B": {
+  "embedding_model": "e5-large",
+  "text_version": "normalised+length-adjusted",
+  "length_adjusted": true,
+  "explained_variance": [
+   0.048,
+   0.047,
+   0.029,
+   0.026,
+   0.017,
+   0.016,
+   0.016,
+   0.015,
+   0.013,
+   0.011
+  ],
+  "probe_correlations_work_level": {
+   "pc1": {
+    "log_words": {
+     "rho": 0.391,
+     "ci95": [
+      0.27,
+      0.488
+     ]
+    },
+    "verse_share": {
+     "rho": -0.766,
+     "ci95": [
+      -0.802,
+      -0.719
+     ]
+    },
+    "date_mid": {
+     "rho": 0.432,
+     "ci95": [
+      0.35,
+      0.511
+     ]
+    },
+    "edition_year": {
+     "rho": 0.162,
+     "ci95": [
+      0.031,
+      0.273
+     ]
+    },
+    "probe_religious": {
+     "rho": -0.173,
+     "ci95": [
+      -0.285,
+      -0.072
+     ]
+    },
+    "probe_love": {
+     "rho": -0.55,
+     "ci95": [
+      -0.633,
+      -0.472
+     ]
+    },
+    "probe_political": {
+     "rho": 0.139,
+     "ci95": [
+      0.019,
+      0.24
+     ]
+    },
+    "probe_philosophical": {
+     "rho": 0.194,
+     "ci95": [
+      0.078,
+      0.286
+     ]
+    },
+    "probe_mercantile": {
+     "rho": 0.221,
+     "ci95": [
+      0.103,
+      0.322
+     ]
+    },
+    "probe_narrative_speech": {
+     "rho": 0.402,
+     "ci95": [
+      0.297,
+      0.504
+     ]
+    }
+   },
+   "pc2": {
+    "log_words": {
+     "rho": 0.013,
+     "ci95": [
+      -0.089,
+      0.121
+     ]
+    },
+    "verse_share": {
+     "rho": -0.058,
+     "ci95": [
+      -0.159,
+      0.067
+     ]
+    },
+    "date_mid": {
+     "rho": 0.511,
+     "ci95": [
+      0.396,
+      0.599
+     ]
+    },
+    "edition_year": {
+     "rho": 0.048,
+     "ci95": [
+      -0.073,
+      0.153
+     ]
+    },
+    "probe_religious": {
+     "rho": 0.044,
+     "ci95": [
+      -0.075,
+      0.159
+     ]
+    },
+    "probe_love": {
+     "rho": 0.373,
+     "ci95": [
+      0.264,
+      0.504
+     ]
+    },
+    "probe_political": {
+     "rho": -0.469,
+     "ci95": [
+      -0.57,
+      -0.369
+     ]
+    },
+    "probe_philosophical": {
+     "rho": -0.448,
+     "ci95": [
+      -0.538,
+      -0.351
+     ]
+    },
+    "probe_mercantile": {
+     "rho": 0.131,
+     "ci95": [
+      0.014,
+      0.23
+     ]
+    },
+    "probe_narrative_speech": {
+     "rho": 0.335,
+     "ci95": [
+      0.242,
+      0.428
+     ]
+    }
+   },
+   "pc3": {
+    "log_words": {
+     "rho": -0.123,
+     "ci95": [
+      -0.244,
+      0.011
+     ]
+    },
+    "verse_share": {
+     "rho": -0.096,
+     "ci95": [
+      -0.185,
+      0.021
+     ]
+    },
+    "date_mid": {
+     "rho": 0.229,
+     "ci95": [
+      0.117,
+      0.32
+     ]
+    },
+    "edition_year": {
+     "rho": 0.066,
+     "ci95": [
+      -0.064,
+      0.189
+     ]
+    },
+    "probe_religious": {
+     "rho": 0.068,
+     "ci95": [
+      -0.054,
+      0.182
+     ]
+    },
+    "probe_love": {
+     "rho": 0.172,
+     "ci95": [
+      0.061,
+      0.294
+     ]
+    },
+    "probe_political": {
+     "rho": -0.171,
+     "ci95": [
+      -0.295,
+      -0.041
+     ]
+    },
+    "probe_philosophical": {
+     "rho": 0.513,
+     "ci95": [
+      0.426,
+      0.595
+     ]
+    },
+    "probe_mercantile": {
+     "rho": -0.344,
+     "ci95": [
+      -0.459,
+      -0.239
+     ]
+    },
+    "probe_narrative_speech": {
+     "rho": -0.244,
+     "ci95": [
+      -0.355,
+      -0.124
+     ]
+    }
+   }
+  },
+  "passage_level_confounds": {
+   "pc1": {
+    "spearman_log_words": -0.024
+   },
+   "pc2": {
+    "spearman_log_words": 0.02
+   },
+   "pc3": {
+    "spearman_log_words": -0.093
+   }
+  },
+  "bootstrap_loading_congruence": {
+   "pc1": {
+    "mean": 0.878,
+    "p05": 0.728
+   },
+   "pc2": {
+    "mean": 0.875,
+    "p05": 0.723
+   },
+   "pc3": {
+    "mean": 0.918,
+    "p05": 0.758
+   }
+  },
+  "normalised_vs_original_text": {
+   "n_common_works": 282,
+   "procrustes_disparity_3d": 0.02,
+   "knn5_jaccard_full_space": 0.828
+  },
+  "raw_embeddings_without_length_adjustment": {
+   "explained_variance": [
+    0.054,
+    0.045,
+    0.028,
+    0.027,
+    0.021
+   ],
+   "segment_level_spearman_log_words": {
+    "pc1": 0.403,
+    "pc2": 0.046,
+    "pc3": 0.015
+   },
+   "vs_adjusted": {
+    "n_common_works": 282,
+    "procrustes_disparity_3d": 0.078,
+    "knn5_jaccard_full_space": 0.749
+   }
+  }
+ },
+ "period_structure": {
+  "note": "eta^2 of the conventional period on each axis (share of the axis variance explained by period), at work level and at unit level (passages for A, segments for B); Spearman rho with the conventional date.",
+  "A": {
+   "pc1": {
+    "eta2_period_work": 0.141,
+    "eta2_period_passage": 0.056,
+    "spearman_date_work": 0.301
+   },
+   "pc2": {
+    "eta2_period_work": 0.272,
+    "eta2_period_passage": 0.225,
+    "spearman_date_work": 0.541
+   },
+   "pc3": {
+    "eta2_period_work": 0.259,
+    "eta2_period_passage": 0.22,
+    "spearman_date_work": 0.441
+   }
+  },
+  "B": {
+   "pc1": {
+    "eta2_period_work": 0.193,
+    "eta2_period_segment": 0.097,
+    "spearman_date_work": 0.432
+   },
+   "pc2": {
+    "eta2_period_work": 0.337,
+    "eta2_period_segment": 0.308,
+    "spearman_date_work": 0.511
+   },
+   "pc3": {
+    "eta2_period_work": 0.103,
+    "eta2_period_segment": 0.132,
+    "spearman_date_work": 0.229
+   }
+  }
+ },
+ "model_comparison": {
+  "A_stylistic vs B_semantic": {
+   "mantel_spearman": 0.439,
+   "p": 0.001,
+   "knn5_jaccard": 0.146
+  },
+  "A_stylistic vs LSA_bag_of_words": {
+   "mantel_spearman": 0.718,
+   "p": 0.001,
+   "knn5_jaccard": 0.218
+  },
+  "B_semantic vs LSA_bag_of_words": {
+   "mantel_spearman": 0.599,
+   "p": 0.001,
+   "knn5_jaccard": 0.281
+  }
+ },
+ "leave_one_author_out": {
+  "Dante Alighieri": {
+   "A": {
+    "n_common_works": 278,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.995
+   },
+   "B": {
+    "n_common_works": 278,
+    "procrustes_disparity_3d": 0.001,
+    "knn5_jaccard_full_space": 0.995
+   }
+  },
+  "Francesco Petrarca": {
+   "A": {
+    "n_common_works": 280,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.988
+   },
+   "B": {
+    "n_common_works": 280,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.999
+   }
+  },
+  "Giovanni Boccaccio": {
+   "A": {
+    "n_common_works": 278,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.996
+   },
+   "B": {
+    "n_common_works": 278,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.992
+   }
+  },
+  "Niccolò Machiavelli": {
+   "A": {
+    "n_common_works": 278,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.998
+   },
+   "B": {
+    "n_common_works": 278,
+    "procrustes_disparity_3d": 0.001,
+    "knn5_jaccard_full_space": 0.998
+   }
+  },
+  "Ludovico Ariosto": {
+   "A": {
+    "n_common_works": 279,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.996
+   },
+   "B": {
+    "n_common_works": 279,
+    "procrustes_disparity_3d": 0.001,
+    "knn5_jaccard_full_space": 0.995
+   }
+  },
+  "Torquato Tasso": {
+   "A": {
+    "n_common_works": 279,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.987
+   },
+   "B": {
+    "n_common_works": 279,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.996
+   }
+  },
+  "Pietro Bembo": {
+   "A": {
+    "n_common_works": 279,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.993
+   },
+   "B": {
+    "n_common_works": 279,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.995
+   }
+  },
+  "Carlo Goldoni": {
+   "A": {
+    "n_common_works": 279,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.959
+   },
+   "B": {
+    "n_common_works": 279,
+    "procrustes_disparity_3d": 0.003,
+    "knn5_jaccard_full_space": 0.992
+   }
+  },
+  "Vittorio Alfieri": {
+   "A": {
+    "n_common_works": 279,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.992
+   },
+   "B": {
+    "n_common_works": 279,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.996
+   }
+  },
+  "Galileo Galilei": {
+   "A": {
+    "n_common_works": 280,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.996
+   },
+   "B": {
+    "n_common_works": 280,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.998
+   }
+  },
+  "Alessandro Manzoni": {
+   "A": {
+    "n_common_works": 276,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.992
+   },
+   "B": {
+    "n_common_works": 276,
+    "procrustes_disparity_3d": 0.001,
+    "knn5_jaccard_full_space": 0.996
+   }
+  },
+  "Giacomo Leopardi": {
+   "A": {
+    "n_common_works": 278,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.992
+   },
+   "B": {
+    "n_common_works": 278,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.996
+   }
+  },
+  "Giovanni Verga": {
+   "A": {
+    "n_common_works": 276,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.99
+   },
+   "B": {
+    "n_common_works": 276,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.995
+   }
+  },
+  "Gabriele D'Annunzio": {
+   "A": {
+    "n_common_works": 276,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.999
+   },
+   "B": {
+    "n_common_works": 276,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 1.0
+   }
+  },
+  "Giovanni Pascoli": {
+   "A": {
+    "n_common_works": 280,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.999
+   },
+   "B": {
+    "n_common_works": 280,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.988
+   }
+  },
+  "Luigi Pirandello": {
+   "A": {
+    "n_common_works": 269,
+    "procrustes_disparity_3d": 0.002,
+    "knn5_jaccard_full_space": 0.913
+   },
+   "B": {
+    "n_common_works": 269,
+    "procrustes_disparity_3d": 0.001,
+    "knn5_jaccard_full_space": 0.985
+   }
+  },
+  "Grazia Deledda": {
+   "A": {
+    "n_common_works": 275,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.996
+   },
+   "B": {
+    "n_common_works": 275,
+    "procrustes_disparity_3d": 0.0,
+    "knn5_jaccard_full_space": 0.989
+   }
+  }
+ },
+ "clusters_vs_labels": {
+  "A": {
+   "genre": {
+    "n_clusters": 22,
+    "ARI": 0.199,
+    "NMI": 0.502,
+    "ARI_null_p95": 0.01,
+    "clusters": {
+     "0": [
+      "basile-cunto",
+      "meli-don-chisciotti"
+     ],
+     "1": [
+      "anonimo-romano-cronica",
+      "campana-canti-orfici",
+      "verga-vita-dei-campi",
+      "verga-malavoglia",
+      "verga-novelle-rusticane",
+      "deamicis-cuore",
+      "demarchi-cappello-prete",
+      "colombi-matrimonio",
+      "fogazzaro-malombra",
+      "fogazzaro-piccolo-mondo",
+      "svevo-una-vita",
+      "svevo-senilita",
+      "deledda-canne-vento",
+      "tozzi-bestie",
+      "tozzi-occhi-chiusi",
+      "tozzi-tre-croci",
+      "deledda-marianna-sirca",
+      "deledda-madre",
+      "dannunzio-notturno",
+      "svevo-coscienza",
+      "svevo-novella-vecchio",
+      "tozzi-podere",
+      "tozzi-giovani",
+      "deledda-fuga-egitto",
+      "deledda-annalena-bilsini",
+      "pavese-spiaggia"
+     ],
+     "2": [
+      "bembo-asolani",
+      "masuccio-novellino",
+      "sabadino-porretane",
+      "bandello-novelle",
+      "bembo-prose",
+      "bruno-cena",
+      "bruno-spaccio",
+      "collenuccio-compendio",
+      "andreini-lettere"
+     ],
+     "3": [
+      "jacopone-laude",
+      "tornabuoni-laudi",
+      "savonarola-poesie",
+      "gozzi-turandot",
+      "manzoni-adelchi",
+      "prati-edmenegarda",
+      "pascoli-myricae",
+      "pascoli-castelvecchio",
+      "dannunzio-alcyone",
+      "dannunzio-paradisiaco",
+      "aboito-libro-versi",
+      "praga-penombre",
+      "stecchetti-postuma",
+      "aganoor-leggenda-eterna",
+      "dannunzio-figlia-iorio",
+      "giacosa-partita-scacchi",
+      "gozzano-via-rifugio",
+      "gozzano-colloqui",
+      "onofri-liriche",
+      "dannunzio-merope"
+     ],
+     "4": [
+      "boccaccio-filostrato",
+      "boccaccio-teseida",
+      "pulci-morgante",
+      "boiardo-innamorato",
+      "ariosto-furioso",
+      "tasso-liberata",
+      "poliziano-stanze",
+      "alamanni-coltivazione",
+      "colonna-rime",
+      "berni-rime",
+      "ariosto-satire",
+      "marino-adone",
+      "tassoni-secchia",
+      "lippi-malmantile",
+      "marinisti-lirica",
+      "arcadia-lirica",
+      "paolini-rime",
+      "parini-giorno",
+      "parini-odi",
+      "foscolo-carmi",
+      "monti-bassvilliana",
+      "pindemonte-poesie-campestri",
+      "leopardi-canti",
+      "manzoni-inni-sacri",
+      "saluzzo-ipazia",
+      "giusti-versi",
+      "carducci-odi-barbare",
+      "carducci-rime-nuove",
+      "negri-fatalita",
+      "rapisardi-lucifero",
+      "graf-danaidi",
+      "lara-versi",
+      "negri-esilio"
+     ],
+     "5": [
+      "giamboni-vizi-virtudi",
+      "dante-convivio",
+      "novellino",
+      "polo-milione-tuscan",
+      "compagni-cronica",
+      "villani-nuova-cronica",
+      "caterina-lettere",
+      "tilgher-caso"
+     ],
+     "6": [
+      "serao-fantasia",
+      "serao-ventre-napoli",
+      "imbriani-orsenigo",
+      "deledda-elias-portolu",
+      "pirandello-esclusa",
+      "pirandello-mattia-pascal",
+      "pirandello-vecchi-giovani",
+      "serao-suor-giovanna"
+     ],
+     "7": [
+      "colonna-hypnerotomachia",
+      "guicciardini-storia",
+      "sarpi-concilio",
+      "boccalini-ragguagli",
+      "beccaria-delitti",
+      "verri-piacere",
+      "gozzi-memorie",
+      "gioberti-rinnovamento",
+      "belgioioso-condizione-donne",
+      "marinetti-manifesti",
+      "slataper-confini",
+      "marinetti-cucina",
+      "gobetti-frusta-teatrale",
+      "gentile-manifesto",
+      "mussolini-dottrina",
+      "turati-pace-disarmo",
+      "gramsci-quaderno-1"
+     ],
+     "8": [
+      "petrarca-rvf",
+      "petrarca-triumphi",
+      "bembo-rime",
+      "stampa-rime",
+      "morra-rime",
+      "franco-rime",
+      "michelangelo-rime",
+      "tasso-rime",
+      "tasso-aminta",
+      "andreini-rime",
+      "maratti-rime",
+      "frugoni-versi-sciolti"
+     ],
+     "9": [
+      "lentini-rime",
+      "siciliani-rime",
+      "guittone-rime",
+      "guinizzelli-rime",
+      "cavalcanti-rime",
+      "cino-rime",
+      "rustico-rime",
+      "angiolieri-rime",
+      "latini-tesoretto",
+      "fiore",
+      "dante-rime",
+      "dante-commedia"
+     ],
+     "10": [
+      "passavanti-specchio",
+      "fioretti",
+      "leonardo-frammenti",
+      "machiavelli-principe",
+      "machiavelli-discorsi",
+      "dellacasa-galateo",
+      "machiavelli-istorie",
+      "guicciardini-ricordi",
+      "galilei-dialogo",
+      "muratori-difetti",
+      "verri-tortura",
+      "cuoco-saggio",
+      "leopardi-operette",
+      "leopardi-zibaldone",
+      "manzoni-morale-cattolica",
+      "balbo-speranze",
+      "mazzini-doveri",
+      "rosmini-cinque-piaghe",
+      "desanctis-storia",
+      "michelstaedter-persuasione",
+      "corradini-nuovo-impero",
+      "petrolini-celia",
+      "savinio-narrate",
+      "rosselli-scritti"
+     ],
+     "11": [
+      "goldoni-locandiera",
+      "goldoni-rusteghi",
+      "goldoni-baruffe"
+     ],
+     "12": [
+      "pirandello-cosi-e",
+      "pirandello-sei-personaggi",
+      "pirandello-enrico-iv",
+      "pirandello-vestire-ignudi",
+      "pirandello-ciascuno",
+      "pirandello-questa-sera",
+      "pirandello-giganti"
+     ],
+     "13": [
+      "dante-vita-nuova",
+      "boccaccio-decameron",
+      "sacchetti-trecentonovelle",
+      "lorenzo-opere",
+      "machiavelli-mandragola",
+      "ariosto-lena",
+      "straparola-notti",
+      "castiglione-cortegiano",
+      "gelli-circe",
+      "aretino-ragionamenti",
+      "cellini-vita",
+      "campanella-citta-sole",
+      "gasparo-gozzi-novellette",
+      "pirandello-serafino-gubbio",
+      "corazzini-liriche",
+      "michelstaedter-poesie",
+      "pirandello-uno-nessuno",
+      "pavese-paesi-tuoi",
+      "pavese-lavorare-stanca"
+     ],
+     "14": [
+      "bonvesin-tre-scritture",
+      "giacomino-jerusalem-babilonia",
+      "porta-poesie"
+     ],
+     "15": [
+      "bibbiena-calandria",
+      "maffei-merope",
+      "metastasio-didone",
+      "metastasio-olimpiade",
+      "alfieri-saul",
+      "alfieri-mirra",
+      "manzoni-carmagnola",
+      "pellico-francesca",
+      "verga-cavalleria"
+     ],
+     "16": [
+      "galiani-moneta",
+      "alfieri-vita",
+      "foscolo-ortis",
+      "averri-notti-romane",
+      "daponte-memorie",
+      "grossi-ildegonda",
+      "grossi-marco-visconti",
+      "dazeglio-fieramosca",
+      "tommaseo-fede-bellezza",
+      "guerrazzi-asino",
+      "cantu-novelle-lombarde",
+      "percoto-racconti",
+      "nievo-confessioni",
+      "berchet-lettera-semiseria",
+      "pellico-prigioni",
+      "teotochi-lettere",
+      "colletta-storia-napoli",
+      "cboito-senso",
+      "dossi-altrieri",
+      "neera-teresa",
+      "dannunzio-piacere",
+      "settembrini-ricordanze",
+      "abba-quarto-volturno",
+      "negri-solitarie",
+      "guglielminetti-ore-inutili",
+      "gozzano-cuna-mondo",
+      "serra-esame",
+      "deledda-cosima",
+      "negri-stella-mattutina",
+      "guglielminetti-porta-gioia",
+      "ojetti-mio-figlio"
+     ],
+     "17": [
+      "pirandello-liola"
+     ],
+     "18": [
+      "aretino-cortigiana"
+     ],
+     "19": [
+      "belli-sonetti",
+      "pascarella-sonetti",
+      "pascarella-scoperta"
+     ],
+     "20": [
+      "verga-capinera",
+      "verga-mastro-don-gesualdo",
+      "capuana-giacinta",
+      "capuana-roccaverdina",
+      "deroberto-vicere",
+      "tarchetti-fosca",
+      "collodi-pinocchio",
+      "sperani-fabbrica",
+      "salgari-corsaro-nero",
+      "vivanti-naja",
+      "panzini-lanterna",
+      "panzini-viaggio",
+      "morselli-favole",
+      "benelli-tignola",
+      "vivanti-sorella-messalina",
+      "panzini-io-cerco-moglie",
+      "marinetti-scatole-amore",
+      "marinetti-tamburo-fuoco"
+     ],
+     "21": [
+      "boccaccio-fiammetta",
+      "sannazaro-arcadia",
+      "grazzini-cene",
+      "alberti-famiglia",
+      "galilei-saggiatore",
+      "redi-esperienze",
+      "magalotti-china",
+      "tarabotti-inferno",
+      "marinella-nobilta",
+      "bartoli-uomo-lettere",
+      "vico-scienza-nuova",
+      "muratori-cristianesimo",
+      "algarotti-newtonianismo",
+      "leopardi-paralipomeni",
+      "manzoni-promessi-sposi",
+      "manzoni-colonna-infame"
+     ]
+    }
+   },
+   "tradition": {
+    "n_clusters": 139,
+    "ARI": 0.112,
+    "NMI": 0.821,
+    "ARI_null_p95": 0.008,
+    "clusters": {
+     "0": [
+      "guittone-rime",
+      "rustico-rime",
+      "latini-tesoretto"
+     ],
+     "1": [
+      "dellacasa-galateo",
+      "guicciardini-ricordi",
+      "leopardi-operette"
+     ],
+     "2": [
+      "marinetti-manifesti",
+      "marinetti-cucina",
+      "gobetti-frusta-teatrale",
+      "gramsci-quaderno-1"
+     ],
+     "3": [
+      "bembo-asolani",
+      "bembo-prose"
+     ],
+     "4": [
+      "guerrazzi-asino",
+      "percoto-racconti",
+      "nievo-confessioni",
+      "teotochi-lettere",
+      "guglielminetti-ore-inutili",
+      "guglielminetti-porta-gioia"
+     ],
+     "5": [
+      "alfieri-vita",
+      "daponte-memorie",
+      "grossi-ildegonda",
+      "grossi-marco-visconti",
+      "dazeglio-fieramosca"
+     ],
+     "6": [
+      "guinizzelli-rime",
+      "fiore"
+     ],
+     "7": [
+      "galiani-moneta",
+      "berchet-lettera-semiseria",
+      "settembrini-ricordanze",
+      "serra-esame",
+      "ojetti-mio-figlio"
+     ],
+     "8": [
+      "straparola-notti",
+      "cellini-vita"
+     ],
+     "9": [
+      "manzoni-morale-cattolica",
+      "mazzini-doveri",
+      "desanctis-storia",
+      "corradini-nuovo-impero"
+     ],
+     "10": [
+      "deroberto-vicere",
+      "sperani-fabbrica",
+      "salgari-corsaro-nero",
+      "marinetti-scatole-amore"
+     ],
+     "11": [
+      "galilei-dialogo",
+      "michelstaedter-persuasione"
+     ],
+     "12": [
+      "galilei-saggiatore",
+      "redi-esperienze",
+      "vico-scienza-nuova"
+     ],
+     "13": [
+      "demarchi-cappello-prete",
+      "fogazzaro-malombra",
+      "fogazzaro-piccolo-mondo",
+      "deledda-canne-vento",
+      "deledda-marianna-sirca",
+      "deledda-madre",
+      "deledda-fuga-egitto",
+      "deledda-annalena-bilsini",
+      "pavese-spiaggia"
+     ],
+     "14": [
+      "pavese-paesi-tuoi",
+      "pavese-lavorare-stanca"
+     ],
+     "15": [
+      "petrarca-rvf",
+      "petrarca-triumphi",
+      "franco-rime"
+     ],
+     "16": [
+      "giamboni-vizi-virtudi",
+      "dante-convivio",
+      "caterina-lettere"
+     ],
+     "17": [
+      "cavalcanti-rime",
+      "cino-rime",
+      "dante-rime",
+      "dante-commedia"
+     ],
+     "18": [
+      "petrolini-celia",
+      "savinio-narrate",
+      "rosselli-scritti"
+     ],
+     "19": [
+      "gozzi-memorie",
+      "gioberti-rinnovamento",
+      "slataper-confini"
+     ],
+     "20": [
+      "foscolo-ortis",
+      "tommaseo-fede-bellezza",
+      "pellico-prigioni"
+     ],
+     "21": [
+      "metastasio-didone",
+      "metastasio-olimpiade"
+     ],
+     "22": [
+      "sacchetti-trecentonovelle",
+      "lorenzo-opere"
+     ],
+     "23": [
+      "dannunzio-alcyone",
+      "aboito-libro-versi",
+      "dannunzio-merope"
+     ],
+     "24": [
+      "mussolini-dottrina",
+      "turati-pace-disarmo"
+     ],
+     "25": [
+      "alberti-famiglia",
+      "magalotti-china"
+     ],
+     "26": [
+      "beccaria-delitti",
+      "verri-piacere",
+      "belgioioso-condizione-donne"
+     ],
+     "27": [
+      "pulci-morgante",
+      "ariosto-furioso",
+      "berni-rime",
+      "lippi-malmantile"
+     ],
+     "28": [
+      "pirandello-questa-sera",
+      "pirandello-giganti"
+     ],
+     "29": [
+      "verga-capinera",
+      "collodi-pinocchio",
+      "morselli-favole"
+     ],
+     "30": [
+      "gozzi-turandot",
+      "giacosa-partita-scacchi"
+     ],
+     "31": [
+      "boccaccio-decameron",
+      "castiglione-cortegiano",
+      "gasparo-gozzi-novellette"
+     ],
+     "32": [
+      "cantu-novelle-lombarde",
+      "cboito-senso",
+      "neera-teresa",
+      "dannunzio-piacere",
+      "abba-quarto-volturno",
+      "negri-solitarie",
+      "deledda-cosima",
+      "negri-stella-mattutina"
+     ],
+     "33": [
+      "campana-canti-orfici",
+      "dannunzio-notturno"
+     ],
+     "34": [
+      "masuccio-novellino",
+      "bandello-novelle"
+     ],
+     "35": [
+      "imbriani-orsenigo"
+     ],
+     "36": [
+      "boccaccio-fiammetta",
+      "sannazaro-arcadia"
+     ],
+     "37": [
+      "pascarella-scoperta"
+     ],
+     "38": [
+      "verga-vita-dei-campi",
+      "verga-malavoglia",
+      "verga-novelle-rusticane"
+     ],
+     "39": [
+      "serao-fantasia",
+      "deledda-elias-portolu",
+      "pirandello-esclusa",
+      "pirandello-mattia-pascal",
+      "pirandello-vecchi-giovani"
+     ],
+     "40": [
+      "verga-mastro-don-gesualdo",
+      "capuana-giacinta",
+      "capuana-roccaverdina"
+     ],
+     "41": [
+      "tilgher-caso"
+     ],
+     "42": [
+      "pascarella-sonetti"
+     ],
+     "43": [
+      "gozzano-via-rifugio",
+      "gozzano-colloqui"
+     ],
+     "44": [
+      "machiavelli-principe",
+      "machiavelli-discorsi",
+      "machiavelli-istorie"
+     ],
+     "45": [
+      "pindemonte-poesie-campestri",
+      "leopardi-canti"
+     ],
+     "46": [
+      "verga-cavalleria"
+     ],
+     "47": [
+      "bartoli-uomo-lettere",
+      "manzoni-promessi-sposi",
+      "manzoni-colonna-infame"
+     ],
+     "48": [
+      "maffei-merope",
+      "manzoni-carmagnola"
+     ],
+     "49": [
+      "leopardi-zibaldone",
+      "balbo-speranze"
+     ],
+     "50": [
+      "benelli-tignola",
+      "panzini-io-cerco-moglie"
+     ],
+     "51": [
+      "tarchetti-fosca",
+      "vivanti-naja",
+      "panzini-lanterna",
+      "panzini-viaggio",
+      "vivanti-sorella-messalina"
+     ],
+     "52": [
+      "manzoni-adelchi",
+      "prati-edmenegarda",
+      "stecchetti-postuma"
+     ],
+     "53": [
+      "marinetti-tamburo-fuoco"
+     ],
+     "54": [
+      "pirandello-cosi-e",
+      "pirandello-sei-personaggi",
+      "pirandello-enrico-iv"
+     ],
+     "55": [
+      "dossi-altrieri"
+     ],
+     "56": [
+      "goldoni-rusteghi"
+     ],
+     "57": [
+      "dannunzio-figlia-iorio"
+     ],
+     "58": [
+      "bruno-cena",
+      "bruno-spaccio"
+     ],
+     "59": [
+      "onofri-liriche"
+     ],
+     "60": [
+      "deamicis-cuore",
+      "colombi-matrimonio",
+      "tozzi-bestie"
+     ],
+     "61": [
+      "poliziano-stanze",
+      "alamanni-coltivazione",
+      "marino-adone",
+      "marinisti-lirica",
+      "arcadia-lirica"
+     ],
+     "62": [
+      "fioretti",
+      "leonardo-frammenti"
+     ],
+     "63": [
+      "manzoni-inni-sacri"
+     ],
+     "64": [
+      "bembo-rime",
+      "stampa-rime"
+     ],
+     "65": [
+      "negri-fatalita",
+      "negri-esilio"
+     ],
+     "66": [
+      "tozzi-occhi-chiusi",
+      "tozzi-tre-croci",
+      "tozzi-podere",
+      "tozzi-giovani"
+     ],
+     "67": [
+      "alfieri-saul",
+      "alfieri-mirra"
+     ],
+     "68": [
+      "colonna-rime",
+      "paolini-rime"
+     ],
+     "69": [
+      "frugoni-versi-sciolti"
+     ],
+     "70": [
+      "colletta-storia-napoli",
+      "gozzano-cuna-mondo"
+     ],
+     "71": [
+      "ariosto-lena"
+     ],
+     "72": [
+      "sabadino-porretane"
+     ],
+     "73": [
+      "pirandello-liola"
+     ],
+     "74": [
+      "pirandello-serafino-gubbio",
+      "pirandello-uno-nessuno"
+     ],
+     "75": [
+      "aretino-cortigiana"
+     ],
+     "76": [
+      "porta-poesie"
+     ],
+     "77": [
+      "colonna-hypnerotomachia"
+     ],
+     "78": [
+      "aretino-ragionamenti"
+     ],
+     "79": [
+      "tasso-liberata",
+      "lara-versi"
+     ],
+     "80": [
+      "foscolo-carmi",
+      "giusti-versi",
+      "rapisardi-lucifero",
+      "graf-danaidi"
+     ],
+     "81": [
+      "pascoli-myricae",
+      "pascoli-castelvecchio"
+     ],
+     "82": [
+      "svevo-una-vita",
+      "svevo-senilita",
+      "svevo-coscienza",
+      "svevo-novella-vecchio"
+     ],
+     "83": [
+      "anonimo-romano-cronica"
+     ],
+     "84": [
+      "savonarola-poesie"
+     ],
+     "85": [
+      "jacopone-laude"
+     ],
+     "86": [
+      "andreini-lettere"
+     ],
+     "87": [
+      "meli-don-chisciotti"
+     ],
+     "88": [
+      "parini-giorno",
+      "parini-odi"
+     ],
+     "89": [
+      "dante-vita-nuova"
+     ],
+     "90": [
+      "villani-nuova-cronica"
+     ],
+     "91": [
+      "basile-cunto"
+     ],
+     "92": [
+      "tarabotti-inferno"
+     ],
+     "93": [
+      "michelangelo-rime"
+     ],
+     "94": [
+      "passavanti-specchio"
+     ],
+     "95": [
+      "pirandello-vestire-ignudi",
+      "pirandello-ciascuno"
+     ],
+     "96": [
+      "praga-penombre",
+      "aganoor-leggenda-eterna"
+     ],
+     "97": [
+      "lentini-rime",
+      "siciliani-rime"
+     ],
+     "98": [
+      "marinella-nobilta"
+     ],
+     "99": [
+      "tasso-aminta"
+     ],
+     "100": [
+      "boiardo-innamorato"
+     ],
+     "101": [
+      "novellino"
+     ],
+     "102": [
+      "guicciardini-storia",
+      "sarpi-concilio"
+     ],
+     "103": [
+      "michelstaedter-poesie"
+     ],
+     "104": [
+      "grazzini-cene"
+     ],
+     "105": [
+      "carducci-odi-barbare",
+      "carducci-rime-nuove"
+     ],
+     "106": [
+      "tasso-rime",
+      "andreini-rime",
+      "maratti-rime"
+     ],
+     "107": [
+      "boccalini-ragguagli"
+     ],
+     "108": [
+      "serao-suor-giovanna"
+     ],
+     "109": [
+      "boccaccio-filostrato",
+      "boccaccio-teseida"
+     ],
+     "110": [
+      "muratori-cristianesimo"
+     ],
+     "111": [
+      "bonvesin-tre-scritture"
+     ],
+     "112": [
+      "pellico-francesca"
+     ],
+     "113": [
+      "compagni-cronica"
+     ],
+     "114": [
+      "collenuccio-compendio"
+     ],
+     "115": [
+      "tornabuoni-laudi"
+     ],
+     "116": [
+      "bibbiena-calandria"
+     ],
+     "117": [
+      "algarotti-newtonianismo"
+     ],
+     "118": [
+      "leopardi-paralipomeni"
+     ],
+     "119": [
+      "angiolieri-rime"
+     ],
+     "120": [
+      "dannunzio-paradisiaco"
+     ],
+     "121": [
+      "gentile-manifesto"
+     ],
+     "122": [
+      "muratori-difetti"
+     ],
+     "123": [
+      "goldoni-baruffe"
+     ],
+     "124": [
+      "tassoni-secchia",
+      "monti-bassvilliana"
+     ],
+     "125": [
+      "belli-sonetti"
+     ],
+     "126": [
+      "corazzini-liriche"
+     ],
+     "127": [
+      "giacomino-jerusalem-babilonia"
+     ],
+     "128": [
+      "gelli-circe"
+     ],
+     "129": [
+      "polo-milione-tuscan"
+     ],
+     "130": [
+      "machiavelli-mandragola"
+     ],
+     "131": [
+      "campanella-citta-sole"
+     ],
+     "132": [
+      "goldoni-locandiera"
+     ],
+     "133": [
+      "morra-rime"
+     ],
+     "134": [
+      "averri-notti-romane"
+     ],
+     "135": [
+      "verri-tortura",
+      "cuoco-saggio",
+      "rosmini-cinque-piaghe"
+     ],
+     "136": [
+      "serao-ventre-napoli"
+     ],
+     "137": [
+      "ariosto-satire"
+     ],
+     "138": [
+      "saluzzo-ipazia"
+     ]
+    }
+   },
+   "form": {
+    "n_clusters": 4,
+    "ARI": 0.306,
+    "NMI": 0.409,
+    "ARI_null_p95": 0.008,
+    "clusters": {
+     "0": [
+      "jacopone-laude",
+      "giamboni-vizi-virtudi",
+      "dante-vita-nuova",
+      "dante-convivio",
+      "boccaccio-decameron",
+      "novellino",
+      "polo-milione-tuscan",
+      "sacchetti-trecentonovelle",
+      "compagni-cronica",
+      "villani-nuova-cronica",
+      "caterina-lettere",
+      "lorenzo-opere",
+      "tornabuoni-laudi",
+      "savonarola-poesie",
+      "machiavelli-mandragola",
+      "bibbiena-calandria",
+      "ariosto-lena",
+      "aretino-cortigiana",
+      "straparola-notti",
+      "castiglione-cortegiano",
+      "gelli-circe",
+      "aretino-ragionamenti",
+      "cellini-vita",
+      "campanella-citta-sole",
+      "maffei-merope",
+      "metastasio-didone",
+      "metastasio-olimpiade",
+      "goldoni-locandiera",
+      "goldoni-rusteghi",
+      "goldoni-baruffe",
+      "gozzi-turandot",
+      "alfieri-saul",
+      "alfieri-mirra",
+      "gasparo-gozzi-novellette",
+      "manzoni-adelchi",
+      "manzoni-carmagnola",
+      "pellico-francesca",
+      "prati-edmenegarda",
+      "pascoli-myricae",
+      "pascoli-castelvecchio",
+      "dannunzio-alcyone",
+      "dannunzio-paradisiaco",
+      "aboito-libro-versi",
+      "praga-penombre",
+      "stecchetti-postuma",
+      "aganoor-leggenda-eterna",
+      "verga-cavalleria",
+      "dannunzio-figlia-iorio",
+      "giacosa-partita-scacchi",
+      "pirandello-serafino-gubbio",
+      "pirandello-cosi-e",
+      "pirandello-liola",
+      "gozzano-via-rifugio",
+      "gozzano-colloqui",
+      "corazzini-liriche",
+      "onofri-liriche",
+      "dannunzio-merope",
+      "michelstaedter-poesie",
+      "pirandello-uno-nessuno",
+      "pirandello-sei-personaggi",
+      "pirandello-enrico-iv",
+      "pirandello-vestire-ignudi",
+      "pirandello-ciascuno",
+      "pirandello-questa-sera",
+      "pirandello-giganti",
+      "pavese-paesi-tuoi",
+      "pavese-lavorare-stanca",
+      "tilgher-caso"
+     ],
+     "1": [
+      "boccaccio-fiammetta",
+      "passavanti-specchio",
+      "fioretti",
+      "sannazaro-arcadia",
+      "colonna-hypnerotomachia",
+      "bembo-asolani",
+      "masuccio-novellino",
+      "sabadino-porretane",
+      "bandello-novelle",
+      "grazzini-cene",
+      "alberti-famiglia",
+      "leonardo-frammenti",
+      "machiavelli-principe",
+      "machiavelli-discorsi",
+      "bembo-prose",
+      "dellacasa-galateo",
+      "bruno-cena",
+      "bruno-spaccio",
+      "machiavelli-istorie",
+      "guicciardini-storia",
+      "guicciardini-ricordi",
+      "collenuccio-compendio",
+      "galilei-saggiatore",
+      "galilei-dialogo",
+      "redi-esperienze",
+      "magalotti-china",
+      "sarpi-concilio",
+      "boccalini-ragguagli",
+      "tarabotti-inferno",
+      "marinella-nobilta",
+      "andreini-lettere",
+      "bartoli-uomo-lettere",
+      "vico-scienza-nuova",
+      "muratori-difetti",
+      "muratori-cristianesimo",
+      "algarotti-newtonianismo",
+      "beccaria-delitti",
+      "verri-tortura",
+      "verri-piacere",
+      "gozzi-memorie",
+      "cuoco-saggio",
+      "leopardi-operette",
+      "leopardi-zibaldone",
+      "leopardi-paralipomeni",
+      "manzoni-promessi-sposi",
+      "manzoni-colonna-infame",
+      "manzoni-morale-cattolica",
+      "balbo-speranze",
+      "mazzini-doveri",
+      "gioberti-rinnovamento",
+      "rosmini-cinque-piaghe",
+      "belgioioso-condizione-donne",
+      "desanctis-storia",
+      "marinetti-manifesti",
+      "michelstaedter-persuasione",
+      "slataper-confini",
+      "corradini-nuovo-impero",
+      "petrolini-celia",
+      "savinio-narrate",
+      "marinetti-cucina",
+      "gobetti-frusta-teatrale",
+      "gentile-manifesto",
+      "mussolini-dottrina",
+      "turati-pace-disarmo",
+      "rosselli-scritti",
+      "gramsci-quaderno-1"
+     ],
+     "2": [
+      "bonvesin-tre-scritture",
+      "giacomino-jerusalem-babilonia",
+      "lentini-rime",
+      "siciliani-rime",
+      "guittone-rime",
+      "guinizzelli-rime",
+      "cavalcanti-rime",
+      "cino-rime",
+      "rustico-rime",
+      "angiolieri-rime",
+      "latini-tesoretto",
+      "fiore",
+      "dante-rime",
+      "dante-commedia",
+      "petrarca-rvf",
+      "petrarca-triumphi",
+      "boccaccio-filostrato",
+      "boccaccio-teseida",
+      "pulci-morgante",
+      "boiardo-innamorato",
+      "ariosto-furioso",
+      "tasso-liberata",
+      "poliziano-stanze",
+      "alamanni-coltivazione",
+      "bembo-rime",
+      "stampa-rime",
+      "colonna-rime",
+      "morra-rime",
+      "franco-rime",
+      "michelangelo-rime",
+      "tasso-rime",
+      "berni-rime",
+      "ariosto-satire",
+      "tasso-aminta",
+      "marino-adone",
+      "tassoni-secchia",
+      "lippi-malmantile",
+      "andreini-rime",
+      "marinisti-lirica",
+      "basile-cunto",
+      "arcadia-lirica",
+      "maratti-rime",
+      "paolini-rime",
+      "frugoni-versi-sciolti",
+      "parini-giorno",
+      "parini-odi",
+      "meli-don-chisciotti",
+      "foscolo-carmi",
+      "monti-bassvilliana",
+      "pindemonte-poesie-campestri",
+      "leopardi-canti",
+      "manzoni-inni-sacri",
+      "saluzzo-ipazia",
+      "giusti-versi",
+      "porta-poesie",
+      "belli-sonetti",
+      "carducci-odi-barbare",
+      "carducci-rime-nuove",
+      "negri-fatalita",
+      "rapisardi-lucifero",
+      "graf-danaidi",
+      "lara-versi",
+      "pascarella-sonetti",
+      "pascarella-scoperta",
+      "negri-esilio"
+     ],
+     "3": [
+      "anonimo-romano-cronica",
+      "galiani-moneta",
+      "alfieri-vita",
+      "foscolo-ortis",
+      "averri-notti-romane",
+      "daponte-memorie",
+      "grossi-ildegonda",
+      "grossi-marco-visconti",
+      "dazeglio-fieramosca",
+      "tommaseo-fede-bellezza",
+      "guerrazzi-asino",
+      "cantu-novelle-lombarde",
+      "percoto-racconti",
+      "nievo-confessioni",
+      "berchet-lettera-semiseria",
+      "pellico-prigioni",
+      "teotochi-lettere",
+      "colletta-storia-napoli",
+      "campana-canti-orfici",
+      "verga-capinera",
+      "verga-vita-dei-campi",
+      "verga-malavoglia",
+      "verga-novelle-rusticane",
+      "verga-mastro-don-gesualdo",
+      "capuana-giacinta",
+      "capuana-roccaverdina",
+      "deroberto-vicere",
+      "serao-fantasia",
+      "serao-ventre-napoli",
+      "tarchetti-fosca",
+      "cboito-senso",
+      "dossi-altrieri",
+      "imbriani-orsenigo",
+      "deamicis-cuore",
+      "collodi-pinocchio",
+      "demarchi-cappello-prete",
+      "neera-teresa",
+      "colombi-matrimonio",
+      "sperani-fabbrica",
+      "salgari-corsaro-nero",
+      "fogazzaro-malombra",
+      "fogazzaro-piccolo-mondo",
+      "dannunzio-piacere",
+      "svevo-una-vita",
+      "svevo-senilita",
+      "deledda-elias-portolu",
+      "deledda-canne-vento",
+      "settembrini-ricordanze",
+      "abba-quarto-volturno",
+      "pirandello-esclusa",
+      "pirandello-mattia-pascal",
+      "pirandello-vecchi-giovani",
+      "tozzi-bestie",
+      "tozzi-occhi-chiusi",
+      "tozzi-tre-croci",
+      "deledda-marianna-sirca",
+      "deledda-madre",
+      "serao-suor-giovanna",
+      "negri-solitarie",
+      "guglielminetti-ore-inutili",
+      "vivanti-naja",
+      "panzini-lanterna",
+      "panzini-viaggio",
+      "morselli-favole",
+      "gozzano-cuna-mondo",
+      "dannunzio-notturno",
+      "benelli-tignola",
+      "serra-esame",
+      "svevo-coscienza",
+      "svevo-novella-vecchio",
+      "tozzi-podere",
+      "tozzi-giovani",
+      "deledda-fuga-egitto",
+      "deledda-annalena-bilsini",
+      "deledda-cosima",
+      "negri-stella-mattutina",
+      "vivanti-sorella-messalina",
+      "guglielminetti-porta-gioia",
+      "panzini-io-cerco-moglie",
+      "ojetti-mio-figlio",
+      "marinetti-scatole-amore",
+      "pavese-spiaggia",
+      "marinetti-tamburo-fuoco"
+     ]
+    }
+   },
+   "period": {
+    "n_clusters": 9,
+    "ARI": 0.112,
+    "NMI": 0.25,
+    "ARI_null_p95": 0.01,
+    "clusters": {
+     "0": [
+      "bonvesin-tre-scritture",
+      "giacomino-jerusalem-babilonia",
+      "lentini-rime",
+      "siciliani-rime",
+      "guittone-rime",
+      "guinizzelli-rime",
+      "cavalcanti-rime",
+      "cino-rime",
+      "rustico-rime",
+      "angiolieri-rime",
+      "latini-tesoretto",
+      "fiore",
+      "dante-rime",
+      "dante-commedia",
+      "basile-cunto",
+      "meli-don-chisciotti",
+      "porta-poesie",
+      "belli-sonetti",
+      "pascarella-sonetti",
+      "pascarella-scoperta"
+     ],
+     "1": [
+      "boccaccio-fiammetta",
+      "passavanti-specchio",
+      "fioretti",
+      "sannazaro-arcadia",
+      "bembo-asolani",
+      "masuccio-novellino",
+      "sabadino-porretane",
+      "bandello-novelle",
+      "grazzini-cene",
+      "alberti-famiglia",
+      "leonardo-frammenti",
+      "machiavelli-principe",
+      "machiavelli-discorsi",
+      "bembo-prose",
+      "dellacasa-galateo",
+      "bruno-cena",
+      "bruno-spaccio",
+      "machiavelli-istorie",
+      "guicciardini-ricordi",
+      "collenuccio-compendio",
+      "galilei-saggiatore",
+      "galilei-dialogo",
+      "redi-esperienze",
+      "magalotti-china",
+      "tarabotti-inferno",
+      "marinella-nobilta",
+      "andreini-lettere",
+      "bartoli-uomo-lettere",
+      "vico-scienza-nuova",
+      "muratori-difetti",
+      "muratori-cristianesimo",
+      "algarotti-newtonianismo",
+      "verri-tortura",
+      "cuoco-saggio",
+      "leopardi-operette",
+      "leopardi-zibaldone",
+      "leopardi-paralipomeni",
+      "manzoni-promessi-sposi",
+      "manzoni-colonna-infame",
+      "manzoni-morale-cattolica",
+      "balbo-speranze",
+      "mazzini-doveri",
+      "rosmini-cinque-piaghe",
+      "desanctis-storia",
+      "michelstaedter-persuasione",
+      "corradini-nuovo-impero",
+      "petrolini-celia",
+      "savinio-narrate",
+      "rosselli-scritti"
+     ],
+     "2": [
+      "giamboni-vizi-virtudi",
+      "dante-vita-nuova",
+      "dante-convivio",
+      "boccaccio-decameron",
+      "novellino",
+      "polo-milione-tuscan",
+      "sacchetti-trecentonovelle",
+      "compagni-cronica",
+      "villani-nuova-cronica",
+      "caterina-lettere",
+      "lorenzo-opere",
+      "machiavelli-mandragola",
+      "ariosto-lena",
+      "aretino-cortigiana",
+      "straparola-notti",
+      "castiglione-cortegiano",
+      "gelli-circe",
+      "aretino-ragionamenti",
+      "cellini-vita",
+      "campanella-citta-sole",
+      "gasparo-gozzi-novellette",
+      "pirandello-serafino-gubbio",
+      "corazzini-liriche",
+      "michelstaedter-poesie",
+      "pirandello-uno-nessuno",
+      "pavese-paesi-tuoi",
+      "pavese-lavorare-stanca",
+      "tilgher-caso"
+     ],
+     "3": [
+      "anonimo-romano-cronica",
+      "galiani-moneta",
+      "alfieri-vita",
+      "foscolo-ortis",
+      "averri-notti-romane",
+      "daponte-memorie",
+      "grossi-ildegonda",
+      "grossi-marco-visconti",
+      "dazeglio-fieramosca",
+      "tommaseo-fede-bellezza",
+      "guerrazzi-asino",
+      "cantu-novelle-lombarde",
+      "percoto-racconti",
+      "nievo-confessioni",
+      "berchet-lettera-semiseria",
+      "pellico-prigioni",
+      "teotochi-lettere",
+      "colletta-storia-napoli",
+      "campana-canti-orfici",
+      "verga-capinera",
+      "verga-vita-dei-campi",
+      "verga-malavoglia",
+      "verga-novelle-rusticane",
+      "verga-mastro-don-gesualdo",
+      "capuana-giacinta",
+      "capuana-roccaverdina",
+      "deroberto-vicere",
+      "serao-fantasia",
+      "serao-ventre-napoli",
+      "tarchetti-fosca",
+      "cboito-senso",
+      "dossi-altrieri",
+      "imbriani-orsenigo",
+      "deamicis-cuore",
+      "collodi-pinocchio",
+      "demarchi-cappello-prete",
+      "neera-teresa",
+      "colombi-matrimonio",
+      "sperani-fabbrica",
+      "salgari-corsaro-nero",
+      "fogazzaro-malombra",
+      "fogazzaro-piccolo-mondo",
+      "dannunzio-piacere",
+      "svevo-una-vita",
+      "svevo-senilita",
+      "deledda-elias-portolu",
+      "deledda-canne-vento",
+      "settembrini-ricordanze",
+      "abba-quarto-volturno",
+      "pirandello-esclusa",
+      "pirandello-mattia-pascal",
+      "pirandello-vecchi-giovani",
+      "tozzi-bestie",
+      "tozzi-occhi-chiusi",
+      "tozzi-tre-croci",
+      "deledda-marianna-sirca",
+      "deledda-madre",
+      "serao-suor-giovanna",
+      "negri-solitarie",
+      "guglielminetti-ore-inutili",
+      "vivanti-naja",
+      "panzini-lanterna",
+      "panzini-viaggio",
+      "morselli-favole",
+      "gozzano-cuna-mondo",
+      "dannunzio-notturno",
+      "benelli-tignola",
+      "serra-esame",
+      "svevo-coscienza",
+      "svevo-novella-vecchio",
+      "tozzi-podere",
+      "tozzi-giovani",
+      "deledda-fuga-egitto",
+      "deledda-annalena-bilsini",
+      "deledda-cosima",
+      "negri-stella-mattutina",
+      "vivanti-sorella-messalina",
+      "guglielminetti-porta-gioia",
+      "panzini-io-cerco-moglie",
+      "ojetti-mio-figlio",
+      "marinetti-scatole-amore",
+      "pavese-spiaggia",
+      "marinetti-tamburo-fuoco"
+     ],
+     "4": [
+      "goldoni-locandiera",
+      "goldoni-rusteghi",
+      "goldoni-baruffe",
+      "pirandello-cosi-e",
+      "pirandello-sei-personaggi",
+      "pirandello-enrico-iv",
+      "pirandello-vestire-ignudi",
+      "pirandello-ciascuno",
+      "pirandello-questa-sera",
+      "pirandello-giganti"
+     ],
+     "5": [
+      "jacopone-laude",
+      "tornabuoni-laudi",
+      "savonarola-poesie",
+      "bibbiena-calandria",
+      "maffei-merope",
+      "metastasio-didone",
+      "metastasio-olimpiade",
+      "gozzi-turandot",
+      "alfieri-saul",
+      "alfieri-mirra",
+      "manzoni-adelchi",
+      "manzoni-carmagnola",
+      "pellico-francesca",
+      "prati-edmenegarda",
+      "pascoli-myricae",
+      "pascoli-castelvecchio",
+      "dannunzio-alcyone",
+      "dannunzio-paradisiaco",
+      "aboito-libro-versi",
+      "praga-penombre",
+      "stecchetti-postuma",
+      "aganoor-leggenda-eterna",
+      "verga-cavalleria",
+      "dannunzio-figlia-iorio",
+      "giacosa-partita-scacchi",
+      "gozzano-via-rifugio",
+      "gozzano-colloqui",
+      "onofri-liriche",
+      "dannunzio-merope"
+     ],
+     "6": [
+      "petrarca-rvf",
+      "petrarca-triumphi",
+      "boccaccio-filostrato",
+      "boccaccio-teseida",
+      "pulci-morgante",
+      "boiardo-innamorato",
+      "ariosto-furioso",
+      "tasso-liberata",
+      "poliziano-stanze",
+      "alamanni-coltivazione",
+      "bembo-rime",
+      "stampa-rime",
+      "colonna-rime",
+      "morra-rime",
+      "franco-rime",
+      "michelangelo-rime",
+      "tasso-rime",
+      "berni-rime",
+      "ariosto-satire",
+      "tasso-aminta",
+      "marino-adone",
+      "tassoni-secchia",
+      "lippi-malmantile",
+      "andreini-rime",
+      "marinisti-lirica",
+      "arcadia-lirica",
+      "maratti-rime",
+      "paolini-rime",
+      "frugoni-versi-sciolti",
+      "parini-giorno",
+      "parini-odi",
+      "foscolo-carmi",
+      "monti-bassvilliana",
+      "pindemonte-poesie-campestri",
+      "leopardi-canti",
+      "manzoni-inni-sacri",
+      "saluzzo-ipazia",
+      "giusti-versi",
+      "carducci-odi-barbare",
+      "carducci-rime-nuove",
+      "negri-fatalita",
+      "rapisardi-lucifero",
+      "graf-danaidi",
+      "lara-versi",
+      "negri-esilio"
+     ],
+     "7": [
+      "colonna-hypnerotomachia",
+      "guicciardini-storia",
+      "sarpi-concilio",
+      "boccalini-ragguagli",
+      "beccaria-delitti",
+      "verri-piacere",
+      "gozzi-memorie",
+      "gioberti-rinnovamento",
+      "belgioioso-condizione-donne",
+      "marinetti-manifesti",
+      "slataper-confini",
+      "marinetti-cucina",
+      "gobetti-frusta-teatrale",
+      "gentile-manifesto",
+      "mussolini-dottrina",
+      "turati-pace-disarmo",
+      "gramsci-quaderno-1"
+     ],
+     "8": [
+      "pirandello-liola"
+     ]
+    }
+   },
+   "movement": {
+    "n_clusters": 55,
+    "ARI": 0.111,
+    "NMI": 0.604,
+    "ARI_null_p95": 0.009,
+    "clusters": {
+     "0": [
+      "bonvesin-tre-scritture",
+      "giacomino-jerusalem-babilonia"
+     ],
+     "1": [
+      "bibbiena-calandria",
+      "metastasio-didone",
+      "metastasio-olimpiade",
+      "pellico-francesca",
+      "verga-cavalleria"
+     ],
+     "2": [
+      "tornabuoni-laudi",
+      "dannunzio-alcyone",
+      "aboito-libro-versi",
+      "praga-penombre",
+      "aganoor-leggenda-eterna",
+      "onofri-liriche",
+      "dannunzio-merope"
+     ],
+     "3": [
+      "bembo-asolani",
+      "bembo-prose",
+      "bruno-cena",
+      "bruno-spaccio",
+      "andreini-lettere"
+     ],
+     "4": [
+      "guicciardini-storia",
+      "sarpi-concilio",
+      "beccaria-delitti",
+      "verri-piacere",
+      "gozzi-memorie",
+      "gioberti-rinnovamento",
+      "belgioioso-condizione-donne",
+      "slataper-confini",
+      "gentile-manifesto"
+     ],
+     "5": [
+      "tasso-liberata",
+      "tassoni-secchia",
+      "parini-giorno",
+      "parini-odi",
+      "monti-bassvilliana",
+      "carducci-odi-barbare",
+      "carducci-rime-nuove",
+      "lara-versi"
+     ],
+     "6": [
+      "dante-vita-nuova",
+      "gelli-circe",
+      "aretino-ragionamenti",
+      "pavese-paesi-tuoi",
+      "pavese-lavorare-stanca"
+     ],
+     "7": [
+      "passavanti-specchio",
+      "fioretti",
+      "leonardo-frammenti",
+      "machiavelli-principe",
+      "machiavelli-discorsi",
+      "machiavelli-istorie",
+      "galilei-dialogo",
+      "michelstaedter-persuasione"
+     ],
+     "8": [
+      "campana-canti-orfici",
+      "svevo-una-vita",
+      "svevo-senilita",
+      "dannunzio-notturno",
+      "svevo-coscienza",
+      "svevo-novella-vecchio"
+     ],
+     "9": [
+      "boccaccio-decameron",
+      "sacchetti-trecentonovelle",
+      "lorenzo-opere",
+      "straparola-notti",
+      "castiglione-cortegiano",
+      "cellini-vita",
+      "campanella-citta-sole",
+      "gasparo-gozzi-novellette"
+     ],
+     "10": [
+      "dellacasa-galateo",
+      "guicciardini-ricordi",
+      "muratori-difetti",
+      "leopardi-operette",
+      "leopardi-zibaldone",
+      "balbo-speranze"
+     ],
+     "11": [
+      "verga-vita-dei-campi",
+      "verga-malavoglia",
+      "verga-novelle-rusticane",
+      "deamicis-cuore",
+      "demarchi-cappello-prete",
+      "colombi-matrimonio",
+      "fogazzaro-malombra",
+      "fogazzaro-piccolo-mondo",
+      "deledda-canne-vento",
+      "tozzi-bestie",
+      "tozzi-occhi-chiusi",
+      "tozzi-tre-croci",
+      "deledda-marianna-sirca",
+      "deledda-madre",
+      "tozzi-podere",
+      "tozzi-giovani",
+      "deledda-fuga-egitto",
+      "deledda-annalena-bilsini",
+      "pavese-spiaggia"
+     ],
+     "12": [
+      "bembo-rime",
+      "stampa-rime",
+      "morra-rime",
+      "frugoni-versi-sciolti"
+     ],
+     "13": [
+      "masuccio-novellino",
+      "sabadino-porretane",
+      "bandello-novelle",
+      "collenuccio-compendio"
+     ],
+     "14": [
+      "petrarca-rvf",
+      "petrarca-triumphi",
+      "franco-rime",
+      "michelangelo-rime",
+      "tasso-rime",
+      "andreini-rime",
+      "maratti-rime"
+     ],
+     "15": [
+      "giamboni-vizi-virtudi",
+      "dante-convivio",
+      "novellino",
+      "polo-milione-tuscan",
+      "compagni-cronica",
+      "caterina-lettere"
+     ],
+     "16": [
+      "maffei-merope",
+      "alfieri-saul",
+      "alfieri-mirra",
+      "manzoni-carmagnola"
+     ],
+     "17": [
+      "alberti-famiglia",
+      "galilei-saggiatore",
+      "redi-esperienze",
+      "magalotti-china",
+      "tarabotti-inferno",
+      "vico-scienza-nuova"
+     ],
+     "18": [
+      "porta-poesie"
+     ],
+     "19": [
+      "belli-sonetti",
+      "pascarella-sonetti",
+      "pascarella-scoperta"
+     ],
+     "20": [
+      "tilgher-caso"
+     ],
+     "21": [
+      "goldoni-rusteghi",
+      "goldoni-baruffe"
+     ],
+     "22": [
+      "averri-notti-romane",
+      "cantu-novelle-lombarde",
+      "colletta-storia-napoli",
+      "cboito-senso",
+      "dossi-altrieri",
+      "neera-teresa",
+      "dannunzio-piacere",
+      "abba-quarto-volturno",
+      "negri-solitarie",
+      "gozzano-cuna-mondo",
+      "deledda-cosima",
+      "negri-stella-mattutina"
+     ],
+     "23": [
+      "boccaccio-fiammetta",
+      "sannazaro-arcadia",
+      "muratori-cristianesimo",
+      "algarotti-newtonianismo",
+      "leopardi-paralipomeni"
+     ],
+     "24": [
+      "guittone-rime",
+      "cavalcanti-rime",
+      "cino-rime",
+      "rustico-rime",
+      "latini-tesoretto",
+      "dante-rime",
+      "dante-commedia"
+     ],
+     "25": [
+      "gozzi-turandot",
+      "manzoni-adelchi",
+      "prati-edmenegarda",
+      "stecchetti-postuma",
+      "giacosa-partita-scacchi",
+      "gozzano-via-rifugio",
+      "gozzano-colloqui"
+     ],
+     "26": [
+      "verri-tortura",
+      "cuoco-saggio",
+      "manzoni-morale-cattolica",
+      "mazzini-doveri",
+      "rosmini-cinque-piaghe",
+      "desanctis-storia",
+      "corradini-nuovo-impero",
+      "petrolini-celia",
+      "savinio-narrate",
+      "rosselli-scritti"
+     ],
+     "27": [
+      "verga-capinera",
+      "tarchetti-fosca",
+      "collodi-pinocchio",
+      "vivanti-naja",
+      "panzini-lanterna",
+      "panzini-viaggio",
+      "morselli-favole",
+      "benelli-tignola",
+      "vivanti-sorella-messalina",
+      "panzini-io-cerco-moglie",
+      "marinetti-tamburo-fuoco"
+     ],
+     "28": [
+      "marinetti-manifesti",
+      "marinetti-cucina",
+      "gobetti-frusta-teatrale",
+      "mussolini-dottrina",
+      "turati-pace-disarmo",
+      "gramsci-quaderno-1"
+     ],
+     "29": [
+      "angiolieri-rime"
+     ],
+     "30": [
+      "boccaccio-filostrato",
+      "boccaccio-teseida",
+      "pulci-morgante",
+      "boiardo-innamorato",
+      "ariosto-furioso",
+      "berni-rime",
+      "ariosto-satire",
+      "lippi-malmantile"
+     ],
+     "31": [
+      "savonarola-poesie",
+      "pascoli-myricae",
+      "pascoli-castelvecchio",
+      "dannunzio-paradisiaco",
+      "dannunzio-figlia-iorio"
+     ],
+     "32": [
+      "goldoni-locandiera"
+     ],
+     "33": [
+      "serao-fantasia",
+      "serao-ventre-napoli",
+      "deledda-elias-portolu",
+      "pirandello-esclusa",
+      "pirandello-mattia-pascal",
+      "pirandello-vecchi-giovani",
+      "serao-suor-giovanna"
+     ],
+     "34": [
+      "verga-mastro-don-gesualdo",
+      "capuana-giacinta",
+      "capuana-roccaverdina",
+      "deroberto-vicere",
+      "sperani-fabbrica",
+      "salgari-corsaro-nero",
+      "marinetti-scatole-amore"
+     ],
+     "35": [
+      "imbriani-orsenigo"
+     ],
+     "36": [
+      "pirandello-liola"
+     ],
+     "37": [
+      "aretino-cortigiana"
+     ],
+     "38": [
+      "colonna-hypnerotomachia"
+     ],
+     "39": [
+      "galiani-moneta",
+      "foscolo-ortis",
+      "tommaseo-fede-bellezza",
+      "berchet-lettera-semiseria",
+      "pellico-prigioni",
+      "settembrini-ricordanze",
+      "serra-esame",
+      "ojetti-mio-figlio"
+     ],
+     "40": [
+      "foscolo-carmi",
+      "pindemonte-poesie-campestri",
+      "leopardi-canti",
+      "manzoni-inni-sacri",
+      "saluzzo-ipazia",
+      "giusti-versi",
+      "negri-fatalita",
+      "rapisardi-lucifero",
+      "graf-danaidi",
+      "negri-esilio"
+     ],
+     "41": [
+      "anonimo-romano-cronica"
+     ],
+     "42": [
+      "jacopone-laude"
+     ],
+     "43": [
+      "meli-don-chisciotti"
+     ],
+     "44": [
+      "villani-nuova-cronica"
+     ],
+     "45": [
+      "basile-cunto"
+     ],
+     "46": [
+      "machiavelli-mandragola",
+      "ariosto-lena",
+      "pirandello-serafino-gubbio",
+      "corazzini-liriche",
+      "pirandello-uno-nessuno"
+     ],
+     "47": [
+      "alfieri-vita",
+      "daponte-memorie",
+      "grossi-ildegonda",
+      "grossi-marco-visconti",
+      "dazeglio-fieramosca",
+      "guerrazzi-asino",
+      "percoto-racconti",
+      "nievo-confessioni",
+      "teotochi-lettere",
+      "guglielminetti-ore-inutili",
+      "guglielminetti-porta-gioia"
+     ],
+     "48": [
+      "lentini-rime",
+      "siciliani-rime",
+      "guinizzelli-rime",
+      "fiore"
+     ],
+     "49": [
+      "tasso-aminta"
+     ],
+     "50": [
+      "grazzini-cene",
+      "marinella-nobilta",
+      "bartoli-uomo-lettere",
+      "manzoni-promessi-sposi",
+      "manzoni-colonna-infame"
+     ],
+     "51": [
+      "michelstaedter-poesie"
+     ],
+     "52": [
+      "pirandello-cosi-e",
+      "pirandello-sei-personaggi",
+      "pirandello-enrico-iv",
+      "pirandello-vestire-ignudi",
+      "pirandello-ciascuno",
+      "pirandello-questa-sera",
+      "pirandello-giganti"
+     ],
+     "53": [
+      "boccalini-ragguagli"
+     ],
+     "54": [
+      "poliziano-stanze",
+      "alamanni-coltivazione",
+      "colonna-rime",
+      "marino-adone",
+      "marinisti-lirica",
+      "arcadia-lirica",
+      "paolini-rime"
+     ]
+    }
+   }
+  },
+  "B": {
+   "genre": {
+    "n_clusters": 22,
+    "ARI": 0.098,
+    "NMI": 0.3,
+    "ARI_null_p95": 0.025,
+    "clusters": {
+     "0": [
+      "jacopone-laude",
+      "lentini-rime",
+      "siciliani-rime",
+      "guittone-rime",
+      "guinizzelli-rime",
+      "cavalcanti-rime",
+      "cino-rime",
+      "rustico-rime",
+      "angiolieri-rime",
+      "latini-tesoretto",
+      "fiore",
+      "giamboni-vizi-virtudi",
+      "dante-vita-nuova",
+      "dante-rime",
+      "dante-convivio",
+      "dante-commedia",
+      "petrarca-rvf",
+      "petrarca-triumphi",
+      "boccaccio-filostrato",
+      "boccaccio-teseida",
+      "boccaccio-fiammetta",
+      "boccaccio-decameron",
+      "polo-milione-tuscan",
+      "sacchetti-trecentonovelle",
+      "passavanti-specchio",
+      "caterina-lettere",
+      "pulci-morgante",
+      "boiardo-innamorato",
+      "ariosto-furioso",
+      "tasso-liberata",
+      "poliziano-stanze",
+      "alamanni-coltivazione",
+      "lorenzo-opere",
+      "bembo-rime",
+      "stampa-rime",
+      "colonna-rime",
+      "morra-rime",
+      "franco-rime",
+      "michelangelo-rime",
+      "tasso-rime",
+      "berni-rime",
+      "ariosto-satire",
+      "tornabuoni-laudi",
+      "savonarola-poesie",
+      "sannazaro-arcadia",
+      "colonna-hypnerotomachia",
+      "bembo-asolani",
+      "tasso-aminta",
+      "machiavelli-mandragola",
+      "bibbiena-calandria",
+      "ariosto-lena",
+      "aretino-cortigiana",
+      "masuccio-novellino",
+      "sabadino-porretane",
+      "bandello-novelle",
+      "straparola-notti",
+      "grazzini-cene",
+      "alberti-famiglia",
+      "leonardo-frammenti",
+      "castiglione-cortegiano",
+      "bembo-prose",
+      "dellacasa-galateo",
+      "aretino-ragionamenti",
+      "bruno-cena",
+      "bruno-spaccio",
+      "guicciardini-ricordi",
+      "cellini-vita",
+      "marino-adone",
+      "tassoni-secchia",
+      "lippi-malmantile",
+      "andreini-rime",
+      "marinisti-lirica",
+      "basile-cunto",
+      "campanella-citta-sole",
+      "redi-esperienze",
+      "magalotti-china",
+      "tarabotti-inferno",
+      "marinella-nobilta",
+      "andreini-lettere",
+      "bartoli-uomo-lettere",
+      "arcadia-lirica",
+      "maratti-rime",
+      "paolini-rime",
+      "frugoni-versi-sciolti",
+      "parini-giorno",
+      "parini-odi",
+      "muratori-cristianesimo",
+      "algarotti-newtonianismo",
+      "gasparo-gozzi-novellette",
+      "gozzi-memorie",
+      "alfieri-vita",
+      "foscolo-ortis",
+      "foscolo-carmi",
+      "monti-bassvilliana",
+      "pindemonte-poesie-campestri",
+      "averri-notti-romane",
+      "daponte-memorie",
+      "leopardi-canti",
+      "leopardi-operette",
+      "leopardi-paralipomeni",
+      "manzoni-promessi-sposi",
+      "manzoni-adelchi",
+      "manzoni-carmagnola",
+      "manzoni-inni-sacri",
+      "grossi-ildegonda",
+      "prati-edmenegarda",
+      "saluzzo-ipazia",
+      "giusti-versi",
+      "porta-poesie",
+      "belli-sonetti",
+      "grossi-marco-visconti",
+      "dazeglio-fieramosca",
+      "tommaseo-fede-bellezza",
+      "guerrazzi-asino",
+      "cantu-novelle-lombarde",
+      "percoto-racconti",
+      "nievo-confessioni",
+      "berchet-lettera-semiseria",
+      "pellico-prigioni",
+      "carducci-odi-barbare",
+      "carducci-rime-nuove",
+      "pascoli-myricae",
+      "pascoli-castelvecchio",
+      "dannunzio-alcyone",
+      "dannunzio-paradisiaco",
+      "negri-fatalita",
+      "campana-canti-orfici",
+      "aboito-libro-versi",
+      "praga-penombre",
+      "stecchetti-postuma",
+      "rapisardi-lucifero",
+      "graf-danaidi",
+      "lara-versi",
+      "aganoor-leggenda-eterna",
+      "pascarella-sonetti",
+      "pascarella-scoperta",
+      "verga-capinera",
+      "verga-vita-dei-campi",
+      "verga-malavoglia",
+      "verga-novelle-rusticane",
+      "verga-mastro-don-gesualdo",
+      "capuana-giacinta",
+      "capuana-roccaverdina",
+      "deroberto-vicere",
+      "serao-fantasia",
+      "serao-ventre-napoli",
+      "tarchetti-fosca",
+      "cboito-senso",
+      "dossi-altrieri",
+      "imbriani-orsenigo",
+      "deamicis-cuore",
+      "demarchi-cappello-prete",
+      "neera-teresa",
+      "colombi-matrimonio",
+      "sperani-fabbrica",
+      "fogazzaro-malombra",
+      "fogazzaro-piccolo-mondo",
+      "dannunzio-piacere",
+      "dannunzio-figlia-iorio",
+      "giacosa-partita-scacchi",
+      "svevo-una-vita",
+      "svevo-senilita",
+      "deledda-elias-portolu",
+      "deledda-canne-vento",
+      "settembrini-ricordanze",
+      "abba-quarto-volturno",
+      "desanctis-storia",
+      "pirandello-esclusa",
+      "pirandello-mattia-pascal",
+      "pirandello-vecchi-giovani",
+      "pirandello-serafino-gubbio",
+      "pirandello-cosi-e",
+      "gozzano-via-rifugio",
+      "gozzano-colloqui",
+      "corazzini-liriche",
+      "onofri-liriche",
+      "negri-esilio",
+      "dannunzio-merope",
+      "michelstaedter-poesie",
+      "marinetti-manifesti",
+      "tozzi-bestie",
+      "tozzi-occhi-chiusi",
+      "tozzi-tre-croci",
+      "deledda-marianna-sirca",
+      "deledda-madre",
+      "serao-suor-giovanna",
+      "negri-solitarie",
+      "guglielminetti-ore-inutili",
+      "vivanti-naja",
+      "panzini-lanterna",
+      "panzini-viaggio",
+      "morselli-favole",
+      "gozzano-cuna-mondo",
+      "dannunzio-notturno",
+      "benelli-tignola",
+      "serra-esame",
+      "corradini-nuovo-impero",
+      "pirandello-uno-nessuno",
+      "pirandello-sei-personaggi",
+      "pirandello-enrico-iv",
+      "pirandello-vestire-ignudi",
+      "pirandello-ciascuno",
+      "pirandello-questa-sera",
+      "pirandello-giganti",
+      "svevo-coscienza",
+      "svevo-novella-vecchio",
+      "tozzi-podere",
+      "tozzi-giovani",
+      "deledda-fuga-egitto",
+      "deledda-annalena-bilsini",
+      "deledda-cosima",
+      "negri-stella-mattutina",
+      "vivanti-sorella-messalina",
+      "guglielminetti-porta-gioia",
+      "panzini-io-cerco-moglie",
+      "ojetti-mio-figlio",
+      "marinetti-scatole-amore",
+      "pavese-paesi-tuoi",
+      "pavese-spiaggia",
+      "pavese-lavorare-stanca",
+      "petrolini-celia",
+      "savinio-narrate",
+      "gobetti-frusta-teatrale",
+      "rosselli-scritti",
+      "gramsci-quaderno-1"
+     ],
+     "1": [
+      "novellino",
+      "compagni-cronica",
+      "villani-nuova-cronica",
+      "anonimo-romano-cronica",
+      "machiavelli-principe",
+      "machiavelli-discorsi",
+      "machiavelli-istorie",
+      "guicciardini-storia",
+      "collenuccio-compendio",
+      "sarpi-concilio",
+      "boccalini-ragguagli",
+      "vico-scienza-nuova",
+      "muratori-difetti",
+      "galiani-moneta",
+      "beccaria-delitti",
+      "verri-tortura",
+      "cuoco-saggio",
+      "leopardi-zibaldone",
+      "manzoni-colonna-infame",
+      "manzoni-morale-cattolica",
+      "colletta-storia-napoli",
+      "balbo-speranze",
+      "gioberti-rinnovamento",
+      "rosmini-cinque-piaghe"
+     ],
+     "2": [
+      "verri-piacere",
+      "mazzini-doveri",
+      "belgioioso-condizione-donne",
+      "michelstaedter-persuasione"
+     ],
+     "3": [
+      "gozzi-turandot",
+      "alfieri-saul",
+      "alfieri-mirra",
+      "pellico-francesca"
+     ],
+     "4": [
+      "maffei-merope",
+      "metastasio-didone",
+      "metastasio-olimpiade"
+     ],
+     "5": [
+      "goldoni-rusteghi",
+      "goldoni-baruffe"
+     ],
+     "6": [
+      "gentile-manifesto",
+      "mussolini-dottrina"
+     ],
+     "7": [
+      "verga-cavalleria"
+     ],
+     "8": [
+      "meli-don-chisciotti",
+      "pirandello-liola"
+     ],
+     "9": [
+      "bonvesin-tre-scritture",
+      "giacomino-jerusalem-babilonia"
+     ],
+     "10": [
+      "turati-pace-disarmo"
+     ],
+     "11": [
+      "marinetti-tamburo-fuoco"
+     ],
+     "12": [
+      "collodi-pinocchio"
+     ],
+     "13": [
+      "marinetti-cucina"
+     ],
+     "14": [
+      "galilei-saggiatore",
+      "galilei-dialogo"
+     ],
+     "15": [
+      "gelli-circe"
+     ],
+     "16": [
+      "teotochi-lettere"
+     ],
+     "17": [
+      "fioretti"
+     ],
+     "18": [
+      "slataper-confini"
+     ],
+     "19": [
+      "tilgher-caso"
+     ],
+     "20": [
+      "salgari-corsaro-nero"
+     ],
+     "21": [
+      "goldoni-locandiera"
+     ]
+    }
+   },
+   "tradition": {
+    "n_clusters": 139,
+    "ARI": 0.161,
+    "NMI": 0.806,
+    "ARI_null_p95": 0.016,
+    "clusters": {
+     "0": [
+      "jacopone-laude",
+      "caterina-lettere"
+     ],
+     "1": [
+      "cino-rime",
+      "colonna-rime",
+      "tasso-rime",
+      "ariosto-satire",
+      "sannazaro-arcadia",
+      "andreini-rime",
+      "marinisti-lirica",
+      "arcadia-lirica",
+      "maratti-rime",
+      "paolini-rime",
+      "frugoni-versi-sciolti",
+      "parini-giorno",
+      "parini-odi",
+      "foscolo-carmi",
+      "monti-bassvilliana",
+      "pindemonte-poesie-campestri",
+      "leopardi-canti",
+      "saluzzo-ipazia",
+      "giusti-versi",
+      "carducci-odi-barbare",
+      "carducci-rime-nuove",
+      "dannunzio-alcyone",
+      "negri-fatalita",
+      "aboito-libro-versi",
+      "praga-penombre",
+      "stecchetti-postuma",
+      "rapisardi-lucifero",
+      "graf-danaidi",
+      "lara-versi",
+      "onofri-liriche"
+     ],
+     "2": [
+      "machiavelli-istorie",
+      "guicciardini-storia",
+      "collenuccio-compendio",
+      "colletta-storia-napoli"
+     ],
+     "3": [
+      "percoto-racconti",
+      "verga-vita-dei-campi",
+      "verga-malavoglia",
+      "verga-novelle-rusticane",
+      "verga-mastro-don-gesualdo",
+      "capuana-roccaverdina",
+      "deroberto-vicere",
+      "deamicis-cuore",
+      "sperani-fabbrica",
+      "fogazzaro-piccolo-mondo",
+      "pirandello-vecchi-giovani"
+     ],
+     "4": [
+      "settembrini-ricordanze",
+      "abba-quarto-volturno"
+     ],
+     "5": [
+      "leonardo-frammenti",
+      "bruno-cena",
+      "bruno-spaccio",
+      "bartoli-uomo-lettere",
+      "leopardi-operette"
+     ],
+     "6": [
+      "alberti-famiglia",
+      "castiglione-cortegiano",
+      "dellacasa-galateo"
+     ],
+     "7": [
+      "tozzi-occhi-chiusi",
+      "deledda-marianna-sirca",
+      "deledda-madre",
+      "deledda-fuga-egitto",
+      "deledda-annalena-bilsini"
+     ],
+     "8": [
+      "machiavelli-principe",
+      "machiavelli-discorsi",
+      "boccalini-ragguagli"
+     ],
+     "9": [
+      "lippi-malmantile",
+      "leopardi-paralipomeni"
+     ],
+     "10": [
+      "capuana-giacinta",
+      "serao-fantasia",
+      "tarchetti-fosca",
+      "cboito-senso",
+      "neera-teresa",
+      "colombi-matrimonio",
+      "fogazzaro-malombra",
+      "dannunzio-piacere",
+      "pirandello-esclusa",
+      "pirandello-mattia-pascal",
+      "pirandello-serafino-gubbio",
+      "negri-solitarie",
+      "guglielminetti-ore-inutili",
+      "pirandello-uno-nessuno",
+      "svevo-coscienza",
+      "svevo-novella-vecchio",
+      "tozzi-giovani",
+      "negri-stella-mattutina",
+      "vivanti-sorella-messalina",
+      "guglielminetti-porta-gioia"
+     ],
+     "11": [
+      "mussolini-dottrina"
+     ],
+     "12": [
+      "gobetti-frusta-teatrale"
+     ],
+     "13": [
+      "tozzi-tre-croci",
+      "tozzi-podere"
+     ],
+     "14": [
+      "cuoco-saggio",
+      "balbo-speranze",
+      "gioberti-rinnovamento"
+     ],
+     "15": [
+      "boccaccio-teseida",
+      "poliziano-stanze",
+      "marino-adone"
+     ],
+     "16": [
+      "lentini-rime",
+      "siciliani-rime",
+      "guittone-rime",
+      "guinizzelli-rime",
+      "cavalcanti-rime",
+      "rustico-rime",
+      "angiolieri-rime",
+      "latini-tesoretto",
+      "fiore",
+      "dante-rime",
+      "dante-commedia",
+      "petrarca-rvf",
+      "petrarca-triumphi",
+      "boccaccio-fiammetta",
+      "lorenzo-opere",
+      "bembo-rime",
+      "stampa-rime",
+      "franco-rime",
+      "michelangelo-rime",
+      "bembo-asolani",
+      "andreini-lettere"
+     ],
+     "17": [
+      "panzini-lanterna",
+      "panzini-viaggio",
+      "panzini-io-cerco-moglie",
+      "ojetti-mio-figlio",
+      "marinetti-scatole-amore"
+     ],
+     "18": [
+      "pavese-paesi-tuoi"
+     ],
+     "19": [
+      "manzoni-morale-cattolica",
+      "rosmini-cinque-piaghe"
+     ],
+     "20": [
+      "pirandello-giganti"
+     ],
+     "21": [
+      "turati-pace-disarmo"
+     ],
+     "22": [
+      "michelstaedter-persuasione"
+     ],
+     "23": [
+      "marinetti-tamburo-fuoco"
+     ],
+     "24": [
+      "deledda-cosima"
+     ],
+     "25": [
+      "serao-suor-giovanna"
+     ],
+     "26": [
+      "pirandello-questa-sera"
+     ],
+     "27": [
+      "gentile-manifesto"
+     ],
+     "28": [
+      "pascoli-myricae",
+      "pascoli-castelvecchio",
+      "dannunzio-paradisiaco",
+      "campana-canti-orfici",
+      "aganoor-leggenda-eterna",
+      "gozzano-via-rifugio",
+      "gozzano-colloqui",
+      "corazzini-liriche",
+      "negri-esilio",
+      "tozzi-bestie",
+      "dannunzio-notturno"
+     ],
+     "29": [
+      "belli-sonetti",
+      "pascarella-sonetti",
+      "pascarella-scoperta"
+     ],
+     "30": [
+      "galilei-saggiatore",
+      "galilei-dialogo"
+     ],
+     "31": [
+      "pavese-lavorare-stanca"
+     ],
+     "32": [
+      "gozzi-memorie",
+      "alfieri-vita",
+      "daponte-memorie",
+      "pellico-prigioni"
+     ],
+     "33": [
+      "tornabuoni-laudi",
+      "savonarola-poesie"
+     ],
+     "34": [
+      "rosselli-scritti"
+     ],
+     "35": [
+      "benelli-tignola"
+     ],
+     "36": [
+      "boccaccio-decameron",
+      "sacchetti-trecentonovelle",
+      "berni-rime",
+      "masuccio-novellino",
+      "bandello-novelle",
+      "straparola-notti",
+      "cellini-vita",
+      "gasparo-gozzi-novellette",
+      "manzoni-promessi-sposi",
+      "grossi-marco-visconti",
+      "dazeglio-fieramosca",
+      "guerrazzi-asino",
+      "cantu-novelle-lombarde",
+      "nievo-confessioni"
+     ],
+     "37": [
+      "dannunzio-figlia-iorio"
+     ],
+     "38": [
+      "slataper-confini"
+     ],
+     "39": [
+      "tilgher-caso"
+     ],
+     "40": [
+      "verri-tortura",
+      "manzoni-colonna-infame"
+     ],
+     "41": [
+      "deledda-elias-portolu"
+     ],
+     "42": [
+      "verga-capinera"
+     ],
+     "43": [
+      "goldoni-locandiera"
+     ],
+     "44": [
+      "goldoni-rusteghi"
+     ],
+     "45": [
+      "pirandello-liola"
+     ],
+     "46": [
+      "gozzano-cuna-mondo"
+     ],
+     "47": [
+      "pavese-spiaggia"
+     ],
+     "48": [
+      "vico-scienza-nuova"
+     ],
+     "49": [
+      "svevo-senilita"
+     ],
+     "50": [
+      "maffei-merope"
+     ],
+     "51": [
+      "giacosa-partita-scacchi"
+     ],
+     "52": [
+      "belgioioso-condizione-donne"
+     ],
+     "53": [
+      "pirandello-vestire-ignudi"
+     ],
+     "54": [
+      "serra-esame"
+     ],
+     "55": [
+      "marinetti-cucina"
+     ],
+     "56": [
+      "dannunzio-merope"
+     ],
+     "57": [
+      "manzoni-adelchi",
+      "manzoni-carmagnola"
+     ],
+     "58": [
+      "pulci-morgante",
+      "ariosto-furioso",
+      "tasso-liberata",
+      "tassoni-secchia"
+     ],
+     "59": [
+      "dossi-altrieri"
+     ],
+     "60": [
+      "vivanti-naja"
+     ],
+     "61": [
+      "desanctis-storia"
+     ],
+     "62": [
+      "savinio-narrate"
+     ],
+     "63": [
+      "verga-cavalleria"
+     ],
+     "64": [
+      "pirandello-sei-personaggi"
+     ],
+     "65": [
+      "pellico-francesca"
+     ],
+     "66": [
+      "morselli-favole"
+     ],
+     "67": [
+      "gramsci-quaderno-1"
+     ],
+     "68": [
+      "foscolo-ortis",
+      "tommaseo-fede-bellezza"
+     ],
+     "69": [
+      "mazzini-doveri"
+     ],
+     "70": [
+      "dante-vita-nuova"
+     ],
+     "71": [
+      "fioretti"
+     ],
+     "72": [
+      "basile-cunto"
+     ],
+     "73": [
+      "meli-don-chisciotti"
+     ],
+     "74": [
+      "pirandello-cosi-e"
+     ],
+     "75": [
+      "alfieri-mirra"
+     ],
+     "76": [
+      "galiani-moneta"
+     ],
+     "77": [
+      "deledda-canne-vento"
+     ],
+     "78": [
+      "michelstaedter-poesie"
+     ],
+     "79": [
+      "gozzi-turandot"
+     ],
+     "80": [
+      "muratori-cristianesimo"
+     ],
+     "81": [
+      "alamanni-coltivazione"
+     ],
+     "82": [
+      "redi-esperienze"
+     ],
+     "83": [
+      "campanella-citta-sole"
+     ],
+     "84": [
+      "salgari-corsaro-nero"
+     ],
+     "85": [
+      "metastasio-olimpiade"
+     ],
+     "86": [
+      "muratori-difetti"
+     ],
+     "87": [
+      "sabadino-porretane"
+     ],
+     "88": [
+      "giacomino-jerusalem-babilonia"
+     ],
+     "89": [
+      "boiardo-innamorato"
+     ],
+     "90": [
+      "metastasio-didone"
+     ],
+     "91": [
+      "verri-piacere"
+     ],
+     "92": [
+      "passavanti-specchio"
+     ],
+     "93": [
+      "sarpi-concilio"
+     ],
+     "94": [
+      "averri-notti-romane"
+     ],
+     "95": [
+      "colonna-hypnerotomachia"
+     ],
+     "96": [
+      "marinetti-manifesti"
+     ],
+     "97": [
+      "goldoni-baruffe"
+     ],
+     "98": [
+      "tasso-aminta"
+     ],
+     "99": [
+      "grazzini-cene"
+     ],
+     "100": [
+      "algarotti-newtonianismo"
+     ],
+     "101": [
+      "tarabotti-inferno"
+     ],
+     "102": [
+      "marinella-nobilta"
+     ],
+     "103": [
+      "aretino-ragionamenti"
+     ],
+     "104": [
+      "collodi-pinocchio"
+     ],
+     "105": [
+      "bibbiena-calandria"
+     ],
+     "106": [
+      "manzoni-inni-sacri"
+     ],
+     "107": [
+      "machiavelli-mandragola"
+     ],
+     "108": [
+      "imbriani-orsenigo"
+     ],
+     "109": [
+      "svevo-una-vita"
+     ],
+     "110": [
+      "novellino"
+     ],
+     "111": [
+      "petrolini-celia"
+     ],
+     "112": [
+      "pirandello-enrico-iv"
+     ],
+     "113": [
+      "aretino-cortigiana"
+     ],
+     "114": [
+      "magalotti-china"
+     ],
+     "115": [
+      "boccaccio-filostrato"
+     ],
+     "116": [
+      "pirandello-ciascuno"
+     ],
+     "117": [
+      "ariosto-lena"
+     ],
+     "118": [
+      "grossi-ildegonda"
+     ],
+     "119": [
+      "dante-convivio"
+     ],
+     "120": [
+      "serao-ventre-napoli"
+     ],
+     "121": [
+      "giamboni-vizi-virtudi"
+     ],
+     "122": [
+      "bembo-prose"
+     ],
+     "123": [
+      "bonvesin-tre-scritture"
+     ],
+     "124": [
+      "alfieri-saul"
+     ],
+     "125": [
+      "corradini-nuovo-impero"
+     ],
+     "126": [
+      "polo-milione-tuscan"
+     ],
+     "127": [
+      "gelli-circe"
+     ],
+     "128": [
+      "porta-poesie"
+     ],
+     "129": [
+      "prati-edmenegarda"
+     ],
+     "130": [
+      "demarchi-cappello-prete"
+     ],
+     "131": [
+      "anonimo-romano-cronica"
+     ],
+     "132": [
+      "morra-rime"
+     ],
+     "133": [
+      "beccaria-delitti"
+     ],
+     "134": [
+      "berchet-lettera-semiseria"
+     ],
+     "135": [
+      "guicciardini-ricordi"
+     ],
+     "136": [
+      "teotochi-lettere"
+     ],
+     "137": [
+      "leopardi-zibaldone"
+     ],
+     "138": [
+      "compagni-cronica",
+      "villani-nuova-cronica"
+     ]
+    }
+   },
+   "form": {
+    "n_clusters": 4,
+    "ARI": -0.016,
+    "NMI": 0.019,
+    "ARI_null_p95": 0.018,
+    "clusters": {
+     "0": [
+      "jacopone-laude",
+      "bonvesin-tre-scritture",
+      "giacomino-jerusalem-babilonia",
+      "lentini-rime",
+      "siciliani-rime",
+      "guittone-rime",
+      "guinizzelli-rime",
+      "cavalcanti-rime",
+      "cino-rime",
+      "rustico-rime",
+      "angiolieri-rime",
+      "latini-tesoretto",
+      "fiore",
+      "giamboni-vizi-virtudi",
+      "dante-vita-nuova",
+      "dante-rime",
+      "dante-convivio",
+      "dante-commedia",
+      "petrarca-rvf",
+      "petrarca-triumphi",
+      "boccaccio-filostrato",
+      "boccaccio-teseida",
+      "boccaccio-fiammetta",
+      "boccaccio-decameron",
+      "novellino",
+      "polo-milione-tuscan",
+      "sacchetti-trecentonovelle",
+      "compagni-cronica",
+      "villani-nuova-cronica",
+      "anonimo-romano-cronica",
+      "passavanti-specchio",
+      "fioretti",
+      "caterina-lettere",
+      "pulci-morgante",
+      "boiardo-innamorato",
+      "ariosto-furioso",
+      "tasso-liberata",
+      "poliziano-stanze",
+      "alamanni-coltivazione",
+      "lorenzo-opere",
+      "bembo-rime",
+      "stampa-rime",
+      "colonna-rime",
+      "morra-rime",
+      "franco-rime",
+      "michelangelo-rime",
+      "tasso-rime",
+      "berni-rime",
+      "ariosto-satire",
+      "tornabuoni-laudi",
+      "savonarola-poesie",
+      "sannazaro-arcadia",
+      "colonna-hypnerotomachia",
+      "bembo-asolani",
+      "tasso-aminta",
+      "machiavelli-mandragola",
+      "bibbiena-calandria",
+      "ariosto-lena",
+      "aretino-cortigiana",
+      "masuccio-novellino",
+      "sabadino-porretane",
+      "bandello-novelle",
+      "straparola-notti",
+      "grazzini-cene",
+      "alberti-famiglia",
+      "leonardo-frammenti",
+      "machiavelli-principe",
+      "machiavelli-discorsi",
+      "castiglione-cortegiano",
+      "bembo-prose",
+      "dellacasa-galateo",
+      "gelli-circe",
+      "aretino-ragionamenti",
+      "bruno-cena",
+      "bruno-spaccio",
+      "machiavelli-istorie",
+      "guicciardini-storia",
+      "guicciardini-ricordi",
+      "collenuccio-compendio",
+      "cellini-vita",
+      "marino-adone",
+      "tassoni-secchia",
+      "lippi-malmantile",
+      "andreini-rime",
+      "marinisti-lirica",
+      "basile-cunto",
+      "campanella-citta-sole",
+      "galilei-saggiatore",
+      "galilei-dialogo",
+      "redi-esperienze",
+      "magalotti-china",
+      "sarpi-concilio",
+      "boccalini-ragguagli",
+      "tarabotti-inferno",
+      "marinella-nobilta",
+      "andreini-lettere",
+      "bartoli-uomo-lettere",
+      "arcadia-lirica",
+      "maratti-rime",
+      "paolini-rime",
+      "frugoni-versi-sciolti",
+      "maffei-merope",
+      "metastasio-didone",
+      "metastasio-olimpiade",
+      "goldoni-locandiera",
+      "goldoni-rusteghi",
+      "goldoni-baruffe",
+      "gozzi-turandot",
+      "alfieri-saul",
+      "alfieri-mirra",
+      "parini-giorno",
+      "parini-odi",
+      "meli-don-chisciotti",
+      "vico-scienza-nuova",
+      "muratori-difetti",
+      "muratori-cristianesimo",
+      "algarotti-newtonianismo",
+      "galiani-moneta",
+      "beccaria-delitti",
+      "verri-tortura",
+      "verri-piacere",
+      "gasparo-gozzi-novellette",
+      "gozzi-memorie",
+      "alfieri-vita",
+      "foscolo-ortis",
+      "foscolo-carmi",
+      "monti-bassvilliana",
+      "pindemonte-poesie-campestri",
+      "averri-notti-romane",
+      "cuoco-saggio",
+      "daponte-memorie",
+      "leopardi-canti",
+      "leopardi-operette",
+      "leopardi-zibaldone",
+      "leopardi-paralipomeni",
+      "manzoni-promessi-sposi",
+      "manzoni-adelchi",
+      "manzoni-carmagnola",
+      "manzoni-inni-sacri",
+      "manzoni-colonna-infame",
+      "manzoni-morale-cattolica",
+      "pellico-francesca",
+      "grossi-ildegonda",
+      "prati-edmenegarda",
+      "saluzzo-ipazia",
+      "giusti-versi",
+      "porta-poesie",
+      "belli-sonetti",
+      "grossi-marco-visconti",
+      "dazeglio-fieramosca",
+      "tommaseo-fede-bellezza",
+      "guerrazzi-asino",
+      "cantu-novelle-lombarde",
+      "percoto-racconti",
+      "nievo-confessioni",
+      "berchet-lettera-semiseria",
+      "pellico-prigioni",
+      "teotochi-lettere",
+      "colletta-storia-napoli",
+      "balbo-speranze",
+      "mazzini-doveri",
+      "gioberti-rinnovamento",
+      "rosmini-cinque-piaghe",
+      "carducci-odi-barbare",
+      "carducci-rime-nuove",
+      "pascoli-myricae",
+      "pascoli-castelvecchio",
+      "dannunzio-alcyone",
+      "dannunzio-paradisiaco",
+      "negri-fatalita",
+      "campana-canti-orfici",
+      "aboito-libro-versi",
+      "praga-penombre",
+      "stecchetti-postuma",
+      "rapisardi-lucifero",
+      "graf-danaidi",
+      "lara-versi",
+      "aganoor-leggenda-eterna",
+      "pascarella-sonetti",
+      "pascarella-scoperta",
+      "verga-capinera",
+      "verga-vita-dei-campi",
+      "verga-malavoglia",
+      "verga-novelle-rusticane",
+      "verga-cavalleria",
+      "verga-mastro-don-gesualdo",
+      "capuana-giacinta",
+      "capuana-roccaverdina",
+      "deroberto-vicere",
+      "serao-fantasia",
+      "serao-ventre-napoli",
+      "tarchetti-fosca",
+      "cboito-senso",
+      "dossi-altrieri",
+      "imbriani-orsenigo",
+      "deamicis-cuore",
+      "collodi-pinocchio",
+      "demarchi-cappello-prete",
+      "neera-teresa",
+      "colombi-matrimonio",
+      "sperani-fabbrica",
+      "salgari-corsaro-nero",
+      "fogazzaro-malombra",
+      "fogazzaro-piccolo-mondo",
+      "dannunzio-piacere",
+      "dannunzio-figlia-iorio",
+      "giacosa-partita-scacchi",
+      "svevo-una-vita",
+      "svevo-senilita",
+      "deledda-elias-portolu",
+      "deledda-canne-vento",
+      "settembrini-ricordanze",
+      "abba-quarto-volturno",
+      "belgioioso-condizione-donne",
+      "desanctis-storia",
+      "pirandello-esclusa",
+      "pirandello-mattia-pascal",
+      "pirandello-vecchi-giovani",
+      "pirandello-serafino-gubbio",
+      "pirandello-cosi-e",
+      "pirandello-liola",
+      "gozzano-via-rifugio",
+      "gozzano-colloqui",
+      "corazzini-liriche",
+      "onofri-liriche",
+      "negri-esilio",
+      "dannunzio-merope",
+      "michelstaedter-poesie",
+      "marinetti-manifesti",
+      "tozzi-bestie",
+      "tozzi-occhi-chiusi",
+      "tozzi-tre-croci",
+      "deledda-marianna-sirca",
+      "deledda-madre",
+      "serao-suor-giovanna",
+      "negri-solitarie",
+      "guglielminetti-ore-inutili",
+      "vivanti-naja",
+      "panzini-lanterna",
+      "panzini-viaggio",
+      "morselli-favole",
+      "gozzano-cuna-mondo",
+      "dannunzio-notturno",
+      "benelli-tignola",
+      "michelstaedter-persuasione",
+      "serra-esame",
+      "corradini-nuovo-impero",
+      "pirandello-uno-nessuno",
+      "pirandello-sei-personaggi",
+      "pirandello-enrico-iv",
+      "pirandello-vestire-ignudi",
+      "pirandello-ciascuno",
+      "pirandello-questa-sera",
+      "pirandello-giganti",
+      "svevo-coscienza",
+      "svevo-novella-vecchio",
+      "tozzi-podere",
+      "tozzi-giovani",
+      "deledda-fuga-egitto",
+      "deledda-annalena-bilsini",
+      "deledda-cosima",
+      "negri-stella-mattutina",
+      "vivanti-sorella-messalina",
+      "guglielminetti-porta-gioia",
+      "panzini-io-cerco-moglie",
+      "ojetti-mio-figlio",
+      "marinetti-scatole-amore",
+      "pavese-paesi-tuoi",
+      "pavese-spiaggia",
+      "pavese-lavorare-stanca",
+      "marinetti-tamburo-fuoco",
+      "petrolini-celia",
+      "savinio-narrate",
+      "marinetti-cucina",
+      "gobetti-frusta-teatrale",
+      "rosselli-scritti",
+      "gramsci-quaderno-1"
+     ],
+     "1": [
+      "tilgher-caso"
+     ],
+     "2": [
+      "gentile-manifesto",
+      "mussolini-dottrina",
+      "turati-pace-disarmo"
+     ],
+     "3": [
+      "slataper-confini"
+     ]
+    }
+   },
+   "period": {
+    "n_clusters": 9,
+    "ARI": 0.003,
+    "NMI": 0.08,
+    "ARI_null_p95": 0.003,
+    "clusters": {
+     "0": [
+      "jacopone-laude",
+      "bonvesin-tre-scritture",
+      "giacomino-jerusalem-babilonia",
+      "lentini-rime",
+      "siciliani-rime",
+      "guittone-rime",
+      "guinizzelli-rime",
+      "cavalcanti-rime",
+      "cino-rime",
+      "rustico-rime",
+      "angiolieri-rime",
+      "latini-tesoretto",
+      "fiore",
+      "giamboni-vizi-virtudi",
+      "dante-vita-nuova",
+      "dante-rime",
+      "dante-convivio",
+      "dante-commedia",
+      "petrarca-rvf",
+      "petrarca-triumphi",
+      "boccaccio-filostrato",
+      "boccaccio-teseida",
+      "boccaccio-fiammetta",
+      "boccaccio-decameron",
+      "novellino",
+      "polo-milione-tuscan",
+      "sacchetti-trecentonovelle",
+      "compagni-cronica",
+      "villani-nuova-cronica",
+      "anonimo-romano-cronica",
+      "passavanti-specchio",
+      "caterina-lettere",
+      "pulci-morgante",
+      "boiardo-innamorato",
+      "ariosto-furioso",
+      "tasso-liberata",
+      "poliziano-stanze",
+      "alamanni-coltivazione",
+      "lorenzo-opere",
+      "bembo-rime",
+      "stampa-rime",
+      "colonna-rime",
+      "morra-rime",
+      "franco-rime",
+      "michelangelo-rime",
+      "tasso-rime",
+      "berni-rime",
+      "ariosto-satire",
+      "tornabuoni-laudi",
+      "savonarola-poesie",
+      "sannazaro-arcadia",
+      "colonna-hypnerotomachia",
+      "bembo-asolani",
+      "tasso-aminta",
+      "machiavelli-mandragola",
+      "bibbiena-calandria",
+      "ariosto-lena",
+      "aretino-cortigiana",
+      "masuccio-novellino",
+      "sabadino-porretane",
+      "bandello-novelle",
+      "straparola-notti",
+      "grazzini-cene",
+      "alberti-famiglia",
+      "leonardo-frammenti",
+      "machiavelli-principe",
+      "machiavelli-discorsi",
+      "castiglione-cortegiano",
+      "bembo-prose",
+      "dellacasa-galateo",
+      "gelli-circe",
+      "aretino-ragionamenti",
+      "bruno-cena",
+      "bruno-spaccio",
+      "machiavelli-istorie",
+      "guicciardini-storia",
+      "guicciardini-ricordi",
+      "collenuccio-compendio",
+      "cellini-vita",
+      "marino-adone",
+      "tassoni-secchia",
+      "lippi-malmantile",
+      "andreini-rime",
+      "marinisti-lirica",
+      "basile-cunto",
+      "campanella-citta-sole",
+      "galilei-saggiatore",
+      "galilei-dialogo",
+      "redi-esperienze",
+      "magalotti-china",
+      "sarpi-concilio",
+      "boccalini-ragguagli",
+      "tarabotti-inferno",
+      "marinella-nobilta",
+      "andreini-lettere",
+      "bartoli-uomo-lettere",
+      "arcadia-lirica",
+      "maratti-rime",
+      "paolini-rime",
+      "frugoni-versi-sciolti",
+      "maffei-merope",
+      "metastasio-didone",
+      "metastasio-olimpiade",
+      "gozzi-turandot",
+      "alfieri-saul",
+      "alfieri-mirra",
+      "parini-giorno",
+      "parini-odi",
+      "vico-scienza-nuova",
+      "muratori-difetti",
+      "muratori-cristianesimo",
+      "algarotti-newtonianismo",
+      "galiani-moneta",
+      "beccaria-delitti",
+      "verri-tortura",
+      "verri-piacere",
+      "gasparo-gozzi-novellette",
+      "gozzi-memorie",
+      "alfieri-vita",
+      "foscolo-ortis",
+      "foscolo-carmi",
+      "monti-bassvilliana",
+      "pindemonte-poesie-campestri",
+      "averri-notti-romane",
+      "cuoco-saggio",
+      "daponte-memorie",
+      "leopardi-canti",
+      "leopardi-operette",
+      "leopardi-zibaldone",
+      "leopardi-paralipomeni",
+      "manzoni-promessi-sposi",
+      "manzoni-adelchi",
+      "manzoni-carmagnola",
+      "manzoni-inni-sacri",
+      "manzoni-colonna-infame",
+      "manzoni-morale-cattolica",
+      "pellico-francesca",
+      "grossi-ildegonda",
+      "prati-edmenegarda",
+      "saluzzo-ipazia",
+      "giusti-versi",
+      "porta-poesie",
+      "belli-sonetti",
+      "grossi-marco-visconti",
+      "dazeglio-fieramosca",
+      "tommaseo-fede-bellezza",
+      "guerrazzi-asino",
+      "cantu-novelle-lombarde",
+      "percoto-racconti",
+      "nievo-confessioni",
+      "berchet-lettera-semiseria",
+      "pellico-prigioni",
+      "colletta-storia-napoli",
+      "balbo-speranze",
+      "mazzini-doveri",
+      "gioberti-rinnovamento",
+      "rosmini-cinque-piaghe",
+      "carducci-odi-barbare",
+      "carducci-rime-nuove",
+      "pascoli-myricae",
+      "pascoli-castelvecchio",
+      "dannunzio-alcyone",
+      "dannunzio-paradisiaco",
+      "negri-fatalita",
+      "campana-canti-orfici",
+      "aboito-libro-versi",
+      "praga-penombre",
+      "stecchetti-postuma",
+      "rapisardi-lucifero",
+      "graf-danaidi",
+      "lara-versi",
+      "aganoor-leggenda-eterna",
+      "pascarella-sonetti",
+      "pascarella-scoperta",
+      "verga-capinera",
+      "verga-vita-dei-campi",
+      "verga-malavoglia",
+      "verga-novelle-rusticane",
+      "verga-cavalleria",
+      "verga-mastro-don-gesualdo",
+      "capuana-giacinta",
+      "capuana-roccaverdina",
+      "deroberto-vicere",
+      "serao-fantasia",
+      "serao-ventre-napoli",
+      "tarchetti-fosca",
+      "cboito-senso",
+      "dossi-altrieri",
+      "imbriani-orsenigo",
+      "deamicis-cuore",
+      "collodi-pinocchio",
+      "demarchi-cappello-prete",
+      "neera-teresa",
+      "colombi-matrimonio",
+      "sperani-fabbrica",
+      "salgari-corsaro-nero",
+      "fogazzaro-malombra",
+      "fogazzaro-piccolo-mondo",
+      "dannunzio-piacere",
+      "dannunzio-figlia-iorio",
+      "giacosa-partita-scacchi",
+      "svevo-una-vita",
+      "svevo-senilita",
+      "deledda-elias-portolu",
+      "deledda-canne-vento",
+      "settembrini-ricordanze",
+      "abba-quarto-volturno",
+      "belgioioso-condizione-donne",
+      "desanctis-storia",
+      "pirandello-esclusa",
+      "pirandello-mattia-pascal",
+      "pirandello-vecchi-giovani",
+      "pirandello-serafino-gubbio",
+      "pirandello-cosi-e",
+      "gozzano-via-rifugio",
+      "gozzano-colloqui",
+      "corazzini-liriche",
+      "onofri-liriche",
+      "negri-esilio",
+      "dannunzio-merope",
+      "michelstaedter-poesie",
+      "marinetti-manifesti",
+      "tozzi-bestie",
+      "tozzi-occhi-chiusi",
+      "tozzi-tre-croci",
+      "deledda-marianna-sirca",
+      "deledda-madre",
+      "serao-suor-giovanna",
+      "negri-solitarie",
+      "guglielminetti-ore-inutili",
+      "vivanti-naja",
+      "panzini-lanterna",
+      "panzini-viaggio",
+      "morselli-favole",
+      "gozzano-cuna-mondo",
+      "dannunzio-notturno",
+      "benelli-tignola",
+      "michelstaedter-persuasione",
+      "serra-esame",
+      "corradini-nuovo-impero",
+      "pirandello-uno-nessuno",
+      "pirandello-sei-personaggi",
+      "pirandello-enrico-iv",
+      "pirandello-vestire-ignudi",
+      "pirandello-ciascuno",
+      "pirandello-questa-sera",
+      "pirandello-giganti",
+      "svevo-coscienza",
+      "svevo-novella-vecchio",
+      "tozzi-podere",
+      "tozzi-giovani",
+      "deledda-fuga-egitto",
+      "deledda-annalena-bilsini",
+      "deledda-cosima",
+      "negri-stella-mattutina",
+      "vivanti-sorella-messalina",
+      "guglielminetti-porta-gioia",
+      "panzini-io-cerco-moglie",
+      "ojetti-mio-figlio",
+      "marinetti-scatole-amore",
+      "pavese-paesi-tuoi",
+      "pavese-spiaggia",
+      "pavese-lavorare-stanca",
+      "marinetti-tamburo-fuoco",
+      "petrolini-celia",
+      "savinio-narrate",
+      "gobetti-frusta-teatrale",
+      "rosselli-scritti",
+      "gramsci-quaderno-1"
+     ],
+     "1": [
+      "meli-don-chisciotti",
+      "pirandello-liola"
+     ],
+     "2": [
+      "goldoni-locandiera",
+      "goldoni-rusteghi",
+      "goldoni-baruffe"
+     ],
+     "3": [
+      "slataper-confini"
+     ],
+     "4": [
+      "tilgher-caso"
+     ],
+     "5": [
+      "gentile-manifesto",
+      "mussolini-dottrina",
+      "turati-pace-disarmo"
+     ],
+     "6": [
+      "marinetti-cucina"
+     ],
+     "7": [
+      "teotochi-lettere"
+     ],
+     "8": [
+      "fioretti"
+     ]
+    }
+   },
+   "movement": {
+    "n_clusters": 55,
+    "ARI": 0.07,
+    "NMI": 0.518,
+    "ARI_null_p95": 0.009,
+    "clusters": {
+     "0": [
+      "lentini-rime",
+      "siciliani-rime",
+      "guittone-rime",
+      "guinizzelli-rime",
+      "cavalcanti-rime",
+      "cino-rime",
+      "rustico-rime",
+      "angiolieri-rime",
+      "latini-tesoretto",
+      "fiore",
+      "dante-vita-nuova",
+      "dante-rime",
+      "dante-convivio",
+      "dante-commedia",
+      "petrarca-rvf",
+      "petrarca-triumphi",
+      "boccaccio-filostrato",
+      "boccaccio-teseida",
+      "boccaccio-fiammetta",
+      "boccaccio-decameron",
+      "sacchetti-trecentonovelle",
+      "pulci-morgante",
+      "boiardo-innamorato",
+      "ariosto-furioso",
+      "tasso-liberata",
+      "poliziano-stanze",
+      "alamanni-coltivazione",
+      "lorenzo-opere",
+      "bembo-rime",
+      "stampa-rime",
+      "colonna-rime",
+      "morra-rime",
+      "franco-rime",
+      "michelangelo-rime",
+      "tasso-rime",
+      "berni-rime",
+      "ariosto-satire",
+      "sannazaro-arcadia",
+      "bembo-asolani",
+      "tasso-aminta",
+      "masuccio-novellino",
+      "sabadino-porretane",
+      "bandello-novelle",
+      "straparola-notti",
+      "alberti-famiglia",
+      "leonardo-frammenti",
+      "castiglione-cortegiano",
+      "bembo-prose",
+      "dellacasa-galateo",
+      "aretino-ragionamenti",
+      "bruno-cena",
+      "bruno-spaccio",
+      "guicciardini-ricordi",
+      "cellini-vita",
+      "marino-adone",
+      "tassoni-secchia",
+      "lippi-malmantile",
+      "andreini-rime",
+      "marinisti-lirica",
+      "tarabotti-inferno",
+      "marinella-nobilta",
+      "andreini-lettere",
+      "bartoli-uomo-lettere",
+      "arcadia-lirica",
+      "maratti-rime",
+      "paolini-rime",
+      "frugoni-versi-sciolti",
+      "parini-giorno",
+      "parini-odi",
+      "gasparo-gozzi-novellette",
+      "gozzi-memorie",
+      "alfieri-vita",
+      "foscolo-ortis",
+      "foscolo-carmi",
+      "monti-bassvilliana",
+      "pindemonte-poesie-campestri",
+      "averri-notti-romane",
+      "daponte-memorie",
+      "leopardi-canti",
+      "leopardi-operette",
+      "leopardi-paralipomeni",
+      "manzoni-promessi-sposi",
+      "manzoni-adelchi",
+      "manzoni-carmagnola",
+      "grossi-ildegonda",
+      "prati-edmenegarda",
+      "saluzzo-ipazia",
+      "giusti-versi",
+      "grossi-marco-visconti",
+      "dazeglio-fieramosca",
+      "tommaseo-fede-bellezza",
+      "guerrazzi-asino",
+      "cantu-novelle-lombarde",
+      "nievo-confessioni",
+      "pellico-prigioni",
+      "carducci-odi-barbare",
+      "carducci-rime-nuove",
+      "dannunzio-alcyone",
+      "negri-fatalita",
+      "aboito-libro-versi",
+      "praga-penombre",
+      "stecchetti-postuma",
+      "rapisardi-lucifero",
+      "graf-danaidi",
+      "lara-versi",
+      "imbriani-orsenigo",
+      "giacosa-partita-scacchi",
+      "onofri-liriche",
+      "dannunzio-merope",
+      "michelstaedter-poesie"
+     ],
+     "1": [
+      "ariosto-lena",
+      "aretino-cortigiana"
+     ],
+     "2": [
+      "gentile-manifesto",
+      "mussolini-dottrina"
+     ],
+     "3": [
+      "basile-cunto",
+      "porta-poesie",
+      "belli-sonetti",
+      "pascarella-sonetti",
+      "pascarella-scoperta"
+     ],
+     "4": [
+      "jacopone-laude",
+      "giamboni-vizi-virtudi",
+      "passavanti-specchio",
+      "caterina-lettere"
+     ],
+     "5": [
+      "percoto-racconti",
+      "pascoli-myricae",
+      "pascoli-castelvecchio",
+      "dannunzio-paradisiaco",
+      "campana-canti-orfici",
+      "aganoor-leggenda-eterna",
+      "verga-capinera",
+      "verga-vita-dei-campi",
+      "verga-malavoglia",
+      "verga-novelle-rusticane",
+      "verga-mastro-don-gesualdo",
+      "capuana-giacinta",
+      "capuana-roccaverdina",
+      "deroberto-vicere",
+      "serao-fantasia",
+      "tarchetti-fosca",
+      "cboito-senso",
+      "dossi-altrieri",
+      "deamicis-cuore",
+      "demarchi-cappello-prete",
+      "neera-teresa",
+      "colombi-matrimonio",
+      "sperani-fabbrica",
+      "fogazzaro-malombra",
+      "fogazzaro-piccolo-mondo",
+      "dannunzio-piacere",
+      "svevo-una-vita",
+      "svevo-senilita",
+      "deledda-elias-portolu",
+      "deledda-canne-vento",
+      "pirandello-esclusa",
+      "pirandello-mattia-pascal",
+      "pirandello-vecchi-giovani",
+      "pirandello-serafino-gubbio",
+      "gozzano-via-rifugio",
+      "gozzano-colloqui",
+      "corazzini-liriche",
+      "negri-esilio",
+      "tozzi-bestie",
+      "tozzi-occhi-chiusi",
+      "tozzi-tre-croci",
+      "deledda-marianna-sirca",
+      "deledda-madre",
+      "serao-suor-giovanna",
+      "negri-solitarie",
+      "guglielminetti-ore-inutili",
+      "vivanti-naja",
+      "panzini-lanterna",
+      "panzini-viaggio",
+      "morselli-favole",
+      "dannunzio-notturno",
+      "pirandello-uno-nessuno",
+      "svevo-coscienza",
+      "svevo-novella-vecchio",
+      "tozzi-podere",
+      "tozzi-giovani",
+      "deledda-fuga-egitto",
+      "deledda-annalena-bilsini",
+      "deledda-cosima",
+      "negri-stella-mattutina",
+      "vivanti-sorella-messalina",
+      "guglielminetti-porta-gioia",
+      "panzini-io-cerco-moglie",
+      "ojetti-mio-figlio",
+      "marinetti-scatole-amore",
+      "pavese-paesi-tuoi",
+      "pavese-spiaggia",
+      "pavese-lavorare-stanca"
+     ],
+     "6": [
+      "novellino",
+      "compagni-cronica",
+      "villani-nuova-cronica",
+      "anonimo-romano-cronica",
+      "machiavelli-istorie",
+      "guicciardini-storia",
+      "collenuccio-compendio",
+      "colletta-storia-napoli"
+     ],
+     "7": [
+      "berchet-lettera-semiseria",
+      "desanctis-storia",
+      "marinetti-manifesti",
+      "petrolini-celia",
+      "savinio-narrate"
+     ],
+     "8": [
+      "tornabuoni-laudi",
+      "savonarola-poesie",
+      "manzoni-inni-sacri",
+      "dannunzio-figlia-iorio"
+     ],
+     "9": [
+      "bonvesin-tre-scritture",
+      "giacomino-jerusalem-babilonia"
+     ],
+     "10": [
+      "settembrini-ricordanze",
+      "abba-quarto-volturno",
+      "corradini-nuovo-impero",
+      "rosselli-scritti"
+     ],
+     "11": [
+      "machiavelli-principe",
+      "machiavelli-discorsi",
+      "boccalini-ragguagli",
+      "vico-scienza-nuova",
+      "galiani-moneta",
+      "cuoco-saggio",
+      "leopardi-zibaldone",
+      "balbo-speranze",
+      "gioberti-rinnovamento"
+     ],
+     "12": [
+      "gobetti-frusta-teatrale"
+     ],
+     "13": [
+      "pirandello-cosi-e",
+      "benelli-tignola",
+      "pirandello-sei-personaggi",
+      "pirandello-enrico-iv",
+      "pirandello-ciascuno",
+      "pirandello-questa-sera"
+     ],
+     "14": [
+      "galilei-saggiatore",
+      "galilei-dialogo"
+     ],
+     "15": [
+      "verga-cavalleria"
+     ],
+     "16": [
+      "gramsci-quaderno-1"
+     ],
+     "17": [
+      "muratori-cristianesimo",
+      "algarotti-newtonianismo"
+     ],
+     "18": [
+      "polo-milione-tuscan",
+      "campanella-citta-sole",
+      "magalotti-china"
+     ],
+     "19": [
+      "tilgher-caso"
+     ],
+     "20": [
+      "pirandello-giganti"
+     ],
+     "21": [
+      "turati-pace-disarmo"
+     ],
+     "22": [
+      "sarpi-concilio",
+      "manzoni-morale-cattolica",
+      "rosmini-cinque-piaghe"
+     ],
+     "23": [
+      "goldoni-rusteghi",
+      "goldoni-baruffe"
+     ],
+     "24": [
+      "muratori-difetti",
+      "beccaria-delitti",
+      "verri-tortura",
+      "manzoni-colonna-infame"
+     ],
+     "25": [
+      "belgioioso-condizione-donne"
+     ],
+     "26": [
+      "pirandello-vestire-ignudi"
+     ],
+     "27": [
+      "marinetti-cucina"
+     ],
+     "28": [
+      "verri-piacere",
+      "michelstaedter-persuasione"
+     ],
+     "29": [
+      "serao-ventre-napoli"
+     ],
+     "30": [
+      "alfieri-saul"
+     ],
+     "31": [
+      "gelli-circe"
+     ],
+     "32": [
+      "pellico-francesca"
+     ],
+     "33": [
+      "teotochi-lettere"
+     ],
+     "34": [
+      "mazzini-doveri"
+     ],
+     "35": [
+      "fioretti"
+     ],
+     "36": [
+      "meli-don-chisciotti"
+     ],
+     "37": [
+      "alfieri-mirra"
+     ],
+     "38": [
+      "slataper-confini"
+     ],
+     "39": [
+      "gozzi-turandot"
+     ],
+     "40": [
+      "redi-esperienze"
+     ],
+     "41": [
+      "salgari-corsaro-nero"
+     ],
+     "42": [
+      "metastasio-olimpiade"
+     ],
+     "43": [
+      "goldoni-locandiera"
+     ],
+     "44": [
+      "metastasio-didone"
+     ],
+     "45": [
+      "pirandello-liola"
+     ],
+     "46": [
+      "gozzano-cuna-mondo"
+     ],
+     "47": [
+      "colonna-hypnerotomachia"
+     ],
+     "48": [
+      "marinetti-tamburo-fuoco"
+     ],
+     "49": [
+      "grazzini-cene"
+     ],
+     "50": [
+      "maffei-merope"
+     ],
+     "51": [
+      "collodi-pinocchio"
+     ],
+     "52": [
+      "bibbiena-calandria"
+     ],
+     "53": [
+      "machiavelli-mandragola"
+     ],
+     "54": [
+      "serra-esame"
+     ]
+    }
+   }
+  }
+ },
+ "neighbour_rank_checks": {
+  "boccaccio-decameron -> novellino": {
+   "A_stylistic": 146,
+   "B_semantic": 26,
+   "LSA_bag_of_words": 18
+  },
+  "boccaccio-decameron -> sacchetti-trecentonovelle": {
+   "A_stylistic": 15,
+   "B_semantic": 4,
+   "LSA_bag_of_words": 5
+  },
+  "novellino -> sacchetti-trecentonovelle": {
+   "A_stylistic": 1,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "villani-nuova-cronica -> compagni-cronica": {
+   "A_stylistic": 7,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 1
+  },
+  "compagni-cronica -> anonimo-romano-cronica": {
+   "A_stylistic": 130,
+   "B_semantic": 5,
+   "LSA_bag_of_words": 247
+  },
+  "cavalcanti-rime -> guinizzelli-rime": {
+   "A_stylistic": 4,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 4
+  },
+  "cavalcanti-rime -> dante-rime": {
+   "A_stylistic": 1,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "lentini-rime -> siciliani-rime": {
+   "A_stylistic": 1,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "guittone-rime -> siciliani-rime": {
+   "A_stylistic": 4,
+   "B_semantic": 10,
+   "LSA_bag_of_words": 2
+  },
+  "dante-commedia -> petrarca-triumphi": {
+   "A_stylistic": 2,
+   "B_semantic": 3,
+   "LSA_bag_of_words": 1
+  },
+  "fiore -> dante-commedia": {
+   "A_stylistic": 9,
+   "B_semantic": 33,
+   "LSA_bag_of_words": 6
+  },
+  "fiore -> dante-rime": {
+   "A_stylistic": 8,
+   "B_semantic": 7,
+   "LSA_bag_of_words": 3
+  },
+  "passavanti-specchio -> fioretti": {
+   "A_stylistic": 11,
+   "B_semantic": 57,
+   "LSA_bag_of_words": 24
+  },
+  "boccaccio-filostrato -> boccaccio-teseida": {
+   "A_stylistic": 1,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 1
+  },
+  "pulci-morgante -> boiardo-innamorato": {
+   "A_stylistic": 11,
+   "B_semantic": 8,
+   "LSA_bag_of_words": 16
+  },
+  "boiardo-innamorato -> ariosto-furioso": {
+   "A_stylistic": 1,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "ariosto-furioso -> tasso-liberata": {
+   "A_stylistic": 6,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 2
+  },
+  "machiavelli-principe -> machiavelli-discorsi": {
+   "A_stylistic": 1,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "machiavelli-istorie -> guicciardini-storia": {
+   "A_stylistic": 27,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 4
+  },
+  "machiavelli-mandragola -> bibbiena-calandria": {
+   "A_stylistic": 11,
+   "B_semantic": 36,
+   "LSA_bag_of_words": 11
+  },
+  "stampa-rime -> colonna-rime": {
+   "A_stylistic": 18,
+   "B_semantic": 25,
+   "LSA_bag_of_words": 10
+  },
+  "tasso-rime -> bembo-rime": {
+   "A_stylistic": 20,
+   "B_semantic": 6,
+   "LSA_bag_of_words": 1
+  },
+  "bruno-cena -> bruno-spaccio": {
+   "A_stylistic": 1,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 1
+  },
+  "straparola-notti -> bandello-novelle": {
+   "A_stylistic": 73,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 3
+  },
+  "castiglione-cortegiano -> bembo-asolani": {
+   "A_stylistic": 31,
+   "B_semantic": 13,
+   "LSA_bag_of_words": 19
+  },
+  "bembo-rime -> petrarca-rvf": {
+   "A_stylistic": 2,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 1
+  },
+  "masuccio-novellino -> boccaccio-decameron": {
+   "A_stylistic": 8,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 3
+  },
+  "bandello-novelle -> boccaccio-decameron": {
+   "A_stylistic": 1,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 2
+  },
+  "guicciardini-storia -> villani-nuova-cronica": {
+   "A_stylistic": 125,
+   "B_semantic": 3,
+   "LSA_bag_of_words": 12
+  },
+  "tornabuoni-laudi -> jacopone-laude": {
+   "A_stylistic": 68,
+   "B_semantic": 5,
+   "LSA_bag_of_words": 10
+  },
+  "tassoni-secchia -> lippi-malmantile": {
+   "A_stylistic": 6,
+   "B_semantic": 11,
+   "LSA_bag_of_words": 12
+  },
+  "marino-adone -> marinisti-lirica": {
+   "A_stylistic": 1,
+   "B_semantic": 3,
+   "LSA_bag_of_words": 1
+  },
+  "galilei-saggiatore -> galilei-dialogo": {
+   "A_stylistic": 5,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "galilei-dialogo -> algarotti-newtonianismo": {
+   "A_stylistic": 63,
+   "B_semantic": 4,
+   "LSA_bag_of_words": 40
+  },
+  "redi-esperienze -> galilei-saggiatore": {
+   "A_stylistic": 2,
+   "B_semantic": 36,
+   "LSA_bag_of_words": 48
+  },
+  "beccaria-delitti -> verri-tortura": {
+   "A_stylistic": 8,
+   "B_semantic": 4,
+   "LSA_bag_of_words": 2
+  },
+  "muratori-difetti -> beccaria-delitti": {
+   "A_stylistic": 28,
+   "B_semantic": 8,
+   "LSA_bag_of_words": 4
+  },
+  "goldoni-rusteghi -> goldoni-baruffe": {
+   "A_stylistic": 1,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "goldoni-locandiera -> goldoni-rusteghi": {
+   "A_stylistic": 12,
+   "B_semantic": 107,
+   "LSA_bag_of_words": 265
+  },
+  "alfieri-saul -> alfieri-mirra": {
+   "A_stylistic": 1,
+   "B_semantic": 32,
+   "LSA_bag_of_words": 1
+  },
+  "metastasio-didone -> metastasio-olimpiade": {
+   "A_stylistic": 1,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 1
+  },
+  "maffei-merope -> alfieri-saul": {
+   "A_stylistic": 17,
+   "B_semantic": 133,
+   "LSA_bag_of_words": 4
+  },
+  "gozzi-memorie -> alfieri-vita": {
+   "A_stylistic": 19,
+   "B_semantic": 4,
+   "LSA_bag_of_words": 3
+  },
+  "maratti-rime -> paolini-rime": {
+   "A_stylistic": 7,
+   "B_semantic": 5,
+   "LSA_bag_of_words": 2
+  },
+  "lippi-malmantile -> pulci-morgante": {
+   "A_stylistic": 8,
+   "B_semantic": 27,
+   "LSA_bag_of_words": 23
+  },
+  "basile-cunto -> straparola-notti": {
+   "A_stylistic": 3,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 11
+  },
+  "marino-adone -> tasso-liberata": {
+   "A_stylistic": 3,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 2
+  },
+  "andreini-rime -> tasso-rime": {
+   "A_stylistic": 9,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 2
+  },
+  "gasparo-gozzi-novellette -> bandello-novelle": {
+   "A_stylistic": 8,
+   "B_semantic": 5,
+   "LSA_bag_of_words": 45
+  },
+  "alfieri-vita -> cellini-vita": {
+   "A_stylistic": 69,
+   "B_semantic": 6,
+   "LSA_bag_of_words": 77
+  },
+  "sarpi-concilio -> guicciardini-storia": {
+   "A_stylistic": 2,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 14
+  },
+  "galilei-dialogo -> bruno-cena": {
+   "A_stylistic": 25,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 1
+  },
+  "manzoni-adelchi -> manzoni-carmagnola": {
+   "A_stylistic": 1,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "manzoni-promessi-sposi -> grossi-marco-visconti": {
+   "A_stylistic": 9,
+   "B_semantic": 3,
+   "LSA_bag_of_words": 4
+  },
+  "dazeglio-fieramosca -> grossi-marco-visconti": {
+   "A_stylistic": 1,
+   "B_semantic": 3,
+   "LSA_bag_of_words": 2
+  },
+  "manzoni-promessi-sposi -> manzoni-colonna-infame": {
+   "A_stylistic": 6,
+   "B_semantic": 94,
+   "LSA_bag_of_words": 5
+  },
+  "leopardi-operette -> leopardi-zibaldone": {
+   "A_stylistic": 12,
+   "B_semantic": 9,
+   "LSA_bag_of_words": 7
+  },
+  "porta-poesie -> belli-sonetti": {
+   "A_stylistic": 79,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 28
+  },
+  "grossi-ildegonda -> prati-edmenegarda": {
+   "A_stylistic": 41,
+   "B_semantic": 16,
+   "LSA_bag_of_words": 1
+  },
+  "mazzini-doveri -> gioberti-rinnovamento": {
+   "A_stylistic": 32,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 13
+  },
+  "balbo-speranze -> gioberti-rinnovamento": {
+   "A_stylistic": 32,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "cuoco-saggio -> colletta-storia-napoli": {
+   "A_stylistic": 44,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 5
+  },
+  "pellico-prigioni -> daponte-memorie": {
+   "A_stylistic": 10,
+   "B_semantic": 3,
+   "LSA_bag_of_words": 1
+  },
+  "manzoni-morale-cattolica -> rosmini-cinque-piaghe": {
+   "A_stylistic": 2,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "pellico-francesca -> manzoni-carmagnola": {
+   "A_stylistic": 10,
+   "B_semantic": 5,
+   "LSA_bag_of_words": 13
+  },
+  "foscolo-carmi -> parini-giorno": {
+   "A_stylistic": 20,
+   "B_semantic": 10,
+   "LSA_bag_of_words": 8
+  },
+  "monti-bassvilliana -> dante-commedia": {
+   "A_stylistic": 21,
+   "B_semantic": 30,
+   "LSA_bag_of_words": 49
+  },
+  "nievo-confessioni -> gozzi-memorie": {
+   "A_stylistic": 67,
+   "B_semantic": 6,
+   "LSA_bag_of_words": 50
+  },
+  "leopardi-operette -> galilei-dialogo": {
+   "A_stylistic": 47,
+   "B_semantic": 115,
+   "LSA_bag_of_words": 106
+  },
+  "leopardi-canti -> petrarca-rvf": {
+   "A_stylistic": 95,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 56
+  },
+  "colletta-storia-napoli -> guicciardini-storia": {
+   "A_stylistic": 46,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 13
+  },
+  "giusti-versi -> parini-giorno": {
+   "A_stylistic": 35,
+   "B_semantic": 18,
+   "LSA_bag_of_words": 67
+  },
+  "leopardi-paralipomeni -> tassoni-secchia": {
+   "A_stylistic": 95,
+   "B_semantic": 12,
+   "LSA_bag_of_words": 15
+  },
+  "verga-malavoglia -> verga-mastro-don-gesualdo": {
+   "A_stylistic": 57,
+   "B_semantic": 3,
+   "LSA_bag_of_words": 4
+  },
+  "verga-vita-dei-campi -> verga-novelle-rusticane": {
+   "A_stylistic": 1,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "deroberto-vicere -> verga-mastro-don-gesualdo": {
+   "A_stylistic": 47,
+   "B_semantic": 6,
+   "LSA_bag_of_words": 26
+  },
+  "capuana-giacinta -> capuana-roccaverdina": {
+   "A_stylistic": 1,
+   "B_semantic": 12,
+   "LSA_bag_of_words": 19
+  },
+  "carducci-odi-barbare -> carducci-rime-nuove": {
+   "A_stylistic": 1,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "pascoli-myricae -> pascoli-castelvecchio": {
+   "A_stylistic": 1,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "dannunzio-alcyone -> dannunzio-paradisiaco": {
+   "A_stylistic": 32,
+   "B_semantic": 8,
+   "LSA_bag_of_words": 7
+  },
+  "dannunzio-piacere -> tarchetti-fosca": {
+   "A_stylistic": 33,
+   "B_semantic": 21,
+   "LSA_bag_of_words": 31
+  },
+  "svevo-una-vita -> svevo-senilita": {
+   "A_stylistic": 2,
+   "B_semantic": 14,
+   "LSA_bag_of_words": 2
+  },
+  "fogazzaro-piccolo-mondo -> fogazzaro-malombra": {
+   "A_stylistic": 1,
+   "B_semantic": 3,
+   "LSA_bag_of_words": 1
+  },
+  "deledda-canne-vento -> deledda-elias-portolu": {
+   "A_stylistic": 7,
+   "B_semantic": 28,
+   "LSA_bag_of_words": 19
+  },
+  "aboito-libro-versi -> praga-penombre": {
+   "A_stylistic": 10,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "tarchetti-fosca -> cboito-senso": {
+   "A_stylistic": 40,
+   "B_semantic": 4,
+   "LSA_bag_of_words": 14
+  },
+  "neera-teresa -> colombi-matrimonio": {
+   "A_stylistic": 18,
+   "B_semantic": 14,
+   "LSA_bag_of_words": 16
+  },
+  "deamicis-cuore -> collodi-pinocchio": {
+   "A_stylistic": 16,
+   "B_semantic": 126,
+   "LSA_bag_of_words": 10
+  },
+  "settembrini-ricordanze -> abba-quarto-volturno": {
+   "A_stylistic": 54,
+   "B_semantic": 9,
+   "LSA_bag_of_words": 6
+  },
+  "verga-cavalleria -> verga-vita-dei-campi": {
+   "A_stylistic": 94,
+   "B_semantic": 3,
+   "LSA_bag_of_words": 4
+  },
+  "pascarella-sonetti -> belli-sonetti": {
+   "A_stylistic": 1,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 2
+  },
+  "carducci-rime-nuove -> foscolo-carmi": {
+   "A_stylistic": 36,
+   "B_semantic": 21,
+   "LSA_bag_of_words": 22
+  },
+  "pascoli-myricae -> leopardi-canti": {
+   "A_stylistic": 20,
+   "B_semantic": 66,
+   "LSA_bag_of_words": 28
+  },
+  "verga-malavoglia -> manzoni-promessi-sposi": {
+   "A_stylistic": 25,
+   "B_semantic": 7,
+   "LSA_bag_of_words": 15
+  },
+  "fogazzaro-piccolo-mondo -> manzoni-promessi-sposi": {
+   "A_stylistic": 40,
+   "B_semantic": 14,
+   "LSA_bag_of_words": 32
+  },
+  "deroberto-vicere -> nievo-confessioni": {
+   "A_stylistic": 13,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 16
+  },
+  "verga-capinera -> foscolo-ortis": {
+   "A_stylistic": 42,
+   "B_semantic": 13,
+   "LSA_bag_of_words": 3
+  },
+  "settembrini-ricordanze -> pellico-prigioni": {
+   "A_stylistic": 59,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 1
+  },
+  "pirandello-mattia-pascal -> pirandello-serafino-gubbio": {
+   "A_stylistic": 3,
+   "B_semantic": 5,
+   "LSA_bag_of_words": 2
+  },
+  "pirandello-esclusa -> pirandello-mattia-pascal": {
+   "A_stylistic": 1,
+   "B_semantic": 5,
+   "LSA_bag_of_words": 3
+  },
+  "pirandello-cosi-e -> pirandello-liola": {
+   "A_stylistic": 276,
+   "B_semantic": 249,
+   "LSA_bag_of_words": 280
+  },
+  "gozzano-colloqui -> gozzano-via-rifugio": {
+   "A_stylistic": 1,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "gozzano-colloqui -> corazzini-liriche": {
+   "A_stylistic": 43,
+   "B_semantic": 7,
+   "LSA_bag_of_words": 5
+  },
+  "tozzi-occhi-chiusi -> tozzi-tre-croci": {
+   "A_stylistic": 5,
+   "B_semantic": 7,
+   "LSA_bag_of_words": 3
+  },
+  "michelstaedter-persuasione -> serra-esame": {
+   "A_stylistic": 34,
+   "B_semantic": 36,
+   "LSA_bag_of_words": 1
+  },
+  "panzini-lanterna -> panzini-viaggio": {
+   "A_stylistic": 2,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "deledda-marianna-sirca -> deledda-madre": {
+   "A_stylistic": 1,
+   "B_semantic": 3,
+   "LSA_bag_of_words": 1
+  },
+  "dannunzio-notturno -> tozzi-bestie": {
+   "A_stylistic": 10,
+   "B_semantic": 3,
+   "LSA_bag_of_words": 9
+  },
+  "corradini-nuovo-impero -> slataper-confini": {
+   "A_stylistic": 28,
+   "B_semantic": 234,
+   "LSA_bag_of_words": 5
+  },
+  "guglielminetti-ore-inutili -> negri-solitarie": {
+   "A_stylistic": 50,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 2
+  },
+  "marinetti-manifesti -> corradini-nuovo-impero": {
+   "A_stylistic": 23,
+   "B_semantic": 43,
+   "LSA_bag_of_words": 6
+  },
+  "dannunzio-notturno -> dannunzio-piacere": {
+   "A_stylistic": 13,
+   "B_semantic": 14,
+   "LSA_bag_of_words": 19
+  },
+  "deledda-madre -> deledda-canne-vento": {
+   "A_stylistic": 4,
+   "B_semantic": 31,
+   "LSA_bag_of_words": 6
+  },
+  "pirandello-mattia-pascal -> svevo-senilita": {
+   "A_stylistic": 97,
+   "B_semantic": 93,
+   "LSA_bag_of_words": 101
+  },
+  "pirandello-liola -> verga-cavalleria": {
+   "A_stylistic": 15,
+   "B_semantic": 3,
+   "LSA_bag_of_words": 2
+  },
+  "gozzano-colloqui -> pascoli-castelvecchio": {
+   "A_stylistic": 18,
+   "B_semantic": 6,
+   "LSA_bag_of_words": 4
+  },
+  "tozzi-tre-croci -> verga-mastro-don-gesualdo": {
+   "A_stylistic": 14,
+   "B_semantic": 6,
+   "LSA_bag_of_words": 75
+  },
+  "serao-suor-giovanna -> serao-fantasia": {
+   "A_stylistic": 1,
+   "B_semantic": 20,
+   "LSA_bag_of_words": 15
+  },
+  "negri-esilio -> negri-fatalita": {
+   "A_stylistic": 2,
+   "B_semantic": 5,
+   "LSA_bag_of_words": 2
+  },
+  "pirandello-sei-personaggi -> pirandello-ciascuno": {
+   "A_stylistic": 5,
+   "B_semantic": 4,
+   "LSA_bag_of_words": 5
+  },
+  "pirandello-ciascuno -> pirandello-questa-sera": {
+   "A_stylistic": 2,
+   "B_semantic": 4,
+   "LSA_bag_of_words": 1
+  },
+  "pirandello-vestire-ignudi -> pirandello-enrico-iv": {
+   "A_stylistic": 5,
+   "B_semantic": 11,
+   "LSA_bag_of_words": 2
+  },
+  "pirandello-uno-nessuno -> svevo-coscienza": {
+   "A_stylistic": 108,
+   "B_semantic": 8,
+   "LSA_bag_of_words": 15
+  },
+  "svevo-coscienza -> svevo-novella-vecchio": {
+   "A_stylistic": 1,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 1
+  },
+  "tozzi-podere -> tozzi-giovani": {
+   "A_stylistic": 1,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 2
+  },
+  "deledda-annalena-bilsini -> deledda-fuga-egitto": {
+   "A_stylistic": 1,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 2
+  },
+  "deledda-cosima -> negri-stella-mattutina": {
+   "A_stylistic": 22,
+   "B_semantic": 3,
+   "LSA_bag_of_words": 9
+  },
+  "pavese-paesi-tuoi -> pavese-spiaggia": {
+   "A_stylistic": 7,
+   "B_semantic": 26,
+   "LSA_bag_of_words": 1
+  },
+  "gentile-manifesto -> mussolini-dottrina": {
+   "A_stylistic": 7,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "rosselli-scritti -> turati-pace-disarmo": {
+   "A_stylistic": 10,
+   "B_semantic": 9,
+   "LSA_bag_of_words": 3
+  },
+  "gramsci-quaderno-1 -> rosselli-scritti": {
+   "A_stylistic": 5,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 3
+  },
+  "marinetti-scatole-amore -> marinetti-cucina": {
+   "A_stylistic": 9,
+   "B_semantic": 166,
+   "LSA_bag_of_words": 8
+  },
+  "vivanti-sorella-messalina -> guglielminetti-porta-gioia": {
+   "A_stylistic": 117,
+   "B_semantic": 2,
+   "LSA_bag_of_words": 2
+  },
+  "svevo-coscienza -> svevo-senilita": {
+   "A_stylistic": 3,
+   "B_semantic": 56,
+   "LSA_bag_of_words": 23
+  },
+  "pirandello-uno-nessuno -> pirandello-mattia-pascal": {
+   "A_stylistic": 6,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "pirandello-sei-personaggi -> pirandello-cosi-e": {
+   "A_stylistic": 2,
+   "B_semantic": 8,
+   "LSA_bag_of_words": 4
+  },
+  "tozzi-podere -> tozzi-tre-croci": {
+   "A_stylistic": 2,
+   "B_semantic": 4,
+   "LSA_bag_of_words": 1
+  },
+  "deledda-annalena-bilsini -> deledda-madre": {
+   "A_stylistic": 2,
+   "B_semantic": 5,
+   "LSA_bag_of_words": 1
+  },
+  "negri-stella-mattutina -> negri-solitarie": {
+   "A_stylistic": 1,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "marinetti-cucina -> marinetti-manifesti": {
+   "A_stylistic": 1,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 1
+  },
+  "mussolini-dottrina -> corradini-nuovo-impero": {
+   "A_stylistic": 14,
+   "B_semantic": 16,
+   "LSA_bag_of_words": 7
+  },
+  "panzini-io-cerco-moglie -> panzini-lanterna": {
+   "A_stylistic": 6,
+   "B_semantic": 1,
+   "LSA_bag_of_words": 3
+  },
+  "vivanti-sorella-messalina -> vivanti-naja": {
+   "A_stylistic": 1,
+   "B_semantic": 58,
+   "LSA_bag_of_words": 3
+  },
+  "pavese-paesi-tuoi -> verga-malavoglia": {
+   "A_stylistic": 11,
+   "B_semantic": 40,
+   "LSA_bag_of_words": 71
+  },
+  "pavese-lavorare-stanca -> gozzano-colloqui": {
+   "A_stylistic": 48,
+   "B_semantic": 16,
+   "LSA_bag_of_words": 17
+  }
+ },
+ "neighbour_rank_note": "Rank of the second work among the first work's neighbours (1 = nearest, out of 281).",
+ "C": {
+  "seed_stability_segment_knn10_jaccard": 0.615,
+  "seed_stability_work_centroid_knn5_jaccard": 0.688,
+  "trustworthiness_umap3d_k10": 0.868,
+  "trustworthiness_pca3d_k10": 0.763
+ }
+}

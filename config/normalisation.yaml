@@ -1,0 +1,44 @@
+# Orthographic normalisation rules (version 1).
+#
+# Principle: normalise SPELLING ONLY. No lexical, morphological or syntactic
+# modernisation (e.g. "core" stays "core", "dissemi" stays "dissemi", "lo" is not
+# turned into "il"). Rules are applied in order, word by word, case-insensitively,
+# with the case of the first letter preserved. Every rule firing is counted per unit
+# and stored in data/texts/<work>/normalised.json (field `normalisation_log`).
+#
+# `when`: optional work-level condition: rules marked `uv` run only for works whose
+# recipe sets `normalise_uv: true` (texts printed without the u/v distinction).
+
+# Version 2 (2026-12-02, batch 3): works flagged `dialect` in the catalogue (Basile,
+# Goldoni's Venetian plays, Meli, Porta, Belli) get only the character-level rules
+# (apostrophes, acute accents, diaeresis). The word-level rules target printing
+# conventions of literary Italian; in dialect they rewrite real spellings (romanesco
+# "fijjo" would become "fiiio", Milanese "hin" would lose its h). Texts not flagged
+# `dialect` are normalised exactly as in version 1.
+
+version: 2
+rules:
+  - {id: apostrophe,  pattern: "’|‘|`",              repl: "'",   scope: char, why: "typographic apostrophe variants"}
+  - {id: et-and,      pattern: "^(et|&)$",            repl: "e",   why: "Latin-style spelling of the conjunction"}
+  - {id: ampersand,   pattern: "&",                   repl: "e",   scope: char, why: "& for the conjunction"}
+  - {id: j-to-i,      pattern: "j",                   repl: "i",   why: "j as graphic variant of i"}
+  - {id: y-to-i,      pattern: "y",                   repl: "i",   why: "y as graphic variant of i"}
+  - {id: k-hard,      pattern: "k(?=[aou])",          repl: "c",   why: "k before back vowels"}
+  - {id: k-soft,      pattern: "k(?=[ei])",           repl: "ch",  why: "k before front vowels (ke -> che)"}
+  - {id: k-final,     pattern: "k$",                  repl: "c",   why: "word-final k"}
+  - {id: ch-hard,     pattern: "ch(?=[aou])",         repl: "c",   why: "ch before back vowels (chosa -> cosa)"}
+  - {id: gh-hard,     pattern: "gh(?=[aou])",         repl: "g",   why: "gh before back vowels"}
+  - {id: c-cedilla,   pattern: "ç",                   repl: "z",   why: "ç for the affricate"}
+  - {id: ph-to-f,     pattern: "ph",                  repl: "f",   why: "Latinising ph"}
+  - {id: th-to-t,     pattern: "th",                  repl: "t",   why: "Latinising th"}
+  - {id: tione,       pattern: "tion(e|i)$",          repl: "zion\\1", why: "Latinising -tione/-tioni"}
+  - {id: tia-list,    pattern: "^(gra|spa|leti|iusti|giusti|scien|pruden|tempe|sapien|essen|substan|sustan|eccellen|presen|pazien|pacien|penitenzia|peniten)tia$", repl: "\\1zia", why: "Latinising -tia in a closed list"}
+  - {id: initial-h,   pattern: "^h(?=[aeiouàèéìòù])(?!(o|ai|a|anno)$)", repl: "", why: "etymological initial h (huomo, hora, honore); modern ho/hai/ha/hanno kept"}
+  - {id: acute-i,     pattern: "í",                   repl: "ì",   scope: char, why: "editorial acute on i -> modern grave"}
+  - {id: acute-u,     pattern: "ú",                   repl: "ù",   scope: char, why: "editorial acute on u -> modern grave"}
+  - {id: acute-a,     pattern: "á",                   repl: "à",   scope: char, why: "editorial acute on a"}
+  - {id: acute-o,     pattern: "ó",                   repl: "ò",   scope: char, why: "editorial acute on o"}
+  - {id: diaeresis,   pattern: "[ïüöëä]",             repl: "__DIAERESIS__", scope: char, why: "metrical diaeresis marks removed (travïato -> traviato)"}
+  - {id: uv-initial,  pattern: "^u(?=[aeiouàèéìòù])(?!(om|op|ov|ò))", repl: "v", when: uv, why: "u for v word-initially (uenuto -> venuto, uoi -> voi); uomo/uopo/uovo kept"}
+  - {id: uv-medial,   pattern: "(?<=[aeiouàèéìòù])u(?=[aeiouàèéìòù])", repl: "v", when: uv, why: "intervocalic u for v (auere -> avere)"}
+  - {id: uv-after-cons, pattern: "(?<=[lnr])u(?=[aeiè])", repl: "v", when: uv, why: "u for v after l/n/r before a/e/i (seruire -> servire)"}

@@ -1,0 +1,737 @@
+# Batch 2 of Phase 4: Baroque, Arcadia and Enlightenment (c. 1600-1790).
+#
+# Catalogue entries (works) and Wikisource locations (recipes). Research done on
+# 2026-12-02 against it.wikisource: Autore: pages of about 75 authors, title
+# lookups and the subpage structure of every candidate (see
+# corpus/acquisition_log.jsonl and docs/PHASE4_BATCH2_REPORT.md).
+#
+# Labels (genre, movement, tradition, variety) are conventional literary-historical
+# categories, used only for colour, filters and evaluation, never as analysis input.
+# Dates: conventional composition or first-publication ranges (approximate).
+# Rights: every author below died before 1830, so the works are in the public
+# domain. The Wikisource transcriptions are CC BY-SA 3.0 / GFDL. Modern editions
+# behind some transcriptions (Laterza "Scrittori d'Italia" 1910-1946; Inferno
+# monacale, first printed 1990) are older than the 20-year term of art. 85-quater
+# L. 633/1941 for critical editions; the declared edition is recorded in corpus/editions.json.
+#
+# Proofreading: Wikisource marks pages 25% (transcribed, not proofread), 75%
+# (proofread) or 100% (validated). Works whose root page is at 25% carry the flag
+# `unproofread`; they are kept, and the QA scan (atlante.qa) is the check.
+
+batch:
+  id: baroque-enlightenment
+  order: 2
+  period: baroque
+  title: "Baroque, Arcadia and Enlightenment (c. 1600-1790)"
+  researched: 2026-12-02
+  state: complete
+  # editorial and paratextual pages that are never part of the literary text
+  exclude:
+    - "(^|/)Errori\\b.*"
+    - "(^|/)Annotazioni\\b.*"
+    - "(^|/)Catalogo\\b.*"
+    - "(^|/)Indici\\b.*"
+    - "(^|/)Interlocutori$"
+    - "(^|/)Personaggi$"
+    - "(^|/)Introduzione$"
+    - "(^|/)Nota storica$"
+    - "(^|/)Notizia storica$"
+    - "(^|/)Notizia bibliografica$"
+    - "(^|/)Lettera di dedica$"
+    - "(^|/)Varianti$"
+    - "(^|/)Brevi notizie\\b.*"
+
+works:
+  # --- Baroque: narrative and mock-heroic verse --------------------------------
+  - id: marino-adone
+    author: Giambattista Marino
+    title: L'Adone
+    date: {from: 1623, to: 1623, note: "printed 1623"}
+    genre: narrative verse
+    movement: Marinism
+    tradition: mythological poem
+    form: verse
+    variety: literary Italian
+    region: Campania (Naples), France
+    flags: [unproofread, very_long]
+  - id: tassoni-secchia
+    author: Alessandro Tassoni
+    title: La secchia rapita
+    date: {from: 1614, to: 1622, note: "written 1614-15; printed 1622"}
+    genre: narrative verse
+    movement: Baroque
+    tradition: mock-heroic poem
+    form: verse
+    variety: literary Italian
+    region: Emilia (Modena)
+  - id: lippi-malmantile
+    author: Lorenzo Lippi
+    title: Il Malmantile racquistato
+    date: {from: 1630, to: 1676, note: "written c. 1630-50; printed posthumously 1676"}
+    genre: narrative verse
+    movement: Baroque
+    tradition: mock-heroic poem
+    form: verse
+    variety: Florentine
+    region: Tuscany
+
+  # --- Baroque: lyric -------------------------------------------------------
+  - id: andreini-rime
+    author: Isabella Andreini
+    title: Rime
+    date: {from: 1601, to: 1601, note: "printed 1601"}
+    genre: lyric verse
+    movement: Baroque
+    tradition: Petrarchan and pastoral lyric
+    form: verse
+    variety: literary Italian
+    region: Veneto (Padua), travelling actress
+    flags: [woman_author]
+  - id: marinisti-lirica
+    author: "Claudio Achillini, Ciro di Pers, Giacomo Lubrano"
+    title: Lirica marinista (selected poems)
+    date: {from: 1610, to: 1693, note: "the three poets' active years"}
+    genre: lyric verse
+    movement: Marinism
+    tradition: concettista lyric
+    form: verse
+    variety: literary Italian
+    flags: [collective, selection]
+    status_note: "Standalone poems linked from the three Autore: pages (selection of Croce's Lirici marinisti, 1910). Achillini, Ciro di Pers and Lubrano were chosen as the poets with the most poems transcribed."
+
+  # --- Baroque: prose ------------------------------------------------------
+  - id: basile-cunto
+    author: Giambattista Basile
+    title: Lo cunto de li cunti
+    date: {from: 1634, to: 1636, note: "printed posthumously 1634-36"}
+    genre: narrative prose
+    movement: Baroque
+    tradition: fairy tale (frame tale)
+    form: prose
+    variety: Neapolitan
+    region: Campania (Naples)
+    flags: [dialect]
+  - id: campanella-citta-sole
+    author: Tommaso Campanella
+    title: La città del sole
+    date: {from: 1602, to: 1602, note: "Italian text of the 1602 manuscript"}
+    genre: philosophical prose
+    movement: Baroque
+    tradition: utopia (dialogue)
+    form: prose
+    variety: literary Italian
+    region: Calabria, Naples (prison)
+  - id: galilei-saggiatore
+    author: Galileo Galilei
+    title: Il Saggiatore
+    date: {from: 1623, to: 1623, note: "printed 1623"}
+    genre: treatise / dialogue
+    movement: Baroque
+    tradition: scientific prose
+    form: prose
+    variety: Florentine
+    region: Tuscany
+  - id: galilei-dialogo
+    author: Galileo Galilei
+    title: Dialogo sopra i due massimi sistemi del mondo
+    date: {from: 1632, to: 1632, note: "printed 1632"}
+    genre: treatise / dialogue
+    movement: Baroque
+    tradition: scientific prose
+    form: prose
+    variety: Florentine
+    region: Tuscany
+  - id: redi-esperienze
+    author: Francesco Redi
+    title: Esperienze intorno alla generazione degl'insetti
+    date: {from: 1668, to: 1668, note: "printed 1668"}
+    genre: treatise / dialogue
+    movement: Baroque
+    tradition: scientific prose
+    form: prose
+    variety: Florentine
+    region: Tuscany
+  - id: magalotti-china
+    author: Lorenzo Magalotti
+    title: Relazione della China
+    date: {from: 1672, to: 1697, note: "from Grueber's account, 1672; printed 1697"}
+    genre: travel prose
+    movement: Baroque
+    tradition: travel report
+    form: prose
+    variety: Florentine
+    region: Tuscany
+  - id: sarpi-concilio
+    author: Paolo Sarpi
+    title: Istoria del Concilio tridentino
+    date: {from: 1619, to: 1619, note: "printed London 1619"}
+    genre: historiography
+    movement: Baroque
+    tradition: ecclesiastical history
+    form: prose
+    variety: literary Italian
+    region: Veneto (Venice)
+    flags: [very_long]
+  - id: boccalini-ragguagli
+    author: Traiano Boccalini
+    title: Ragguagli di Parnaso
+    date: {from: 1612, to: 1613, note: "Centuria I 1612, II 1613"}
+    genre: political prose
+    movement: Baroque
+    tradition: satirical news from Parnassus
+    form: prose
+    variety: literary Italian
+    region: Marche, Rome, Venice
+    flags: [partial, unproofread]
+    status_note: "Only part of the Laterza edition (1910-12) is transcribed on it.wikisource."
+  - id: tarabotti-inferno
+    author: Arcangela Tarabotti
+    title: Inferno monacale
+    date: {from: 1640, to: 1650, note: "written c. 1640s; first printed 1990"}
+    genre: political prose
+    movement: Baroque
+    tradition: protofeminist polemic
+    form: prose
+    variety: literary Italian
+    region: Veneto (Venice)
+    flags: [woman_author]
+  - id: marinella-nobilta
+    author: Lucrezia Marinella
+    title: La nobiltà et l'eccellenza delle donne
+    date: {from: 1600, to: 1621, note: "printed 1600; transcription of the 1621 edition"}
+    genre: treatise / dialogue
+    movement: Baroque
+    tradition: querelle des femmes
+    form: prose
+    variety: literary Italian
+    region: Veneto (Venice)
+    flags: [woman_author, unproofread, partial]
+    status_note: "Only Part I, chapters I-V, is transcribed on it.wikisource, and chapter V is itself incomplete (checked 2026-12-02)."
+  - id: andreini-lettere
+    author: Isabella Andreini
+    title: Lettere
+    date: {from: 1607, to: 1607, note: "printed posthumously 1607"}
+    genre: narrative prose
+    movement: Baroque
+    tradition: model letters
+    form: prose
+    variety: literary Italian
+    region: Veneto, travelling actress
+    flags: [woman_author]
+  - id: bartoli-uomo-lettere
+    author: Daniello Bartoli
+    title: Dell'uomo di lettere difeso ed emendato
+    date: {from: 1645, to: 1645, note: "printed 1645"}
+    genre: doctrinal prose
+    movement: Baroque
+    tradition: Jesuit moral prose
+    form: prose
+    variety: literary Italian
+    region: Emilia (Ferrara), Rome
+
+  # --- Arcadia: lyric --------------------------------------------------------
+  - id: arcadia-lirica
+    author: "Vincenzo da Filicaja, Alessandro Guidi, Carlo Maria Maggi"
+    title: Lirica tra Barocco e Arcadia (selected poems)
+    date: {from: 1680, to: 1712, note: "the three poets' late works"}
+    genre: lyric verse
+    movement: Arcadia
+    period: arcadia-enlightenment
+    tradition: classicising reaction to Marinism
+    form: verse
+    variety: literary Italian
+    flags: [collective, selection]
+    status_note: "Standalone poems linked from the three Autore: pages."
+  - id: maratti-rime
+    author: Faustina Maratti Zappi
+    title: Rime
+    date: {from: 1690, to: 1723, note: "printed with G.B.F. Zappi's rime, 1723"}
+    genre: lyric verse
+    movement: Arcadia
+    period: arcadia-enlightenment
+    tradition: Arcadian Petrarchism
+    form: verse
+    variety: literary Italian
+    region: Lazio (Rome)
+    flags: [woman_author, selection]
+    status_note: "Her poems as standalone pages linked from Autore:Faustina Maratti; the joint edition with her husband's poems is not used."
+  - id: paolini-rime
+    author: Petronilla Paolini Massimi
+    title: Rime
+    date: {from: 1690, to: 1726, note: approx}
+    genre: lyric verse
+    movement: Arcadia
+    period: arcadia-enlightenment
+    tradition: Arcadian lyric
+    form: verse
+    variety: literary Italian
+    region: Lazio (Rome)
+    flags: [woman_author, selection]
+  - id: frugoni-versi-sciolti
+    author: Carlo Innocenzo Frugoni
+    title: Versi sciolti
+    date: {from: 1730, to: 1758, note: "collected 1758"}
+    genre: lyric verse
+    movement: Arcadia
+    period: arcadia-enlightenment
+    tradition: blank-verse epistles
+    form: verse
+    variety: literary Italian
+    region: Emilia (Parma)
+
+  # --- Arcadia and Enlightenment: theatre ----------------------------------------
+  - id: maffei-merope
+    author: Scipione Maffei
+    title: La Merope
+    date: {from: 1713, to: 1713, note: "first performed 1713"}
+    genre: theatre
+    movement: Arcadia
+    period: arcadia-enlightenment
+    tradition: tragedy
+    form: verse
+    variety: literary Italian
+    region: Veneto (Verona)
+  - id: metastasio-didone
+    author: Pietro Metastasio
+    title: Didone abbandonata
+    date: {from: 1724, to: 1724, note: "first performed 1724"}
+    genre: theatre
+    movement: Arcadia
+    period: arcadia-enlightenment
+    tradition: melodramma (opera libretto)
+    form: verse
+    variety: literary Italian
+    region: Lazio, Naples, Vienna
+  - id: metastasio-olimpiade
+    author: Pietro Metastasio
+    title: L'Olimpiade
+    date: {from: 1733, to: 1733, note: "first performed 1733"}
+    genre: theatre
+    movement: Arcadia
+    period: arcadia-enlightenment
+    tradition: melodramma (opera libretto)
+    form: verse
+    variety: literary Italian
+    region: Vienna
+  - id: goldoni-locandiera
+    author: Carlo Goldoni
+    title: La locandiera
+    date: {from: 1753, to: 1753, note: "first performed 1753"}
+    genre: theatre
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    tradition: reformed comedy
+    form: prose
+    variety: literary Italian with Venetian
+    region: Veneto (Venice)
+  - id: goldoni-rusteghi
+    author: Carlo Goldoni
+    title: I rusteghi
+    date: {from: 1760, to: 1760, note: "first performed 1760"}
+    genre: theatre
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    tradition: reformed comedy
+    form: prose
+    variety: Venetian
+    region: Veneto (Venice)
+    flags: [dialect]
+  - id: goldoni-baruffe
+    author: Carlo Goldoni
+    title: Le baruffe chiozzotte
+    date: {from: 1762, to: 1762, note: "first performed 1762"}
+    genre: theatre
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    tradition: reformed comedy
+    form: prose
+    variety: Venetian (Chioggia)
+    region: Veneto (Chioggia)
+    flags: [dialect]
+  - id: gozzi-turandot
+    author: Carlo Gozzi
+    title: Turandot
+    date: {from: 1762, to: 1762, note: "first performed 1762"}
+    genre: theatre
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    tradition: fiaba teatrale
+    form: mixed
+    variety: literary Italian with Venetian masks
+    region: Veneto (Venice)
+  - id: alfieri-saul
+    author: Vittorio Alfieri
+    title: Saul
+    date: {from: 1782, to: 1782, note: "written 1782"}
+    genre: theatre
+    movement: Enlightenment / Pre-Romanticism
+    period: arcadia-enlightenment
+    tradition: tragedy
+    form: verse
+    variety: literary Italian
+    region: Piedmont, Tuscany
+  - id: alfieri-mirra
+    author: Vittorio Alfieri
+    title: Mirra
+    date: {from: 1784, to: 1786, note: "written 1784-86"}
+    genre: theatre
+    movement: Enlightenment / Pre-Romanticism
+    period: arcadia-enlightenment
+    tradition: tragedy
+    form: verse
+    variety: literary Italian
+    region: Piedmont, Tuscany
+
+  # --- Arcadia and Enlightenment: verse -------------------------------------
+  - id: parini-giorno
+    author: Giuseppe Parini
+    title: Il giorno
+    date: {from: 1763, to: 1799, note: "Il Mattino 1763, Il Mezzogiorno 1765; Il Vespro and La Notte posthumous"}
+    genre: satirical verse
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    form: verse
+    variety: literary Italian
+    region: Lombardy (Milan)
+    status_note: "The two published parts in their printed form (Il Mattino 1763, Il Mezzogiorno 1765) plus the posthumous Il Vespro and La Notte; the later rewritings on Wikisource (Il Mattino seconda edizione, Il Meriggio) are excluded to avoid duplication."
+  - id: parini-odi
+    author: Giuseppe Parini
+    title: Odi
+    date: {from: 1757, to: 1795, note: approx}
+    genre: lyric verse
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    tradition: civic ode
+    form: verse
+    variety: literary Italian
+    region: Lombardy (Milan)
+  - id: meli-don-chisciotti
+    author: Giovanni Meli
+    title: Don Chisciotti e Sanciu Panza
+    date: {from: 1785, to: 1787, note: approx}
+    genre: narrative verse
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    tradition: mock-heroic poem
+    form: verse
+    variety: Sicilian
+    region: Sicily (Palermo)
+    flags: [dialect]
+
+  # --- Arcadia and Enlightenment: prose ---------------------------------------
+  - id: vico-scienza-nuova
+    author: Giambattista Vico
+    title: Principj di Scienza nuova (1744)
+    date: {from: 1725, to: 1744, note: "third edition 1744"}
+    genre: philosophical prose
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    form: prose
+    variety: literary Italian
+    region: Campania (Naples)
+    flags: [very_long]
+  - id: muratori-difetti
+    author: Ludovico Antonio Muratori
+    title: Dei difetti della giurisprudenza
+    date: {from: 1742, to: 1742, note: "printed 1742"}
+    genre: political prose
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    tradition: legal reform
+    form: prose
+    variety: literary Italian
+    region: Emilia (Modena)
+  - id: muratori-cristianesimo
+    author: Ludovico Antonio Muratori
+    title: Il Cristianesimo felice nelle missioni de' padri della Compagnia di Gesù nel Paraguai
+    date: {from: 1743, to: 1749, note: "printed 1743-49"}
+    genre: historiography
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    tradition: religious history (missions)
+    form: prose
+    variety: literary Italian
+    region: Emilia (Modena)
+    flags: [unproofread, partial]
+    status_note: "Many chapters of volume II are untranscribed scan pages on it.wikisource; they are dropped at extraction (logged as untranscribed_pages)."
+  - id: algarotti-newtonianismo
+    author: Francesco Algarotti
+    title: Il Newtonianismo per le dame
+    date: {from: 1737, to: 1737, note: "printed 1737"}
+    genre: treatise / dialogue
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    tradition: scientific popularisation
+    form: prose
+    variety: literary Italian
+    region: Veneto (Venice)
+    flags: [unproofread]
+  - id: galiani-moneta
+    author: Ferdinando Galiani
+    title: Della moneta
+    date: {from: 1751, to: 1751, note: "printed 1751"}
+    genre: treatise / dialogue
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    tradition: political economy
+    form: prose
+    variety: literary Italian
+    region: Campania (Naples)
+  - id: beccaria-delitti
+    author: Cesare Beccaria
+    title: Dei delitti e delle pene
+    date: {from: 1764, to: 1764, note: "printed 1764"}
+    genre: political prose
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    tradition: legal reform
+    form: prose
+    variety: literary Italian
+    region: Lombardy (Milan)
+  - id: verri-tortura
+    author: Pietro Verri
+    title: Osservazioni sulla tortura
+    date: {from: 1777, to: 1777, note: "written 1777; printed 1804"}
+    genre: political prose
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    tradition: legal reform
+    form: prose
+    variety: literary Italian
+    region: Lombardy (Milan)
+  - id: verri-piacere
+    author: Pietro Verri
+    title: Discorso sull'indole del piacere e del dolore
+    date: {from: 1773, to: 1773, note: "printed 1773"}
+    genre: philosophical prose
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    form: prose
+    variety: literary Italian
+    region: Lombardy (Milan)
+  - id: gasparo-gozzi-novellette
+    author: Gasparo Gozzi
+    title: Novellette e racconti
+    date: {from: 1760, to: 1762, note: "pieces from the Gazzetta veneta and L'Osservatore; collected 1841"}
+    genre: narrative prose
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    tradition: periodical essay / novella
+    form: prose
+    variety: literary Italian
+    region: Veneto (Venice)
+    flags: [editorial_collection]
+  - id: gozzi-memorie
+    author: Carlo Gozzi
+    title: Memorie inutili
+    date: {from: 1780, to: 1797, note: "written 1780; printed 1797"}
+    genre: autobiography
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    form: prose
+    variety: literary Italian
+    region: Veneto (Venice)
+  - id: alfieri-vita
+    author: Vittorio Alfieri
+    title: Vita
+    date: {from: 1790, to: 1803, note: "written 1790-1803; printed 1804"}
+    genre: autobiography
+    movement: Enlightenment / Pre-Romanticism
+    period: arcadia-enlightenment
+    form: prose
+    variety: literary Italian
+    region: Piedmont, Tuscany
+    flags: [unproofread]
+    status_note: "Epoca I, Cap. II has 13 untranscribed scan pages on it.wikisource (dropped at extraction)."
+
+  # --- catalogued, no text acquired -------------------------------------------
+  - id: verri-caffe
+    author: "Pietro Verri, Alessandro Verri and others"
+    title: Il Caffè
+    date: {from: 1764, to: 1766, note: periodical}
+    genre: political prose
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    tradition: periodical essay
+    form: prose
+    flags: [collective]
+    status: excluded_source
+    status_note: "Not on it.wikisource (the page 'Il Caffè' is an unrelated poem; checked 2026-12-02). To research: Liber Liber, Biblioteca Italiana."
+  - id: gasparo-gozzi-osservatore
+    author: Gasparo Gozzi
+    title: L'Osservatore veneto
+    date: {from: 1761, to: 1762, note: periodical}
+    genre: narrative prose
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    tradition: periodical essay
+    form: prose
+    status: excluded_source
+    status_note: "Not on it.wikisource as a work (checked 2026-12-02); pieces from it are in Novellette e racconti (gasparo-gozzi-novellette)."
+  - id: tesauro-cannocchiale
+    author: Emanuele Tesauro
+    title: Il cannocchiale aristotelico
+    date: {from: 1654, to: 1654, note: "printed 1654"}
+    genre: treatise / dialogue
+    movement: Baroque
+    tradition: rhetoric
+    form: prose
+    status: excluded_source
+    status_note: "Autore:Emanuele Tesauro on it.wikisource links no texts (checked 2026-12-02)."
+  - id: chiabrera-rime
+    author: Gabriello Chiabrera
+    title: Rime
+    date: {from: 1586, to: 1638, note: "approx; collection"}
+    genre: lyric verse
+    movement: Baroque classicism
+    form: verse
+    status: excluded_source
+    status_note: "Only prose works and one poem are on it.wikisource (checked 2026-12-02)."
+  - id: pallavicino-corriero
+    author: Ferrante Pallavicino
+    title: Il corriero svaligiato
+    date: {from: 1641, to: 1641, note: "printed 1641"}
+    genre: narrative prose
+    movement: Baroque
+    tradition: libertine satire
+    form: prose
+    status: excluded_source
+    status_note: "The it.wikisource page holds only the front matter (about 3,000 characters; checked 2026-12-02)."
+  - id: segneri-quaresimale
+    author: Paolo Segneri
+    title: Quaresimale
+    date: {from: 1679, to: 1679, note: "printed 1679"}
+    genre: devotional prose
+    movement: Baroque
+    tradition: sermon
+    form: prose
+    status: excluded_source
+    status_note: "Autore:Paolo Segneri on it.wikisource links no texts (checked 2026-12-02). A religious-prose gap for this period, partly covered by Bartoli and Muratori."
+  - id: rosa-satire
+    author: Salvator Rosa
+    title: Satire
+    date: {from: 1640, to: 1660, note: approx}
+    genre: satirical verse
+    movement: Baroque
+    form: verse
+    status: excluded_source
+    status_note: "Autore:Salvator Rosa on it.wikisource links no texts (checked 2026-12-02)."
+  - id: dellavalle-reina-scozia
+    author: Federico Della Valle
+    title: La reina di Scozia
+    date: {from: 1591, to: 1628, note: "written c. 1591; printed 1628"}
+    genre: theatre
+    movement: Baroque
+    tradition: tragedy
+    form: verse
+    status: excluded_source
+    status_note: "Autore:Federico Della Valle on it.wikisource links no texts (checked 2026-12-02)."
+  - id: cortese-vaiasseide
+    author: Giulio Cesare Cortese
+    title: La Vaiasseide
+    date: {from: 1612, to: 1612, note: "printed 1612"}
+    genre: narrative verse
+    movement: Baroque
+    tradition: mock-heroic poem
+    form: verse
+    variety: Neapolitan
+    flags: [dialect]
+    status: excluded_source
+    status_note: "Autore:Giulio Cesare Cortese on it.wikisource links no texts (checked 2026-12-02)."
+  - id: sarrocchi-scanderbeide
+    author: Margherita Sarrocchi
+    title: La Scanderbeide
+    date: {from: 1606, to: 1623, note: "partial 1606; complete 1623"}
+    genre: narrative verse
+    movement: Baroque
+    tradition: heroic poem
+    form: verse
+    flags: [woman_author]
+    status: excluded_source
+    status_note: "No Autore: page or text on it.wikisource (checked 2026-12-02)."
+  - id: giannone-istoria-civile
+    author: Pietro Giannone
+    title: Istoria civile del Regno di Napoli
+    date: {from: 1723, to: 1723, note: "printed 1723"}
+    genre: historiography
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    form: prose
+    status: excluded_source
+    status_note: "Autore:Pietro Giannone on it.wikisource links no texts (checked 2026-12-02)."
+  - id: baretti-frusta
+    author: Giuseppe Baretti
+    title: La frusta letteraria
+    date: {from: 1763, to: 1765, note: periodical}
+    genre: treatise / dialogue
+    movement: Enlightenment
+    period: arcadia-enlightenment
+    tradition: literary criticism (periodical)
+    form: prose
+    status: excluded_source
+    status_note: "Only the introduction and two articles are transcribed on it.wikisource (checked 2026-12-02): too little to represent the work."
+  - id: bergalli-rime
+    author: Luisa Bergalli
+    title: Rime
+    date: {from: 1720, to: 1770, note: approx}
+    genre: lyric verse
+    movement: Arcadia
+    period: arcadia-enlightenment
+    form: verse
+    flags: [woman_author]
+    status: excluded_source
+    status_note: "Three sonnets and a translation (Andria) on it.wikisource (checked 2026-12-02): too little text."
+
+recipes:
+  marino-adone: {mode: tree, root: "Adone", verse_only: true, line_group: 8}
+  # "Dichiarazioni di Gaspare Salviani" is Tassoni's pseudonymous prose commentary
+  tassoni-secchia: {mode: tree, root: "La secchia rapita (1930)", verse_only: true, line_group: 8, exclude: ["(^|/)A chi legge$", "(^|/)Dichiarazioni\\b.*"]}
+  lippi-malmantile: {mode: tree, root: "Malmantile racquistato", verse_only: true, line_group: 8}
+  andreini-rime: {mode: tree, root: "Rime (Andreini)", verse_only: true}
+  marinisti-lirica: {mode: authors, authors: ["Claudio Achillini", "Ciro di Pers", "Giacomo Lubrano"]}
+  # the editor's introduction, documents and dedication to Capasso are excluded; the tales are under "Lo Cunto de li Cunti/"
+  basile-cunto: {mode: tree, root: "Lo cunto de li cunti", exclude: ["^A Bartolommeo Capasso$", "^Illustrazioni e documenti", "^Introduzione", "(^|/)Aggiunte e correzioni$"]}
+  # the 1602 manuscript transcription is diplomatic (unexpanded abbreviations such as "q̃sta"), and the
+  # 1863 edition is a retranslation from the Latin; the 1995 edition gives the Italian text in regular spelling
+  campanella-citta-sole: {mode: pages, pages: ["La Città del Sole (1995)"]}
+  galilei-saggiatore: {mode: subpages, root: "Il Saggiatore", leaf_pattern: "[0-9]+"}
+  # "De telluris motu vel quiete" is a Latin document; the "Frammenti" are drafts
+  galilei-dialogo: {mode: tree, root: "Dialogo sopra i due massimi sistemi del mondo tolemaico e copernicano", exclude: ["(^|/)De telluris motu\\b.*", "(^|/)Frammenti\\b.*"]}
+  redi-esperienze: {mode: pages, pages: ["Esperienze intorno alla generazione degl'insetti"]}
+  magalotti-china: {mode: pages, pages: ["Relazione della China"]}
+  sarpi-concilio: {mode: tree, root: "Istoria del Concilio tridentino"}
+  boccalini-ragguagli: {mode: tree, root: "Ragguagli di Parnaso (Laterza)", exclude: ["(^|/)A chi legge$"]}
+  tarabotti-inferno: {mode: tree, root: "Inferno monacale", exclude: ["(^|/)Alla Serenissima\\b.*"]}
+  # "Sommario" is a table of contents; the sonnet and the dedicatory letter are by other authors
+  marinella-nobilta: {mode: tree, root: "Della nobiltà et dell'eccellenza delle donne et de' gravissimi diffetti degli Huomini", exclude: ["(^|/)Sommario$", "(^|/)SONETTO\\b.*", "(^|/)Del Magnifico\\b.*"]}
+  # "Ad Isabellam Andraeinam" are Latin poems by other authors; "Ritratto" is an engraving
+  andreini-lettere: {mode: tree, root: "Lettere (Andreini)", exclude: ["(^|/)Ad Isabellam\\b.*", "(^|/)Ritratto$"]}
+  bartoli-uomo-lettere: {mode: tree, root: "Dell'uomo di lettere difeso ed emendato"}
+  arcadia-lirica: {mode: authors, authors: ["Vincenzo da Filicaja", "Alessandro Guidi", "Carlo Maria Maggi"]}
+  maratti-rime: {mode: authors, authors: ["Faustina Maratti"], exclude: ["^Rime dell'avvocato"]}
+  paolini-rime: {mode: authors, authors: ["Petronilla Paolini Massimi"]}
+  frugoni-versi-sciolti: {mode: subpages, root: "Versi sciolti dell'abate Carlo Innocenzio Frugoni", leaf_pattern: "[0-9]+", verse_only: true}
+  maffei-merope: {mode: tree, root: "La Merope", verse_only: true}
+  # "Argomento" is the author's prose summary; "Intermezzi" are separate comic pieces
+  metastasio-didone: {mode: tree, root: "Didone abbandonata", verse_only: true, exclude: ["(^|/)Argomento$", "(^|/)Intermezzi$"]}
+  metastasio-olimpiade: {mode: tree, root: "Olimpiade", verse_only: true, exclude: ["(^|/)Argomento$"]}
+  goldoni-locandiera: {mode: tree, root: "La locandiera", exclude: ["(^|/)L.autore a chi legge$"]}
+  goldoni-rusteghi: {mode: tree, root: "I rusteghi", exclude: ["(^|/)L.autore a chi legge$"]}
+  goldoni-baruffe: {mode: tree, root: "Le baruffe chiozzotte", exclude: ["(^|/)L.autore a chi legge$"]}
+  gozzi-turandot: {mode: tree, root: "Turandot (Carlo Gozzi)"}
+  alfieri-saul: {mode: tree, root: "Saul", verse_only: true}
+  alfieri-mirra: {mode: tree, root: "Mirra (Alfieri, 1946)", verse_only: true}
+  parini-giorno: {mode: tree, root: "Il Giorno", verse_only: true, exclude: ["(^|/)Il Mattino seconda edizione$", "(^|/)Il Meriggio$"]}
+  parini-odi: {mode: tree, root: "Odi (Parini)", verse_only: true, exclude: ["[(]Ricciardi, 1975[)]$"]}
+  meli-don-chisciotti: {mode: tree, root: "Don Chisciotti e Sanciu Panza", verse_only: true}
+  vico-scienza-nuova: {mode: tree, root: "La scienza nuova seconda", exclude: ["^Brani soppressi o mutati"]}
+  muratori-difetti: {mode: tree, root: "Dei difetti della giurisprudenza"}
+  muratori-cristianesimo: {mode: tree, root: "Il Cristianesimo felice nelle missioni de' padri della Compagnia di Gesù nel Paraguai", exclude: ["(^|/)Imprimatur$"]}
+  algarotti-newtonianismo: {mode: tree, root: "Il Newtonianismo per le dame"}
+  galiani-moneta: {mode: tree, root: "Della moneta"}
+  beccaria-delitti: {mode: tree, root: "Dei delitti e delle pene"}
+  verri-tortura: {mode: tree, root: "Osservazioni sulla tortura"}
+  verri-piacere: {mode: tree, root: "Discorso sull'indole del piacere e del dolore"}
+  gasparo-gozzi-novellette: {mode: tree, root: "Novellette e racconti", exclude: ["(^|/)Al lettore$"]}
+  gozzi-memorie: {mode: tree, root: "Memorie inutili"}
+  alfieri-vita: {mode: tree, root: "Vita (Alfieri, 1804)"}

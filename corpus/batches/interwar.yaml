@@ -1,0 +1,156 @@
+# Batch 6 of Phase 4: Interwar period and Second World War (c. 1920-1945).
+#
+# Catalogue entries (works) and Wikisource locations (recipes). Research done on
+# 2026-12-03 against it.wikisource: Autore: pages of 42 authors (plus the 75 of batch 5,
+# several of whom wrote into the 1920s-30s), and the subpage structure, proofreading level
+# and "Anno di pubblicazione" of every candidate (see corpus/acquisition_log.jsonl and
+# docs/PHASE4_BATCH6_REPORT.md).
+#
+# Labels (genre, movement, tradition, variety) are conventional literary-historical
+# categories, used only for colour, filters and evaluation, never as analysis input.
+# Dates: conventional first-publication ranges; where the Wikisource edition is later,
+# the note says so.
+#
+# Copyright: L. 633/1941 art. 25, 70 years after the author's death counted from
+# 1 January of the following year; status as of 2026-12-03. Every author acquired below
+# died before 1956 (latest: Croce 1952, Savinio 1952, Pavese 1950, Gentile 1944). The
+# central writers of the period who died later are catalogued with the date their works
+# become free. Publication date does not matter: works first printed in the 1930s-40s
+# are free if their author died before 1956. The Wikisource transcriptions are
+# CC BY-SA 3.0 / GFDL.
+#
+# Proofreading: works whose root page is at 25% (transcribed, not proofread) carry
+# the flag `unproofread`.
+#
+# Political texts of the regime (Gentile's manifesto, La dottrina del fascismo) and of
+# its opponents (Turati, Rosselli, Gramsci) are catalogued as political prose, as
+# documents of the period; their inclusion implies no endorsement.
+
+batch:
+  id: interwar
+  order: 6
+  period: interwar
+  title: "Interwar period and Second World War (c. 1920-1945)"
+  researched: 2026-12-03
+  state: complete
+  exclude:
+    - "(^|/)Errori\\b.*"
+    - "(^|/)Errata\\b.*"
+    - "(^|/)Correzioni\\b.*"
+    - "(^|/)Annotazioni?\\b.*"
+    - "(^|/)Indic[ei]\\b.*"
+    - "(^|/)Interlocutori$"
+    - "(^|/)Personaggi$"
+    - "(^|/)Note\\b.*"
+    - "(^|/)Nota\\b.*"
+    - "(^|/)Notizia\\b.*"
+    - "(^|/)Sommario\\b.*"
+    - "(^|/)Copertina$"
+
+works:
+  # --- Pirandello and Svevo --------------------------------------------------------
+  - {id: pirandello-uno-nessuno, author: Luigi Pirandello, title: "Uno, nessuno e centomila", date: {from: 1925, to: 1926, note: "serialised 1925-26, in volume 1926; Wikisource text from the Mondadori edition of 1936"}, genre: narrative prose, movement: Modernism, tradition: novel, form: prose, variety: literary Italian, region: Sicily, period: interwar}
+  - {id: pirandello-sei-personaggi, author: Luigi Pirandello, title: "Sei personaggi in cerca d'autore", date: {from: 1921, to: 1921, note: "first performed and printed 1921 (Bemporad); the revised 1925 text is not used"}, genre: theatre, movement: Modernism, tradition: theatre in the theatre, form: prose, variety: literary Italian, period: interwar}
+  - {id: pirandello-enrico-iv, author: Luigi Pirandello, title: "Enrico IV", date: {from: 1922, to: 1922, note: "first performed and printed 1922"}, genre: theatre, movement: Modernism, tradition: tragedy, form: prose, variety: literary Italian, period: interwar}
+  - {id: pirandello-vestire-ignudi, author: Luigi Pirandello, title: "Vestire gli ignudi", date: {from: 1922, to: 1922, note: "first performed 1922; Wikisource text from Maschere nude, 1965"}, genre: theatre, movement: Modernism, tradition: drama, form: prose, variety: literary Italian, period: interwar}
+  - {id: pirandello-ciascuno, author: Luigi Pirandello, title: "Ciascuno a suo modo", date: {from: 1924, to: 1924, note: "first performed 1924; Wikisource text from Maschere nude, 1965"}, genre: theatre, movement: Modernism, tradition: theatre in the theatre, form: prose, variety: literary Italian, period: interwar}
+  - {id: pirandello-questa-sera, author: Luigi Pirandello, title: "Questa sera si recita a soggetto", date: {from: 1930, to: 1930, note: "printed 1930; Wikisource text from Maschere nude, 1965"}, genre: theatre, movement: Modernism, tradition: theatre in the theatre, form: prose, variety: literary Italian, period: interwar}
+  - {id: pirandello-giganti, author: Luigi Pirandello, title: "I giganti della montagna", date: {from: 1931, to: 1937, note: "acts I-II 1931-34, unfinished at the author's death; Wikisource text from Maschere nude, 1965"}, genre: theatre, movement: Modernism, tradition: myth, form: prose, variety: literary Italian, period: interwar}
+  - {id: svevo-coscienza, author: Italo Svevo, title: "La coscienza di Zeno", date: {from: 1923, to: 1923, note: "printed 1923; Wikisource text from the 1930 edition"}, genre: narrative prose, movement: Modernism, tradition: novel, form: prose, variety: literary Italian, region: Friuli-Venezia Giulia (Trieste), period: interwar, status_note: "The 'Prefazione' signed by the fictional Dottor S. is excluded by the corpus-wide preface rule."}
+  - {id: svevo-novella-vecchio, author: Italo Svevo, title: "La novella del buon vecchio e della bella fanciulla ed altri scritti", date: {from: 1926, to: 1929, note: "written 1926-28; printed posthumously 1929"}, genre: narrative prose, movement: Modernism, tradition: novella, form: prose, variety: literary Italian, region: Friuli-Venezia Giulia (Trieste), period: interwar}
+  # --- Novel and short prose ---------------------------------------------------------
+  - {id: tozzi-podere, author: Federigo Tozzi, title: "Il podere", date: {from: 1921, to: 1921, note: "printed posthumously 1921"}, genre: narrative prose, movement: Modernism, tradition: novel, form: prose, variety: literary Italian, region: Tuscany (Siena), period: interwar}
+  - {id: tozzi-giovani, author: Federigo Tozzi, title: "Giovani", date: {from: 1920, to: 1920, note: "printed 1920"}, genre: narrative prose, movement: Modernism, tradition: novella, form: prose, variety: literary Italian, region: Tuscany (Siena), period: interwar}
+  - {id: deledda-fuga-egitto, author: Grazia Deledda, title: "La fuga in Egitto", date: {from: 1925, to: 1926, note: "Wikisource edition 1926"}, genre: narrative prose, movement: Verismo, tradition: novel, form: prose, variety: literary Italian, region: Sardinia, period: interwar, flags: [woman_author]}
+  - {id: deledda-annalena-bilsini, author: Grazia Deledda, title: "Annalena Bilsini", date: {from: 1927, to: 1927, note: "printed 1927"}, genre: narrative prose, movement: Verismo, tradition: novel, form: prose, variety: literary Italian, region: Emilia-Romagna, period: interwar, flags: [woman_author]}
+  - {id: deledda-cosima, author: Grazia Deledda, title: "Cosima", date: {from: 1936, to: 1937, note: "written 1936; printed posthumously 1937"}, genre: narrative prose, movement: Verismo, tradition: autobiographical novel, form: prose, variety: literary Italian, region: Sardinia, period: interwar, flags: [woman_author]}
+  - {id: negri-stella-mattutina, author: Ada Negri, title: "Stella mattutina", date: {from: 1921, to: 1921, note: "printed 1921"}, genre: narrative prose, movement: Late Romanticism, tradition: autobiographical novel, form: prose, variety: literary Italian, region: Lombardy, period: interwar, flags: [woman_author]}
+  - {id: vivanti-sorella-messalina, author: Annie Vivanti, title: "Sorella di Messalina", date: {from: 1922, to: 1922, note: "printed 1922"}, genre: narrative prose, movement: Modernism, tradition: novel, form: prose, variety: literary Italian, period: interwar, flags: [woman_author]}
+  - {id: guglielminetti-porta-gioia, author: Amalia Guglielminetti, title: "La porta della gioia", date: {from: 1920, to: 1920, note: "printed 1920"}, genre: narrative prose, movement: Crepuscolarismo, tradition: novella, form: prose, variety: literary Italian, region: Piedmont, period: interwar, flags: [woman_author]}
+  - {id: panzini-io-cerco-moglie, author: Alfredo Panzini, title: "Io cerco moglie!", date: {from: 1920, to: 1920, note: "printed 1920"}, genre: narrative prose, movement: Modernism, tradition: novel, form: prose, variety: literary Italian, region: Emilia-Romagna, period: interwar}
+  - {id: ojetti-mio-figlio, author: Ugo Ojetti, title: "Mio figlio ferroviere", date: {from: 1922, to: 1922, note: "printed 1922"}, genre: narrative prose, movement: Modernism, tradition: novel, form: prose, variety: literary Italian, period: interwar, flags: [unproofread]}
+  - {id: marinetti-scatole-amore, author: Filippo Tommaso Marinetti, title: "Scatole d'amore in conserva", date: {from: 1927, to: 1927, note: "printed 1927"}, genre: narrative prose, movement: Futurism, tradition: novella, form: prose, variety: literary Italian, period: interwar}
+  - {id: pavese-paesi-tuoi, author: Cesare Pavese, title: "Paesi tuoi", date: {from: 1941, to: 1941, note: "printed 1941; Wikisource text from Romanzi, Einaudi 1961"}, genre: narrative prose, movement: Neorealism (early), tradition: novel, form: prose, variety: literary Italian, region: Piedmont, period: interwar}
+  - {id: pavese-spiaggia, author: Cesare Pavese, title: "La spiaggia", date: {from: 1941, to: 1942, note: "serialised 1941, in volume 1942; Wikisource text from Romanzi, Einaudi 1961"}, genre: narrative prose, movement: Neorealism (early), tradition: novel, form: prose, variety: literary Italian, region: Liguria, period: interwar}
+  # --- Verse -----------------------------------------------------------------------
+  - {id: pavese-lavorare-stanca, author: Cesare Pavese, title: "Lavorare stanca", date: {from: 1936, to: 1943, note: "printed 1936, enlarged 1943; poems of 1930-40 as ordered in Poesie edite e inedite, ed. Calvino, Einaudi 1967"}, genre: lyric verse, movement: Neorealism (early), tradition: lyric collection, form: verse, variety: literary Italian, region: Piedmont, period: interwar, flags: [selection], status_note: "The 104 poems dated 1930-1940 in Calvino's edition; the later cycles (1943-50) and the appendix of unpublished poems are not used."}
+  # --- Theatre and memoir ------------------------------------------------------------
+  - {id: marinetti-tamburo-fuoco, author: Filippo Tommaso Marinetti, title: "Il tamburo di fuoco", date: {from: 1922, to: 1922, note: "printed 1922"}, genre: theatre, movement: Futurism, tradition: drama, form: prose, variety: literary Italian, period: interwar}
+  - {id: petrolini-celia, author: Ettore Petrolini, title: "Un po' per celia e un po' per non morir...", date: {from: 1936, to: 1936, note: "printed 1936"}, genre: autobiography, movement: Variety theatre, tradition: memoir, form: prose, variety: literary Italian, region: Lazio (Rome), period: interwar}
+  - {id: savinio-narrate, author: Alberto Savinio, title: "Narrate, uomini, la vostra storia", date: {from: 1942, to: 1942, note: "printed 1942; Wikisource edition 1944"}, genre: biography, movement: Metaphysical art, tradition: biographical essays, form: prose, variety: literary Italian, period: interwar}
+  # --- Essay, criticism, politics ----------------------------------------------------
+  - {id: marinetti-cucina, author: Filippo Tommaso Marinetti and Fillìa, title: "La cucina futurista", date: {from: 1932, to: 1932, note: "printed 1932"}, genre: treatise / dialogue, movement: Futurism, tradition: manifesto, form: prose, variety: literary Italian, period: interwar}
+  - {id: gobetti-frusta-teatrale, author: Piero Gobetti, title: "La frusta teatrale", date: {from: 1923, to: 1923, note: "printed 1923"}, genre: literary criticism, movement: Liberal antifascism, tradition: theatre criticism, form: prose, variety: literary Italian, region: Piedmont, period: interwar}
+  - {id: tilgher-caso, author: Adriano Tilgher, title: "Il Caso", date: {from: 1939, to: 1939, note: "printed 1939"}, genre: philosophical prose, movement: Philosophy, tradition: essay, form: prose, variety: literary Italian, period: interwar}
+  - {id: gentile-manifesto, author: Giovanni Gentile, title: "Manifesto degli intellettuali fascisti", date: {from: 1925, to: 1925, note: "published 1925"}, genre: political prose, movement: Fascism, tradition: manifesto, form: prose, variety: literary Italian, period: interwar}
+  - {id: mussolini-dottrina, author: Benito Mussolini and Giovanni Gentile, title: "La dottrina del fascismo", date: {from: 1932, to: 1932, note: "Enciclopedia Italiana, 1932: 'Idee fondamentali' (drafted by Gentile) and 'Dottrina politica e sociale' (Mussolini)"}, genre: political prose, movement: Fascism, tradition: doctrine, form: prose, variety: literary Italian, period: interwar}
+  - {id: turati-pace-disarmo, author: Filippo Turati, title: "Pace e disarmo contro il fascismo", date: {from: 1931, to: 1931, note: "published 1931"}, genre: political prose, movement: Socialism (exile), tradition: essay, form: prose, variety: literary Italian, period: interwar}
+  - {id: rosselli-scritti, author: Carlo Rosselli, title: "Scritti politici e autobiografici", date: {from: 1926, to: 1937, note: "writings 1926-37; collected 1944"}, genre: political prose, movement: Liberal socialism (exile), tradition: essay, form: prose, variety: literary Italian, period: interwar}
+  - {id: gramsci-quaderno-1, author: Antonio Gramsci, title: "Quaderni del carcere, Quaderno 1", date: {from: 1929, to: 1930, note: "written 1929-30; Wikisource text from the Einaudi critical edition"}, genre: political prose, movement: Marxism, tradition: notebook, form: prose, variety: literary Italian, period: interwar, flags: [selection, unproofread], status_note: "Only Quaderno 1 is transcribed on it.wikisource (marked incomplete)."}
+  # --- Catalogued without text -------------------------------------------------------
+  - {id: gramsci-lettere, author: Antonio Gramsci, title: "Lettere dal carcere", date: {from: 1926, to: 1937, note: "letters; first published 1947"}, genre: autobiography, movement: Marxism, form: prose, period: interwar, status: excluded_source, status_note: "Not on it.wikisource (checked 2026-12-03)."}
+  - {id: matteotti-discorso-1924, author: Giacomo Matteotti, title: "Discorso alla Camera del 30 maggio 1924", date: {from: 1924, to: 1924, note: "speech of 30 May 1924"}, genre: political prose, movement: Socialism, form: prose, period: interwar, status: excluded_quality, status_note: "The Wikisource text is the stenographic record, with the interruptions of other deputies interleaved, at 50% proofreading (checked 2026-12-03)."}
+  - {id: croce-manifesto-antifascisti, author: Benedetto Croce, title: "Manifesto degli intellettuali antifascisti", date: {from: 1925, to: 1925, note: "published 1925"}, genre: political prose, movement: Liberalism, form: prose, period: interwar, status: excluded_source, status_note: "Not on it.wikisource (checked 2026-12-03); Croce died 1952, public domain."}
+  - {id: gobetti-rivoluzione-liberale, author: Piero Gobetti, title: "La rivoluzione liberale", date: {from: 1924, to: 1924, note: "printed 1924"}, genre: political prose, movement: Liberal antifascism, form: prose, period: interwar, status: excluded_source, status_note: "Not on it.wikisource (checked 2026-12-03)."}
+  - {id: rosselli-socialismo-liberale, author: Carlo Rosselli, title: "Socialismo liberale", date: {from: 1930, to: 1930, note: "printed 1930 (French edition)"}, genre: political prose, movement: Liberal socialism (exile), form: prose, period: interwar, status: excluded_source, status_note: "Not on it.wikisource (checked 2026-12-03)."}
+  - {id: pozzi-parole, author: Antonia Pozzi, title: "Parole", date: {from: 1939, to: 1939, note: "printed posthumously 1939"}, genre: lyric verse, movement: Hermeticism, form: verse, period: interwar, flags: [woman_author], status: excluded_source, status_note: "The Autore: page lists no texts (checked 2026-12-03); Pozzi died 1938, public domain."}
+  - {id: drigo-maria-zef, author: Paola Drigo, title: "Maria Zef", date: {from: 1936, to: 1936, note: "printed 1936"}, genre: narrative prose, movement: Realism (interwar), form: prose, period: interwar, flags: [woman_author], status: excluded_source, status_note: "Not on it.wikisource; only the 1913 La Fortuna is (checked 2026-12-03)."}
+  - {id: pavese-carcere, author: Cesare Pavese, title: "Il carcere", date: {from: 1938, to: 1948, note: "written 1938-39; printed 1948"}, genre: narrative prose, movement: Neorealism, form: prose, period: postwar, status: metadata_only, status_note: "On it.wikisource (Romanzi, 1961). First printed 1948: left for a post-war batch."}
+  - {id: pavese-casa-collina, author: Cesare Pavese, title: "La casa in collina", date: {from: 1948, to: 1948, note: "printed 1948"}, genre: narrative prose, movement: Neorealism, form: prose, period: postwar, status: metadata_only, status_note: "On it.wikisource. Post-war: left for a post-war batch."}
+  - {id: pavese-luna-falo, author: Cesare Pavese, title: "La luna e i falò", date: {from: 1950, to: 1950, note: "printed 1950"}, genre: narrative prose, movement: Neorealism, form: prose, period: postwar, status: metadata_only, status_note: "On it.wikisource. Post-war: left for a post-war batch."}
+  # --- Protected (copyright) ---------------------------------------------------------
+  - id: alvaro-gente-aspromonte
+    author: Corrado Alvaro
+    title: "Gente in Aspromonte"
+    date: {from: 1930, to: 1930, note: "printed 1930"}
+    genre: narrative prose
+    movement: Realism (interwar)
+    form: prose
+    status: excluded_copyright
+    status_note: "Author died 1956: public domain from 1 January 2027; acquire then."
+  - {id: moravia-indifferenti, author: Alberto Moravia, title: "Gli indifferenti", date: {from: 1929, to: 1929, note: "printed 1929"}, genre: narrative prose, movement: Realism (interwar), form: prose, status: excluded_copyright, status_note: "Author died 1990: protected in Italy until 1 January 2061."}
+  - {id: montale-ossi, author: Eugenio Montale, title: "Ossi di seppia", date: {from: 1925, to: 1925, note: "printed 1925"}, genre: lyric verse, movement: Hermeticism, form: verse, status: excluded_copyright, status_note: "Author died 1981: protected in Italy until 1 January 2052."}
+  - {id: quasimodo-acque-terre, author: Salvatore Quasimodo, title: "Acque e terre", date: {from: 1930, to: 1930, note: "printed 1930"}, genre: lyric verse, movement: Hermeticism, form: verse, status: excluded_copyright, status_note: "Author died 1968: protected in Italy until 1 January 2039."}
+  - {id: gatto-isola, author: Alfonso Gatto, title: "Isola", date: {from: 1932, to: 1932, note: "printed 1932"}, genre: lyric verse, movement: Hermeticism, form: verse, status: excluded_copyright, status_note: "Author died 1976: protected in Italy until 1 January 2047."}
+  - {id: silone-fontamara, author: Ignazio Silone, title: "Fontamara", date: {from: 1933, to: 1933, note: "German translation 1933; Italian edition 1945"}, genre: narrative prose, movement: Realism (interwar), form: prose, status: excluded_copyright, status_note: "Author died 1978: protected in Italy until 1 January 2049."}
+  - {id: gadda-cognizione, author: Carlo Emilio Gadda, title: "La cognizione del dolore", date: {from: 1938, to: 1941, note: "serialised 1938-41"}, genre: narrative prose, movement: Modernism, form: prose, status: excluded_copyright, status_note: "Author died 1973: protected in Italy until 1 January 2044."}
+  - {id: vittorini-conversazione, author: Elio Vittorini, title: "Conversazione in Sicilia", date: {from: 1938, to: 1941, note: "serialised 1938-39; book 1941"}, genre: narrative prose, movement: Neorealism (early), form: prose, status: excluded_copyright, status_note: "Author died 1966: protected in Italy until 1 January 2037."}
+  - {id: ginzburg-strada, author: Natalia Ginzburg, title: "La strada che va in città", date: {from: 1942, to: 1942, note: "printed 1942"}, genre: narrative prose, movement: Neorealism (early), form: prose, flags: [woman_author], status: excluded_copyright, status_note: "Author died 1991: protected in Italy until 1 January 2062."}
+  - {id: pratolini-quartiere, author: Vasco Pratolini, title: "Il quartiere", date: {from: 1944, to: 1944, note: "printed 1944"}, genre: narrative prose, movement: Neorealism, form: prose, status: excluded_copyright, status_note: "Author died 1991: protected in Italy until 1 January 2062."}
+  - {id: fenoglio-ventitre-giorni, author: Beppe Fenoglio, title: "I ventitré giorni della città di Alba", date: {from: 1952, to: 1952, note: "printed 1952"}, genre: narrative prose, movement: Neorealism, form: prose, period: postwar, status: excluded_copyright, status_note: "Author died 1963: protected in Italy until 1 January 2034."}
+
+recipes:
+  pirandello-uno-nessuno: {mode: tree, root: "Uno, nessuno e centomila"}
+  pirandello-sei-personaggi: {mode: tree, root: "Sei personaggi in cerca d'autore", exclude: ["^I personaggi della commedia da fare$", "^Gli attori della compagnia$"]}
+  pirandello-enrico-iv: {mode: tree, root: "Enrico IV"}
+  pirandello-vestire-ignudi: {mode: tree, root: "Vestire gli ignudi"}
+  pirandello-ciascuno: {mode: tree, root: "Ciascuno a suo modo"}
+  pirandello-questa-sera: {mode: tree, root: "Questa sera si recita a soggetto"}
+  pirandello-giganti: {mode: tree, root: "I Giganti della Montagna"}
+  svevo-coscienza: {mode: tree, root: "La coscienza di Zeno (1930)"}
+  svevo-novella-vecchio: {mode: tree, root: "La novella del buon vecchio e della bella fanciulla ed altri scritti"}
+  tozzi-podere: {mode: tree, root: "Il podere (Tozzi)"}
+  tozzi-giovani: {mode: tree, root: "Giovani"}
+  deledda-fuga-egitto: {mode: pages, pages: ["La fuga in Egitto"]}
+  deledda-annalena-bilsini: {mode: pages, pages: ["Annalena Bilsini"]}
+  deledda-cosima: {mode: tree, root: "Cosima", exclude: ["^Introduzione$", "^Indice delle illustrazioni$"]}
+  negri-stella-mattutina: {mode: tree, root: "Stella mattutina"}
+  vivanti-sorella-messalina: {mode: tree, root: "Sorella di Messalina"}
+  guglielminetti-porta-gioia: {mode: tree, root: "La porta della gioia"}
+  panzini-io-cerco-moglie: {mode: tree, root: "Io cerco moglie!"}
+  ojetti-mio-figlio: {mode: tree, root: "Mio figlio ferroviere"}
+  marinetti-scatole-amore: {mode: tree, root: "Scatole d'amore in conserva"}
+  pavese-paesi-tuoi: {mode: pages, pages: ["Paesi tuoi"]}
+  pavese-spiaggia: {mode: tree, root: "La spiaggia"}
+  pavese-lavorare-stanca: {mode: pages, verse_only: true, pages: ["I mari del Sud", "Le maestrine", "Donne perdute", "Canzone", "Il vino triste (1º)", "Antenati", "Tradimento", "Il ragazzo che era in me", "Incontro", "Fumatori di carta", "Ozio (Pavese)", "Pensieri di Deola", "Estate di San Martino", "Paesaggio I", "Gente spaesata", "Canzone di strada", "Proprietari", "Due sigarette", "Pensieri di Dina", "Paesaggio II", "Una stagione", "Il dio-caprone", "Mania di solitudine", "Atlantic Oil", "Crepuscolo di sabbiatori", "Città in campagna", "Lavorare stanca (1°)", "Gente che non capisce", "Casa in costruzione", "Balletto", "Agonia", "Gente non convinta", "Fine della fantasia", "Cattive compagnie (Pavese)", "Piaceri notturni", "Gente che c'è stata", "Paternità (1°)", "Disciplina antica", "Indisciplina", "Mediterranea", "Disciplina", "Legna verde", "Una generazione", "Dopo (Pavese)", "Paesaggio IV", "Rivolta", "Paesaggio V", "La cena triste", "Ritratto d'autore", "Il tempo passa", "Gelosia (1°)", "Lavorare stanca (2°)", "Maternità", "Grappa a settembre", "Atavismo", "Esterno", "Paesaggio III", "Il vino triste (2º)", "La pace che regna", "Creazione", "Civiltà antica", "Ulisse", "Avventure", "Donne appassionate", "Luna d'agosto", "Terre bruciate", "Paesaggio VI", "Poggio Reale", "Parole del politico", "Altri tempi", "Poetica", "Mito", "Semplicità", "Un ricordo", "Paternità", "Alter ego", "L'istinto", "Tolleranza", "Lo steddazzu", "Ritorno di Deola", "Abitudini", "Estate (1°)", "Sogno (Pavese)", "L'amico che dorme", "Indifferenza", "Rivelazione", "Gelosia (2°)", "Risveglio (Pavese)", "La puttana contadina", "La vecchia ubriaca", "La moglie del barcaiolo", "La voce (Pavese)", "Due", "Paesaggio (1938)", "La notte (Pavese)", "Il figlio della vedova", "Il carrettiere", "Il paradiso sui tetti", "Paesaggio VII", "Paesaggio VIII", "Mattino (Pavese)", "La casa", "Estate (2°)", "Notturno (Pavese)"]}
+  marinetti-tamburo-fuoco: {mode: tree, root: "Il tamburo di fuoco"}
+  petrolini-celia: {mode: tree, root: "Un po' per celia e un po' per non morir..."}
+  savinio-narrate: {mode: tree, root: "Narrate, uomini, la vostra storia"}
+  marinetti-cucina: {mode: tree, root: "La cucina futurista", exclude: ["^indice$", "^giudizi sul futurismo$", "^prefazione$"]}
+  gobetti-frusta-teatrale: {mode: tree, root: "La frusta teatrale"}
+  tilgher-caso: {mode: tree, root: "Il Caso"}
+  gentile-manifesto: {mode: pages, pages: ["Manifesto degli intellettuali fascisti"]}
+  mussolini-dottrina: {mode: pages, pages: ["La dottrina del fascismo"]}
+  turati-pace-disarmo: {mode: pages, pages: ["Pace e disarmo contro il fascismo"]}
+  rosselli-scritti: {mode: tree, root: "Scritti politici e autobiografici"}
+  gramsci-quaderno-1: {mode: pages, pages: ["Quaderni del carcere/Quaderno 1"]}

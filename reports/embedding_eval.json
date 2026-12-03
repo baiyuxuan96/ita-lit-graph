@@ -1,0 +1,52 @@
+{
+ "n_segments": 6237,
+ "n_segments_substantively_changed": 510,
+ "mean_token_change_share_in_those": 0.232,
+ "works_with_substantive_changes": {
+  "petrarca-rvf": 318,
+  "jacopone-laude": 136,
+  "bonvesin-tre-scritture": 38,
+  "giacomino-jerusalem-babilonia": 13,
+  "polo-milione-tuscan": 2,
+  "guinizzelli-rime": 1,
+  "novellino": 1,
+  "fioretti": 1
+ },
+ "models": {
+  "e5-large": {
+   "orig_norm_cosine_mean": 0.9848,
+   "orig_to_norm_top1_retrieval": 1.0,
+   "original_knn10_same_work": 0.738,
+   "original_knn10_same_form_other_work": 0.216,
+   "normalised_knn10_same_work": 0.703,
+   "normalised_knn10_same_form_other_work": 0.242,
+   "work_distance_spearman_vs_lsa": 0.757
+  },
+  "bge-m3": {
+   "orig_norm_cosine_mean": 0.975,
+   "orig_to_norm_top1_retrieval": 1.0,
+   "original_knn10_same_work": 0.705,
+   "original_knn10_same_form_other_work": 0.248,
+   "normalised_knn10_same_work": 0.695,
+   "normalised_knn10_same_form_other_work": 0.255,
+   "work_distance_spearman_vs_lsa": 0.692
+  },
+  "mpnet-para": {
+   "orig_norm_cosine_mean": 0.9858,
+   "orig_to_norm_top1_retrieval": 1.0,
+   "original_knn10_same_work": 0.611,
+   "original_knn10_same_form_other_work": 0.296,
+   "normalised_knn10_same_work": 0.619,
+   "normalised_knn10_same_form_other_work": 0.297,
+   "work_distance_spearman_vs_lsa": 0.712
+  },
+  "lsa": {
+   "orig_norm_cosine_mean": 0.9936,
+   "orig_to_norm_top1_retrieval": 1.0,
+   "original_knn10_same_work": 0.903,
+   "original_knn10_same_form_other_work": 0.091,
+   "normalised_knn10_same_work": 0.899,
+   "normalised_knn10_same_form_other_work": 0.095
+  }
+ }
+}

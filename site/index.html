@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlante della Letteratura Italiana</title>
+<meta name="description" content="Interactive 3D map of Italian literature computed from the texts (stylometry and semantic embeddings).">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=23">
+<script defer src="https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.35.2/plotly.min.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>Atlante della Letteratura Italiana</h1>
+    <span class="sub">Positions computed from the texts</span>
+  </div>
+  <label class="setsel">Version <select id="set" aria-label="Model version"></select></label>
+  <nav class="models" id="models" aria-label="Model"></nav>
+  <nav class="navlinks"><a class="navlink" href="coverage.html">Corpus coverage</a> <a class="navlink" href="about.html">Method &amp; validation</a></nav>
+</header>
+
+<div class="banner" id="banner" role="note"></div>
+
+<main class="layout">
+  <aside class="controls" id="controls">
+    <section>
+      <label class="h" for="search">Search</label>
+      <div class="searchbox">
+        <input id="search" type="search" placeholder="Author, work, canto, novella…" autocomplete="off">
+        <ul id="results" class="results" role="listbox"></ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="h">Show</div>
+      <label class="chk"><input type="checkbox" id="lv-work" checked> Works</label>
+      <label class="chk"><input type="checkbox" id="lv-section" checked> Sections <span class="muted" id="lv-section-n"></span></label>
+      <label class="chk"><input type="checkbox" id="lv-fine"> <span id="lv-fine-name">Segments</span> <span class="muted" id="lv-fine-n"></span></label>
+      <label class="chk"><input type="checkbox" id="labels" checked> Work labels</label>
+      <label class="chk" id="proj-ctl"><input type="checkbox" id="proj" checked> Projected later texts (◆)</label>
+    </section>
+
+    <section id="axes-ctl">
+      <div class="h">Axes</div>
+      <div class="axsel">
+        <label>x <select id="ax0"></select></label>
+        <label>y <select id="ax1"></select></label>
+        <label>z <select id="ax2"></select></label>
+      </div>
+    </section>
+
+    <section>
+      <label class="h" for="colorby">Colour by</label>
+      <select id="colorby"></select>
+      <div id="legend" class="legend"></div>
+      <p class="hint muted" id="color-note"></p>
+    </section>
+
+    <section>
+      <div class="h">Chronology</div>
+      <label class="chk"><input type="checkbox" id="chrono-on"> Highlight a time window <span class="muted" id="chrono-label"></span></label>
+      <input type="range" id="chrono-pos" class="slider" aria-label="Year">
+      <div class="chronorow">
+        <label>width <select id="chrono-width"><option value="25">25 years</option><option value="50">50 years</option><option value="100">100 years</option><option value="200">200 years</option></select></label>
+        <label class="chk"><input type="checkbox" id="chrono-cum"> cumulative</label>
+        <button type="button" class="btn" id="chrono-play">▶ Play</button>
+      </div>
+      <p class="hint muted">Works outside the window turn grey; positions never change. Dates are conventional catalogue dates.</p>
+    </section>
+
+    <section>
+      <div class="h">Filter</div>
+      <div class="sub-h">Years <span class="muted" id="years-count"></span></div>
+      <div class="yrange">
+        <div class="yrange-track"><div class="yrange-fill" id="yrange-fill"></div></div>
+        <input type="range" id="year-lo" aria-label="From year" step="10">
+        <input type="range" id="year-hi" aria-label="To year" step="10">
+      </div>
+      <div class="daterange">
+        <label>from <input type="number" id="date-from" step="1"></label>
+        <label>to <input type="number" id="date-to" step="1"></label>
+      </div>
+      <p class="hint muted">Shows works whose conventional date overlaps these years (a work of 1300–1330 is shown for 1250–1350). Drag the handles or type any year.</p>
+      <div class="sub-h">Period</div>
+      <div id="filter-periods" class="chips"></div>
+      <div class="sub-h">Genre</div>
+      <div id="filter-groups" class="chips"></div>
+      <div class="sub-h">Movement or tradition</div>
+      <select id="filter-movement" aria-label="Movement or tradition"></select>
+      <div class="sub-h">Author</div>
+      <select id="filter-author" aria-label="Author"></select>
+      <button type="button" class="linkbtn" id="reset-filters">Reset filters</button>
+    </section>
+
+    <p class="hint muted credits">Texts and excerpts: <a href="https://it.wikisource.org/" target="_blank" rel="noopener">it.wikisource.org</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.it" target="_blank" rel="noopener">CC BY-SA 3.0</a>; each section links to its source page. Sources and editions: <a href="about.html">Method &amp; validation</a>.</p>
+  </aside>
+
+  <div class="plotwrap">
+    <div class="selchip" id="selchip" role="status"><span class="t" id="selchip-t"></span><button type="button" id="selchip-go">Details ↓</button><button type="button" id="selchip-x" aria-label="Clear selection">✕</button></div>
+    <div id="plot" aria-label="3D map"></div>
+    <div class="plotfoot muted" id="plotfoot"></div>
+  </div>
+
+  <aside class="panel" id="panel">
+    <div id="info" class="info"></div>
+    <div id="axisinfo" class="axisinfo"></div>
+  </aside>
+</main>
+
+<script defer src="app.js?v=23"></script>
+</body>
+</html>

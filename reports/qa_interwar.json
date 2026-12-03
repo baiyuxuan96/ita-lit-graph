@@ -1,0 +1,150 @@
+{
+ "batch": "interwar",
+ "stats": {
+  "pirandello-uno-nessuno": {
+   "sections": 8,
+   "words": 45700
+  },
+  "pirandello-sei-personaggi": {
+   "sections": 1,
+   "words": 16167
+  },
+  "pirandello-enrico-iv": {
+   "sections": 3,
+   "words": 16947
+  },
+  "pirandello-vestire-ignudi": {
+   "sections": 3,
+   "words": 18691
+  },
+  "pirandello-ciascuno": {
+   "sections": 5,
+   "words": 19471
+  },
+  "pirandello-questa-sera": {
+   "sections": 6,
+   "words": 23465
+  },
+  "pirandello-giganti": {
+   "sections": 4,
+   "words": 16580
+  },
+  "svevo-coscienza": {
+   "sections": 7,
+   "words": 141541
+  },
+  "svevo-novella-vecchio": {
+   "sections": 21,
+   "words": 48959
+  },
+  "tozzi-podere": {
+   "sections": 26,
+   "words": 44393
+  },
+  "tozzi-giovani": {
+   "sections": 21,
+   "words": 49157
+  },
+  "deledda-fuga-egitto": {
+   "sections": 1,
+   "words": 57754
+  },
+  "deledda-annalena-bilsini": {
+   "sections": 1,
+   "words": 51954
+  },
+  "deledda-cosima": {
+   "sections": 8,
+   "words": 38787
+  },
+  "negri-stella-mattutina": {
+   "sections": 3,
+   "words": 26178
+  },
+  "vivanti-sorella-messalina": {
+   "sections": 21,
+   "words": 22426
+  },
+  "guglielminetti-porta-gioia": {
+   "sections": 11,
+   "words": 44160
+  },
+  "panzini-io-cerco-moglie": {
+   "sections": 33,
+   "words": 46634
+  },
+  "ojetti-mio-figlio": {
+   "sections": 14,
+   "words": 61600
+  },
+  "marinetti-scatole-amore": {
+   "sections": 7,
+   "words": 15761
+  },
+  "pavese-paesi-tuoi": {
+   "sections": 1,
+   "words": 31516
+  },
+  "pavese-spiaggia": {
+   "sections": 11,
+   "words": 19757
+  },
+  "pavese-lavorare-stanca": {
+   "sections": 104,
+   "words": 25176
+  },
+  "marinetti-tamburo-fuoco": {
+   "sections": 3,
+   "words": 13255
+  },
+  "petrolini-celia": {
+   "sections": 20,
+   "words": 27277
+  },
+  "savinio-narrate": {
+   "sections": 15,
+   "words": 96271
+  },
+  "marinetti-cucina": {
+   "sections": 6,
+   "words": 35139
+  },
+  "gobetti-frusta-teatrale": {
+   "sections": 12,
+   "words": 25308
+  },
+  "tilgher-caso": {
+   "sections": 4,
+   "words": 5046
+  },
+  "gentile-manifesto": {
+   "sections": 1,
+   "words": 2449
+  },
+  "mussolini-dottrina": {
+   "sections": 1,
+   "words": 5951
+  },
+  "turati-pace-disarmo": {
+   "sections": 1,
+   "words": 2559
+  },
+  "rosselli-scritti": {
+   "sections": 27,
+   "words": 36337
+  },
+  "gramsci-quaderno-1": {
+   "sections": 1,
+   "words": 41519
+  }
+ },
+ "flags": {
+  "pirandello-questa-sera": [
+   [
+    "Premessa",
+    "editorial",
+    "AVVERTENZA"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+# Model sets: which works each group of models is fitted on (atlante/reduce.py,
+# atlante/versioning.py). Results of every set are kept side by side in
+# data/reductions/<set>/; nothing is overwritten by another set.
+#
+# frozen: results archived as validated and never refitted (inputs in data/archive/<set>/).
+# periods: catalogue periods (config/periods.yaml) whose works the set is fitted on, or "all".
+#
+# Coordinates of different sets are NOT in a common coordinate system: each PCA/UMAP
+# is fitted independently. Compare sets through neighbour rankings, distance
+# correlations and Procrustes-aligned layouts (atlante/compare.py), or through
+# projections into a frozen set (below), never by reading coordinates across sets.
+
+# History: global-v2, medieval-v2 and renaissance-v2 were live during batch 1 and
+# frozen on 2026-12-02 before batch 2 (archive: data/archive/global-v2, shared by the
+# three because they were fitted on the same corpus state). The projection formerly
+# called renaissance-into-medieval-v1 is now later-into-medieval-v1 (same frozen
+# transformations, more periods); the Renaissance coordinates it produces are unchanged.
+# global-v3 and baroque-enlightenment-v3 were live during batch 2 and frozen on
+# 2026-12-02 before batch 3 (archive: data/archive/global-v3, with embeddings).
+# global-v4 and romanticism-v4 were live during batch 3 and frozen on 2026-12-02
+# before batch 4 (archive: data/archive/global-v4, with embeddings).
+# global-v5 and realism-decadentism-v5 were live during batch 4 and frozen on 2026-12-03
+# before batch 5 (archive: data/archive/global-v5, with embeddings).
+# global-v6 and early-20th-v6 were live during batch 5 and frozen on 2026-12-03
+# before batch 6 (archive: data/archive/global-v6, with embeddings).
+
+default: global-v7
+
+sets:
+  medieval-v1:
+    frozen: true
+    label: "Medieval v1 (Phase 2, frozen)"
+    periods: [medieval]
+    description: >-
+      The validated Phase 2 models on the 33 medieval works, archived unchanged.
+      Later texts can be shown inside it by projection.
+  global-v7:
+    label: "Global v7 (all periods)"
+    periods: all
+    models: [A, A-verse, A-prose, B, C]
+    description: Fitted on every analysed work, all periods together; every work weighs the same.
+  interwar-v7:
+    label: "Period: Interwar period and Second World War (v7)"
+    periods: [interwar]
+    models: [A, A-verse, A-prose, B, C]
+    description: Fitted on the works of batch 6 (c. 1920-1945) only.
+  global-v6:
+    frozen: true
+    archive: global-v6
+    label: "Global v6 (to 1920, frozen)"
+    periods: all
+    models: [A, A-verse, A-prose, B, C]
+    description: >-
+      The global model of batch 5 (medieval to early-20th-century works), archived unchanged
+      before batch 6. Later texts can be shown inside it by projection.
+  early-20th-v6:
+    frozen: true
+    archive: global-v6
+    label: "Period: Avant-gardes and early Modernism (v6, frozen)"
+    periods: [early-20th]
+    models: [A, A-verse, A-prose, B, C]
+    description: Fitted on the works of batch 5 (c. 1900-1920) only. Frozen with global-v6.
+  global-v5:
+    frozen: true
+    archive: global-v5
+    label: "Global v5 (to 1915, frozen)"
+    periods: all
+    models: [A, A-verse, A-prose, B, C]
+    description: >-
+      The global model of batch 4 (medieval to Decadentism works), archived unchanged
+      before batch 5. Later texts can be shown inside it by projection.
+  realism-decadentism-v5:
+    frozen: true
+    archive: global-v5
+    label: "Period: Realism, Verismo, Decadentism and Symbolism (v5, frozen)"
+    periods: [realism, decadentism]
+    models: [A, A-verse, A-prose, B, C]
+    description: Fitted on the works of batch 4 (c. 1861-1915) only. Frozen with global-v5.
+  global-v4:
+    frozen: true
+    archive: global-v4
+    label: "Global v4 (to 1861, frozen)"
+    periods: all
+    models: [A, A-verse, A-prose, B, C]
+    description: >-
+      The global model of batch 3 (medieval to Risorgimento works), archived unchanged
+      before batch 4. Later texts can be shown inside it by projection.
+  romanticism-v4:
+    frozen: true
+    archive: global-v4
+    label: "Period: Neoclassicism, Romanticism and Risorgimento (v4, frozen)"
+    periods: [neoclassicism-romanticism]
+    models: [A, A-verse, A-prose, B, C]
+    description: Fitted on the works of batch 3 (c. 1790-1861) only. Frozen with global-v4.
+  global-v3:
+    frozen: true
+    archive: global-v3
+    label: "Global v3 (to 1790, frozen)"
+    periods: all
+    models: [A, A-verse, A-prose, B, C]
+    description: >-
+      The global model of batch 2 (medieval to Enlightenment works), archived unchanged
+      before batch 3. Later texts can be shown inside it by projection.
+  baroque-enlightenment-v3:
+    frozen: true
+    archive: global-v3
+    label: "Period: Baroque, Arcadia and Enlightenment (v3, frozen)"
+    periods: [baroque, arcadia-enlightenment]
+    models: [A, A-verse, A-prose, B, C]
+    description: Fitted on the works of batch 2 (c. 1600-1790) only. Frozen with global-v3.
+  global-v2:
+    frozen: true
+    archive: global-v2
+    label: "Global v2 (to 1600, frozen)"
+    periods: all
+    models: [A, A-verse, A-prose, B, C]
+    description: >-
+      The global model of batch 1 (medieval and Renaissance works), archived unchanged
+      before batch 2. Later texts can be shown inside it by projection.
+  medieval-v2:
+    frozen: true
+    archive: global-v2
+    label: "Period: Origins and Trecento (v2, frozen)"
+    periods: [medieval]
+    models: [A, A-verse, A-prose, B, C]
+    description: >-
+      The medieval works refitted with the v2 feature vocabulary (chosen on the
+      medieval and Renaissance corpus). Frozen with global-v2.
+  renaissance-v2:
+    frozen: true
+    archive: global-v2
+    label: "Period: Humanism and Renaissance (v2, frozen)"
+    periods: [renaissance]
+    models: [A, A-verse, A-prose, B, C]
+    description: Fitted on the Renaissance works only. Frozen with global-v2.
+
+# Projections: texts of later periods placed into a frozen set with that set's own
+# fitted transformations (feature vocabulary, standardisation, length correction,
+# PCA loadings). The frozen axes do not move; the new texts are read on them.
+# One projection per frozen set (the atlas shows one projected layer at a time).
+projections:
+  - id: later-into-medieval-v1
+    into: medieval-v1
+    periods: [renaissance, baroque, arcadia-enlightenment, neoclassicism-romanticism, realism, decadentism, early-20th, interwar]
+    models: [A, A-verse, A-prose, B]
+  - id: later-into-global-v2
+    into: global-v2
+    periods: [baroque, arcadia-enlightenment, neoclassicism-romanticism, realism, decadentism, early-20th, interwar]
+    models: [A, A-verse, A-prose, B]
+  - id: later-into-global-v3
+    into: global-v3
+    periods: [neoclassicism-romanticism, realism, decadentism, early-20th, interwar]
+    models: [A, A-verse, A-prose, B]
+  - id: later-into-global-v4
+    into: global-v4
+    periods: [realism, decadentism, early-20th, interwar]
+    models: [A, A-verse, A-prose, B]
+  - id: later-into-global-v5
+    into: global-v5
+    periods: [early-20th, interwar]
+    models: [A, A-verse, A-prose, B]
+  - id: later-into-global-v6
+    into: global-v6
+    periods: [interwar]
+    models: [A, A-verse, A-prose, B]

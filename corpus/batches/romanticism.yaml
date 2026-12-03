@@ -1,0 +1,580 @@
+# Batch 3 of Phase 4: Neoclassicism, Romanticism and Risorgimento (c. 1790-1861).
+#
+# Catalogue entries (works) and Wikisource locations (recipes). Research done on
+# 2026-12-02 against it.wikisource: Autore: pages of about 60 authors (including the
+# Opera: pages that list several editions of one work), and the subpage structure
+# and proofreading level of every candidate (see corpus/acquisition_log.jsonl and
+# docs/PHASE4_BATCH3_REPORT.md).
+#
+# Labels (genre, movement, tradition, variety) are conventional literary-historical
+# categories, used only for colour, filters and evaluation, never as analysis input.
+# Dates: conventional composition or first-publication ranges (approximate).
+# Rights: every author below died before 1900, so the works are in the public domain.
+# The Wikisource transcriptions are CC BY-SA 3.0 / GFDL. The modern editions behind
+# some transcriptions (Laterza 1910s-1930s, Donati's Leopardi) are older than the
+# 20-year term of art. 85-quater L. 633/1941 for critical editions.
+#
+# Proofreading: works whose root page is at 25% (transcribed, not proofread) carry
+# the flag `unproofread`.
+#
+# Unlike batches 1-2, "Introduzione" is not excluded batch-wide: in this period it is
+# often the author's own text (Manzoni's anonymous-manuscript introduction).
+
+batch:
+  id: romanticism
+  order: 3
+  period: neoclassicism-romanticism
+  title: "Neoclassicism, Romanticism and Risorgimento (c. 1790-1861)"
+  researched: 2026-12-02
+  state: complete
+  exclude:
+    - "(^|/)Errori\\b.*"
+    - "(^|/)Errata\\b.*"
+    - "(^|/)Correzioni\\b.*"
+    - "(^|/)Annotazioni\\b.*"
+    - "(^|/)Indici\\b.*"
+    - "(^|/)Interlocutori$"
+    - "(^|/)Personaggi$"
+    - "(^|/)Notizia\\b.*"
+    - "(^|/)Notizie storiche$"
+    - "(^|/)Cenni biografici$"
+    - "(^|/)Sommario\\b.*"
+    - "(^|/)Copertina$"
+    - "(^|/)Gli editori$"
+
+works:
+  # --- Neoclassicism and pre-Romanticism ------------------------------------------
+  - id: foscolo-ortis
+    author: Ugo Foscolo
+    title: Ultime lettere di Jacopo Ortis
+    date: {from: 1798, to: 1802, note: "1802 edition (revised 1816-17)"}
+    genre: narrative prose
+    movement: Neoclassicism and Pre-Romanticism
+    tradition: epistolary novel
+    form: prose
+    variety: literary Italian
+    region: Veneto, Lombardy
+  - id: foscolo-carmi
+    author: Ugo Foscolo
+    title: Dei Sepolcri; Le Grazie
+    date: {from: 1807, to: 1822, note: "Sepolcri printed 1807; Grazie unfinished, 1812-22"}
+    genre: lyric verse
+    movement: Neoclassicism and Pre-Romanticism
+    tradition: carme
+    form: verse
+    variety: literary Italian
+    flags: [selection]
+    status_note: "Dei Sepolcri (1835 edition) and the three hymns of Le Grazie (1856 edition); the sonnets and odes are only in an unproofread collection and are not used."
+  - id: monti-bassvilliana
+    author: Vincenzo Monti
+    title: In morte di Ugo Bassville (Bassvilliana)
+    date: {from: 1793, to: 1793, note: "printed 1793"}
+    genre: narrative verse
+    movement: Neoclassicism and Pre-Romanticism
+    tradition: visionary poem in terza rima
+    form: verse
+    variety: literary Italian
+    region: Lazio (Rome)
+    flags: [unfinished]
+  - id: pindemonte-poesie-campestri
+    author: Ippolito Pindemonte
+    title: Poesie campestri
+    date: {from: 1788, to: 1817, note: "first edition 1788; text of 1817"}
+    genre: lyric verse
+    movement: Neoclassicism and Pre-Romanticism
+    tradition: pastoral-meditative lyric
+    form: verse
+    variety: literary Italian
+    region: Veneto (Verona)
+  - id: averri-notti-romane
+    author: Alessandro Verri
+    title: Le notti romane
+    date: {from: 1792, to: 1804, note: "Part I 1792, Part II 1804"}
+    genre: narrative prose
+    movement: Neoclassicism and Pre-Romanticism
+    tradition: dialogues of the dead
+    form: prose
+    variety: literary Italian
+    region: Lombardy, Rome
+    flags: [unproofread]
+  - id: cuoco-saggio
+    author: Vincenzo Cuoco
+    title: Saggio storico sulla rivoluzione napoletana del 1799
+    date: {from: 1801, to: 1806, note: "1801; second edition 1806"}
+    genre: historiography
+    movement: Neoclassicism and Pre-Romanticism
+    tradition: political history
+    form: prose
+    variety: literary Italian
+    region: Campania (Naples), Milan
+  - id: daponte-memorie
+    author: Lorenzo Da Ponte
+    title: Memorie
+    date: {from: 1823, to: 1830, note: "New York, 1823-27; second edition 1829-30"}
+    genre: autobiography
+    movement: Neoclassicism and Pre-Romanticism
+    form: prose
+    variety: literary Italian
+    region: Veneto, Vienna, New York
+    flags: [unproofread]
+
+  # --- Romanticism: Leopardi ------------------------------------------------------
+  - id: leopardi-canti
+    author: Giacomo Leopardi
+    title: Canti
+    date: {from: 1818, to: 1837, note: "editions 1831, 1835, 1845"}
+    genre: lyric verse
+    movement: Romanticism
+    form: verse
+    variety: literary Italian
+    region: Marche (Recanati), Florence, Naples
+  - id: leopardi-operette
+    author: Giacomo Leopardi
+    title: Operette morali
+    date: {from: 1824, to: 1832, note: "first edition 1827"}
+    genre: philosophical prose
+    movement: Romanticism
+    tradition: dialogue
+    form: prose
+    variety: literary Italian
+    region: Marche, Florence
+  - id: leopardi-zibaldone
+    author: Giacomo Leopardi
+    title: Zibaldone di pensieri
+    date: {from: 1817, to: 1832, note: "notebook; first printed 1898-1900"}
+    genre: philosophical prose
+    movement: Romanticism
+    tradition: notebook
+    form: prose
+    variety: literary Italian
+    region: Marche, Florence, Naples
+    flags: [very_long]
+  - id: leopardi-paralipomeni
+    author: Giacomo Leopardi
+    title: Paralipomeni della Batracomiomachia
+    date: {from: 1831, to: 1837, note: "printed posthumously 1842"}
+    genre: satirical verse
+    movement: Romanticism
+    tradition: mock-heroic poem
+    form: verse
+    variety: literary Italian
+    region: Naples
+    flags: [unfinished]
+
+  # --- Romanticism: Manzoni ---------------------------------------------------
+  - id: manzoni-promessi-sposi
+    author: Alessandro Manzoni
+    title: I promessi sposi
+    date: {from: 1840, to: 1842, note: "definitive edition"}
+    genre: narrative prose
+    movement: Romanticism
+    tradition: historical novel
+    form: prose
+    variety: Tuscanised Milanese literary Italian
+    region: Lombardy
+  - id: manzoni-adelchi
+    author: Alessandro Manzoni
+    title: Adelchi
+    date: {from: 1820, to: 1822, note: "printed 1822"}
+    genre: theatre
+    movement: Romanticism
+    tradition: tragedy
+    form: verse
+    variety: literary Italian
+    region: Lombardy
+  - id: manzoni-carmagnola
+    author: Alessandro Manzoni
+    title: Il Conte di Carmagnola
+    date: {from: 1816, to: 1820, note: "printed 1820"}
+    genre: theatre
+    movement: Romanticism
+    tradition: tragedy
+    form: verse
+    variety: literary Italian
+    region: Lombardy
+  - id: manzoni-inni-sacri
+    author: Alessandro Manzoni
+    title: Inni sacri
+    date: {from: 1812, to: 1822, note: "1815; Pentecoste 1822"}
+    genre: religious verse
+    movement: Romanticism
+    tradition: hymn
+    form: verse
+    variety: literary Italian
+    region: Lombardy
+  - id: manzoni-colonna-infame
+    author: Alessandro Manzoni
+    title: Storia della colonna infame
+    date: {from: 1840, to: 1842, note: "appended to the 1840-42 novel"}
+    genre: historiography
+    movement: Romanticism
+    tradition: historical inquiry
+    form: prose
+    variety: literary Italian
+    region: Lombardy
+  - id: manzoni-morale-cattolica
+    author: Alessandro Manzoni
+    title: Osservazioni sulla morale cattolica
+    date: {from: 1819, to: 1855, note: "1819; revised 1855"}
+    genre: doctrinal prose
+    movement: Romanticism
+    tradition: Catholic apologetics
+    form: prose
+    variety: literary Italian
+    region: Lombardy
+
+  # --- Romanticism: other verse ----------------------------------------------
+  - id: pellico-francesca
+    author: Silvio Pellico
+    title: Francesca da Rimini
+    date: {from: 1813, to: 1815, note: "first performed 1815"}
+    genre: theatre
+    movement: Romanticism
+    tradition: tragedy
+    form: verse
+    variety: literary Italian
+    region: Piedmont, Lombardy
+  - id: grossi-ildegonda
+    author: Tommaso Grossi
+    title: Ildegonda
+    date: {from: 1820, to: 1820, note: "printed 1820"}
+    genre: narrative verse
+    movement: Romanticism
+    tradition: verse novella (romance)
+    form: verse
+    variety: literary Italian
+    region: Lombardy
+  - id: prati-edmenegarda
+    author: Giovanni Prati
+    title: Edmenegarda
+    date: {from: 1841, to: 1841, note: "printed 1841"}
+    genre: narrative verse
+    movement: Romanticism
+    tradition: verse novella (romance)
+    form: verse
+    variety: literary Italian
+    region: Trentino, Veneto
+  - id: saluzzo-ipazia
+    author: Diodata Saluzzo Roero
+    title: Ipazia ovvero delle filosofie
+    date: {from: 1827, to: 1827, note: "printed 1827"}
+    genre: narrative verse
+    movement: Romanticism
+    tradition: philosophical poem
+    form: verse
+    variety: literary Italian
+    region: Piedmont
+    flags: [woman_author, unproofread, partial]
+    status_note: "Cantos V and VII-X are empty on it.wikisource (checked 2026-12-02); cantos I-IV and VI are used."
+  - id: giusti-versi
+    author: Giuseppe Giusti
+    title: Versi
+    date: {from: 1833, to: 1849, note: "collected 1852"}
+    genre: satirical verse
+    movement: Romanticism and Risorgimento
+    tradition: political satire
+    form: verse
+    variety: Florentine
+    region: Tuscany
+  - id: porta-poesie
+    author: Carlo Porta
+    title: Poesie
+    date: {from: 1792, to: 1821, note: approx}
+    genre: satirical verse
+    movement: Romanticism
+    tradition: dialect poetry
+    form: verse
+    variety: Milanese
+    region: Lombardy (Milan)
+    flags: [dialect]
+  - id: belli-sonetti
+    author: Giuseppe Gioachino Belli
+    title: Sonetti romaneschi
+    date: {from: 1828, to: 1849, note: approx}
+    genre: satirical verse
+    movement: Romanticism
+    tradition: dialect sonnet
+    form: verse
+    variety: Roman (romanesco)
+    region: Lazio (Rome)
+    flags: [dialect, selection]
+    status_note: "The edition's 'Sonetti italiani' (Belli's sonnets in Italian) and 'Sonetti apocrifi' are excluded, so that the work is the romanesco corpus."
+
+  # --- Romanticism: narrative prose ------------------------------------------
+  - id: grossi-marco-visconti
+    author: Tommaso Grossi
+    title: Marco Visconti
+    date: {from: 1834, to: 1834, note: "printed 1834"}
+    genre: narrative prose
+    movement: Romanticism
+    tradition: historical novel
+    form: prose
+    variety: literary Italian
+    region: Lombardy
+    flags: [unproofread, partial]
+    status_note: "Chapters XVI-XXXI are largely untranscribed scan pages on it.wikisource (about 150 pages dropped at extraction; checked 2026-12-02)."
+  - id: dazeglio-fieramosca
+    author: Massimo d'Azeglio
+    title: Ettore Fieramosca
+    date: {from: 1833, to: 1833, note: "printed 1833"}
+    genre: narrative prose
+    movement: Romanticism
+    tradition: historical novel
+    form: prose
+    variety: literary Italian
+    region: Piedmont, Lombardy
+  - id: tommaseo-fede-bellezza
+    author: Niccolò Tommaseo
+    title: Fede e bellezza
+    date: {from: 1840, to: 1840, note: "printed 1840"}
+    genre: narrative prose
+    movement: Romanticism
+    tradition: psychological novel
+    form: prose
+    variety: literary Italian
+    region: Dalmatia, Tuscany, Paris
+  - id: guerrazzi-asino
+    author: Francesco Domenico Guerrazzi
+    title: L'asino
+    date: {from: 1857, to: 1858, note: "printed 1858"}
+    genre: narrative prose
+    movement: Romanticism and Risorgimento
+    tradition: satirical dream narrative
+    form: prose
+    variety: literary Italian
+    region: Tuscany (Livorno)
+  - id: cantu-novelle-lombarde
+    author: Cesare Cantù
+    title: Novelle lombarde
+    date: {from: 1835, to: 1846, note: approx}
+    genre: narrative prose
+    movement: Romanticism
+    tradition: village tale
+    form: prose
+    variety: literary Italian
+    region: Lombardy
+  - id: percoto-racconti
+    author: Caterina Percoto
+    title: Racconti (Sotto l'Austria nel Friuli)
+    date: {from: 1848, to: 1866, note: "stories 1848-66; collected 1918"}
+    genre: narrative prose
+    movement: Romanticism and Risorgimento
+    tradition: village tale
+    form: prose
+    variety: literary Italian
+    region: Friuli
+    flags: [woman_author, editorial_collection]
+  - id: nievo-confessioni
+    author: Ippolito Nievo
+    title: Le confessioni d'un italiano
+    date: {from: 1857, to: 1858, note: "written 1857-58; printed 1867 as Le confessioni di un ottuagenario"}
+    genre: narrative prose
+    movement: Romanticism and Risorgimento
+    tradition: historical novel
+    form: prose
+    variety: literary Italian
+    region: Veneto, Friuli
+
+  # --- Romanticism: memoir, letters, essays, politics, religion ---------------
+  - id: berchet-lettera-semiseria
+    author: Giovanni Berchet
+    title: Lettera semiseria di Grisostomo al suo figliuolo
+    date: {from: 1816, to: 1816, note: "printed 1816"}
+    genre: treatise / dialogue
+    movement: Romanticism
+    tradition: Romantic manifesto
+    form: prose
+    variety: literary Italian
+    region: Lombardy (Milan)
+  - id: pellico-prigioni
+    author: Silvio Pellico
+    title: Le mie prigioni
+    date: {from: 1832, to: 1832, note: "printed 1832"}
+    genre: autobiography
+    movement: Romanticism and Risorgimento
+    form: prose
+    variety: literary Italian
+    region: Piedmont, Lombardy, Moravia (Spielberg)
+  - id: teotochi-lettere
+    author: Isabella Teotochi Albrizzi
+    title: Lettere
+    date: {from: 1790, to: 1836, note: approx}
+    genre: narrative prose
+    movement: Neoclassicism and Pre-Romanticism
+    tradition: letters
+    form: prose
+    variety: literary Italian
+    region: Veneto (Venice)
+    flags: [woman_author, editorial_collection]
+  - id: colletta-storia-napoli
+    author: Pietro Colletta
+    title: Storia del reame di Napoli dal 1734 sino al 1825
+    date: {from: 1823, to: 1834, note: "written 1823-31; printed 1834"}
+    genre: historiography
+    movement: Romanticism and Risorgimento
+    tradition: political history
+    form: prose
+    variety: literary Italian
+    region: Campania (Naples), Florence
+  - id: balbo-speranze
+    author: Cesare Balbo
+    title: Delle speranze d'Italia
+    date: {from: 1844, to: 1844, note: "printed 1844"}
+    genre: political prose
+    movement: Risorgimento
+    tradition: moderate liberalism
+    form: prose
+    variety: literary Italian
+    region: Piedmont
+    flags: [unproofread]
+    status_note: "Capo VIII has 9 untranscribed scan pages on it.wikisource (dropped at extraction)."
+  - id: mazzini-doveri
+    author: Giuseppe Mazzini
+    title: Doveri dell'uomo
+    date: {from: 1841, to: 1860, note: "chapters 1841-58; collected 1860"}
+    genre: political prose
+    movement: Risorgimento
+    tradition: democratic republicanism
+    form: prose
+    variety: literary Italian
+    region: Liguria, exile in London
+  - id: gioberti-rinnovamento
+    author: Vincenzo Gioberti
+    title: Del rinnovamento civile d'Italia
+    date: {from: 1851, to: 1851, note: "printed 1851"}
+    genre: political prose
+    movement: Risorgimento
+    form: prose
+    variety: literary Italian
+    region: Piedmont, exile in Paris
+    flags: [very_long]
+  - id: rosmini-cinque-piaghe
+    author: Antonio Rosmini
+    title: Delle cinque piaghe della Santa Chiesa
+    date: {from: 1832, to: 1848, note: "written 1832-33; printed 1848"}
+    genre: doctrinal prose
+    movement: Risorgimento
+    tradition: Catholic reform
+    form: prose
+    variety: literary Italian
+    region: Trentino, Piedmont
+
+  # --- catalogued, no text acquired -------------------------------------------
+  - id: foscolo-sonetti
+    author: Ugo Foscolo
+    title: Sonetti e odi
+    date: {from: 1798, to: 1803, note: "Poesie 1803"}
+    genre: lyric verse
+    movement: Neoclassicism and Pre-Romanticism
+    form: verse
+    status: excluded_quality
+    status_note: "Only in the unproofread (25%) collection 'Poesie (Foscolo)', mixed with translations and fragments (checked 2026-12-02); the carmi represent Foscolo's verse."
+  - id: guerrazzi-assedio
+    author: Francesco Domenico Guerrazzi
+    title: L'assedio di Firenze
+    date: {from: 1836, to: 1836, note: "printed 1836"}
+    genre: narrative prose
+    movement: Romanticism
+    tradition: historical novel
+    form: prose
+    status: excluded_source
+    status_note: "Not on it.wikisource (Autore page links only L'asino and Il secolo che muore; checked 2026-12-02)."
+  - id: gioberti-primato
+    author: Vincenzo Gioberti
+    title: Del primato morale e civile degli italiani
+    date: {from: 1843, to: 1843, note: "printed 1843"}
+    genre: political prose
+    movement: Risorgimento
+    form: prose
+    status: excluded_source
+    status_note: "Not on it.wikisource (checked 2026-12-02); Gioberti is represented by Del rinnovamento."
+  - id: turrisi-colonna-liriche
+    author: Giuseppina Turrisi Colonna
+    title: Liriche
+    date: {from: 1841, to: 1848, note: approx}
+    genre: lyric verse
+    movement: Romanticism
+    form: verse
+    flags: [woman_author]
+    status: excluded_source
+    status_note: "Autore page on it.wikisource links no texts (checked 2026-12-02)."
+  - id: milli-poesie
+    author: Giannina Milli
+    title: Poesie
+    date: {from: 1847, to: 1862, note: approx}
+    genre: lyric verse
+    movement: Romanticism and Risorgimento
+    form: verse
+    flags: [woman_author]
+    status: excluded_source
+    status_note: "Autore page on it.wikisource links no texts (checked 2026-12-02)."
+  - id: guacci-rime
+    author: Maria Giuseppa Guacci Nobile
+    title: Rime
+    date: {from: 1832, to: 1847, note: approx}
+    genre: lyric verse
+    movement: Romanticism and Risorgimento
+    form: verse
+    flags: [woman_author]
+    status: excluded_source
+    status_note: "Autore page on it.wikisource links no texts (checked 2026-12-02)."
+  - id: tempio-poesie
+    author: Domenico Tempio
+    title: Poesie siciliane
+    date: {from: 1790, to: 1820, note: approx}
+    genre: satirical verse
+    movement: Neoclassicism and Pre-Romanticism
+    form: verse
+    variety: Sicilian
+    flags: [dialect]
+    status: excluded_source
+    status_note: "Autore page on it.wikisource links no texts (checked 2026-12-02)."
+
+recipes:
+  foscolo-ortis: {mode: tree, root: "Ultime lettere di Iacopo Ortis (1912)"}
+  foscolo-carmi: {mode: pages, pages: ["Dei Sepolcri (1835)", "Le Grazie (1856)/Inno primo", "Le Grazie (1856)/Inno secondo", "Le Grazie (1856)/Inno terzo"], verse_only: true}
+  monti-bassvilliana: {mode: tree, root: "In morte di Ugo Bassville", verse_only: true, line_group: 3}
+  # "La Solitudine" and "La solitudine" are two pages with the same text: one is kept
+  pindemonte-poesie-campestri: {mode: tree, root: "Poesie campestri", verse_only: true, exclude: ["(^|/)Lettera$", "^La Solitudine$"]}
+  averri-notti-romane: {mode: tree, root: "Le notti romane"}
+  cuoco-saggio: {mode: tree, root: "Saggio storico sulla rivoluzione napoletana del 1799"}
+  daponte-memorie: {mode: tree, root: "Memorie (Da Ponte)", exclude: ["(^|/)Elenco dei componimenti\\b.*"]}
+  # Donati's edition: the Appendice (rejected poems, fragments) and the editor's notes are excluded
+  leopardi-canti: {mode: tree, root: "Canti (Leopardi - Donati)", verse_only: true, exclude: ["^Appendice", "^Note$", "^I nuovi credenti$"]}
+  # two pages exist for the dialogue of Nature and a Soul (typographic apostrophe variant)
+  leopardi-operette: {mode: tree, root: "Operette morali (Leopardi - Donati)", exclude: ["^Appendice", "^Dialogo della Natura e di un’Anima$", "^Proposta di premi fatta dall’Accademia", "^Dialogo di Tristano e d’un amico$"]}
+  # the notebook's 4,526 manuscript pages are numbered subpages; the editor's indexes are excluded
+  # pages 202, 279, 435 and 520 repeat the text of the page before them at source (checked 2026-12-02)
+  leopardi-zibaldone: {mode: subpages, root: "Pensieri di varia filosofia e di bella letteratura", leaf_pattern: "[0-9]+", exclude: ["^(202|279|435|520)$"]}
+  leopardi-paralipomeni: {mode: tree, root: "Paralipomeni della Batracomiomachia", verse_only: true, line_group: 8}
+  manzoni-promessi-sposi: {mode: tree, root: "I promessi sposi (1840)"}
+  manzoni-adelchi: {mode: tree, root: "Adelchi (1881)", verse_only: true, exclude: ["(^|/)Usanze caratteristiche\\b.*"]}
+  manzoni-carmagnola: {mode: tree, root: "Il Conte di Carmagnola (1881)", verse_only: true, exclude: ["(^|/)Prefazione$"]}
+  manzoni-inni-sacri: {mode: tree, root: "Inni sacri (Manzoni 1881)", verse_only: true, exclude: ["(^|/)Note agl'Inni sacri$"]}
+  manzoni-colonna-infame: {mode: tree, root: "Storia della colonna infame"}
+  manzoni-morale-cattolica: {mode: tree, root: "Osservazioni sulla morale cattolica"}
+  pellico-francesca: {mode: tree, root: "Francesca da Rimini (Pellico)", verse_only: true}
+  grossi-ildegonda: {mode: tree, root: "Ildegonda", verse_only: true, line_group: 8}
+  prati-edmenegarda: {mode: tree, root: "Edmenegarda", verse_only: true}
+  saluzzo-ipazia: {mode: tree, root: "Ipazia (poema)", verse_only: true}
+  giusti-versi: {mode: tree, root: "Versi editi ed inediti di Giuseppe Giusti", verse_only: true}
+  porta-poesie: {mode: tree, root: "Poesie (Porta)", verse_only: true}
+  # the year pages link each sonnet as a standalone page
+  belli-sonetti: {mode: linked, root: "Sonetti romaneschi", index_pattern: "Sonetti (dal|del|senza) .*", verse_only: true, exclude: ["^Sonetti apocrifi", "^Sonetti italiani"]}
+  # "In morte di Marco Visconti" and "Vita" are appended pages, not chapters
+  grossi-marco-visconti: {mode: tree, root: "Marco Visconti", exclude: ["^In morte di Marco Visconti$", "^Vita$"]}
+  dazeglio-fieramosca: {mode: tree, root: "Ettore Fieramosca"}
+  tommaseo-fede-bellezza: {mode: tree, root: "Fede e bellezza"}
+  guerrazzi-asino: {mode: tree, root: "L'asino (Guerrazzi, 1858)"}
+  cantu-novelle-lombarde: {mode: tree, root: "Novelle lombarde (Cantù)"}
+  percoto-racconti: {mode: tree, root: "Sotto l'Austria nel Friuli"}
+  nievo-confessioni: {mode: tree, root: "Le confessioni di un ottuagenario"}
+  berchet-lettera-semiseria: {mode: pages, pages: ["Lettera semiseria di Grisostomo al suo figliuolo"]}
+  pellico-prigioni: {mode: tree, root: "Le mie prigioni"}
+  teotochi-lettere: {mode: tree, root: "Lettere (Isabella Teotochi Albrizzi)"}
+  colletta-storia-napoli: {mode: tree, root: "Storia del reame di Napoli dal 1734 sino al 1825", exclude: ["(^|/)Tavola delle materie$"]}
+  balbo-speranze: {mode: tree, root: "Delle speranze d'Italia"}
+  mazzini-doveri: {mode: tree, root: "Doveri dell'uomo (1860)"}
+  # "Documenti e schiarimenti" are appended documents
+  gioberti-rinnovamento: {mode: tree, root: "Del rinnovamento civile d'Italia", exclude: ["^Documenti e schiarimenti"]}
+  rosmini-cinque-piaghe: {mode: tree, root: "Delle cinque piaghe della Santa Chiesa (Rosmini)"}

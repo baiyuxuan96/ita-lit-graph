@@ -1,0 +1,167 @@
+# Acquisition recipes: how each work is located on it.wikisource.org.
+# See atlante/acquire.py for the modes. Default exclusions (front matter, notes,
+# indexes, glossaries, dedications) are in acquire.DEFAULT_EXCLUDE.
+# `skip:` records a work that could not be acquired and why.
+
+works:
+  # --- religious poetry ------------------------------------------------------
+  jacopone-laude:
+    mode: tree
+    root: "Laude (1910)/Laude"
+    verse_only: true
+    normalise_uv: true   # 1910 edition reproduces the 1490 print: u for v
+    exclude: ["^Proemio$"]
+  bonvesin-tre-scritture:
+    mode: tree
+    root: "Libro delle Tre Scritture"
+    verse_only: true
+  giacomino-jerusalem-babilonia:
+    mode: pages
+    pages: ["De Ierusalem celesti", "De Babilonia civitate infernali"]
+    verse_only: true
+
+  # --- Sicilian / Siculo-Tuscan ------------------------------------------------
+  lentini-rime:
+    mode: tree
+    root: "Poesie (Giacomo da Lentini)"
+    verse_only: true
+  siciliani-rime:
+    mode: authors
+    authors: ["Pier della Vigna", "Rinaldo d'Aquino", "Stefano Protonotaro", "Guido delle Colonne",
+              "Giacomino Pugliese", "Mazzeo di Ricco", "Re Enzo", "Odo delle Colonne", "Percivalle Doria"]
+    prefer: ["Contini", "Panvini", "Lucas"]
+    verse_only: true
+    exclude: ["^Canzoniere Vaticano", "^Le Canzoni di Re Enzio$"]
+  guittone-rime:
+    mode: tree
+    root: "Rime (Guittone d'Arezzo)"
+    exclude: ["^Indicazioni delle fonti"]
+    verse_only: true
+
+  # --- Stilnovo ------------------------------------------------------------------
+  guinizzelli-rime:
+    mode: authors
+    authors: ["Guido Guinizzelli"]
+    verse_only: true
+  cavalcanti-rime:
+    mode: tree
+    root: "Rime (Cavalcanti)/Le Rime di Guido Cavalcanti"
+    verse_only: true
+  cino-rime:
+    mode: authors
+    authors: ["Cino da Pistoia"]
+    verse_only: true
+    exclude: ["^Rime\\b", "^Le [Rr]ime\\b"]
+
+  # --- comic-realistic ------------------------------------------------------------
+  rustico-rime:
+    mode: authors
+    authors: ["Rustico Filippi"]
+    verse_only: true
+    exclude: ["^Sonetti burleschi"]
+  angiolieri-rime:
+    mode: tree
+    root: "Rime (Angiolieri)"
+    verse_only: true
+
+  # --- didactic / allegorical -------------------------------------------------------
+  latini-tesoretto:
+    mode: tree
+    root: "Il Tesoretto (Laterza, 1941)"
+    verse_only: true
+    line_group: 2
+  fiore:
+    mode: tree
+    root: "Fiore"
+    verse_only: true
+  giamboni-vizi-virtudi:
+    mode: tree
+    root: "Libro de' Vizî e delle virtudi"
+  ristoro-composizione:
+    skip: "Not found on it.wikisource (no Autore page, no text) as of 2026-12-01."
+  cecco-ascoli-acerba:
+    skip: "Not found on it.wikisource (Autore page lists no works) as of 2026-12-01."
+
+  # --- Dante ----------------------------------------------------------------------------
+  dante-vita-nuova:
+    mode: tree
+    root: "Vita nuova"
+    exclude: ["^[IVX]+ - ", "^Vita nuova$"]
+  dante-rime:
+    mode: tree
+    root: "Rime (Dante)"
+    verse_only: true
+  dante-convivio:
+    mode: tree
+    root: "Convivio"
+    split_regex: "^CAPITOLO [IVXLC]+"
+  dante-commedia:
+    mode: tree
+    root: "Divina Commedia"
+    verse_only: true
+    line_group: 3
+
+  # --- Petrarca --------------------------------------------------------------------------
+  petrarca-rvf:
+    mode: tree
+    root: "Canzoniere (Rerum vulgarium fragmenta)"
+    verse_only: true
+  petrarca-triumphi:
+    mode: tree
+    root: "Trionfi"
+    verse_only: true
+    line_group: 3
+
+  # --- Boccaccio -------------------------------------------------------------------------
+  boccaccio-filostrato:
+    mode: tree
+    root: "Il Filostrato"
+    verse_only: true
+    line_group: 8
+  boccaccio-teseida:
+    mode: tree
+    root: "La Teseide"
+    verse_only: true
+    line_group: 8
+  boccaccio-fiammetta:
+    mode: tree
+    root: "Elegia di madonna Fiammetta (Laterza, 1939)"
+    exclude: ["^Chiose$"]   # glosses printed by the 1939 editor, not part of the text
+  boccaccio-decameron:
+    mode: tree
+    root: "Decameron"
+
+  # --- narrative prose -------------------------------------------------------------------
+  novellino:
+    mode: tree
+    root: "Novellino"
+  polo-milione-tuscan:
+    mode: tree
+    root: "Milione"
+  sacchetti-trecentonovelle:
+    mode: tree
+    root: "Il Trecentonovelle"
+
+  # --- chronicles ------------------------------------------------------------------------
+  compagni-cronica:
+    mode: tree
+    root: "Cronica delle cose occorrenti ne' tempi suoi/Cronaca di Dino Compagni"
+  villani-nuova-cronica:
+    mode: tree
+    root: "Nuova Cronica"
+    split_regex: "^[IVXLC]+$"   # each book is one page; chapters start with a numeral line
+  anonimo-romano-cronica:
+    mode: tree
+    root: "Cronica"
+
+  # --- devotional prose -------------------------------------------------------------------
+  passavanti-specchio:
+    mode: tree
+    root: "Specchio di vera penitenza"
+  fioretti:
+    mode: tree
+    root: "Fioretti di San Francesco"
+  caterina-lettere:
+    mode: tree
+    root: "Libro della divina dottrina (Caterina da Siena - Fiorilli)"
+    exclude: ["^Aggiunta"]   # editor's note on the manuscript

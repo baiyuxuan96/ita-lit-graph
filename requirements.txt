@@ -1,0 +1,12 @@
+# Python 3.12. GPU (CUDA) torch is optional; install from the PyTorch index for CUDA builds.
+numpy
+pandas
+scipy
+scikit-learn
+umap-learn
+pyarrow
+pyyaml
+beautifulsoup4
+torch
+sentence-transformers
+pytest

@@ -1,0 +1,18 @@
+# Interpretive probe lexicons (tier I). Applied to the NORMALISED text as word
+# prefixes ("stems"). They are deliberately simple, hand-made and open to
+# criticism. They are NEVER used to compute coordinates; they are only correlated
+# with axes and shown in information panels as "lexicon indicators".
+version: 1
+lexicons:
+  religious:
+    stems: [dio, deo, dei, iddio, cristo, iesù, gesù, signore, santo, santa, santi, spirito, angel, anima, peccat, grazia, salute, salvazion, paradis, inferno, demoni, dimonio, diavol, croce, fede, orazion, chiesa, frate, frati, monaco, beat, virgine, vergine, maria, messa, penitenz, confess, perdon, cielo, ciel, eterna, eterno, divin, carità, misericordia, prega]
+  love:
+    stems: [amor, amar, amant, amat, donna, donne, madonna, core, cor, cuor, gentil, bellezz, bella, bel, occhi, sguard, sospir, desio, disio, disir, piacer, dolce, dolor, pena, pietà, merzé, mercé, servire, servo, gioia, gioi, bacio, baciar, innamor, vagh]
+  political:
+    stems: [comune, città, cittadin, popol, parte, guelf, ghibellin, signoria, signor, podestà, priori, consiglio, guerra, oste, battaglia, cavalier, cavalli, nemic, pace, legge, re, reame, regno, imperador, imperio, papa, terra, castel, rettor, governo, potenza, esercito, armata, morti, presa]
+  philosophical:
+    stems: [ragion, intelletto, intendimento, natura, natural, virtù, virtude, scienza, filosof, sapienza, anima, forma, materia, cagion, cagione, potenza, atto, essere, sostanza, accidente, verità, vero, conoscen, intelligenz, opinion, dimostra, sillogism, aristotil, ragionevol, mente]
+  mercantile:
+    stems: [denar, danar, fiorin, moneta, mercatant, mercatanz, compra, vend, prezzo, guadagn, merce, mercé, ricchezz, ricco, povero, oro, argento, pagar, debito, prestar, usura, lire, soldi, bottega]
+  narrative_speech:
+    stems: [disse, dice, dicea, diceva, rispose, risponde, domandò, domanda, gridò, parlò, chiamò]

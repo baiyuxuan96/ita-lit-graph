@@ -1,0 +1,184 @@
+# Batch 5 of Phase 4: Avant-gardes and early Modernism (c. 1900-1920).
+#
+# Catalogue entries (works) and Wikisource locations (recipes). Research done on
+# 2026-12-03 against it.wikisource: Autore: pages of 78 authors, and the subpage
+# structure, proofreading level and "Anno di pubblicazione" of every candidate
+# (see corpus/acquisition_log.jsonl and docs/PHASE4_BATCH5_REPORT.md).
+#
+# Labels (genre, movement, tradition, variety) are conventional literary-historical
+# categories, used only for colour, filters and evaluation, never as analysis input.
+# Dates: conventional first-publication ranges; where the Wikisource edition is later,
+# the note says so.
+#
+# Copyright: L. 633/1941 art. 25, 70 years after the author's death counted from
+# 1 January of the following year; status as of 2026-12-03. Every author acquired below
+# died before 1956 (latest: Negri 1945, Marinetti 1944, Benelli 1949). Many writers of
+# this period are still protected and are catalogued with the date their works become
+# free. The Wikisource transcriptions are CC BY-SA 3.0 / GFDL.
+#
+# Proofreading: works whose root page is at 25% (transcribed, not proofread) carry
+# the flag `unproofread`.
+#
+# Svevo's Senilita (1898) was moved to batch 4 on 2026-12-02, by date.
+
+batch:
+  id: early-20th
+  order: 5
+  period: early-20th
+  title: "Avant-gardes and early Modernism (c. 1900-1920)"
+  researched: 2026-12-03
+  state: complete
+  exclude:
+    - "(^|/)Errori\\b.*"
+    - "(^|/)Errata\\b.*"
+    - "(^|/)Correzioni\\b.*"
+    - "(^|/)Annotazioni?\\b.*"
+    - "(^|/)Indic[ei]\\b.*"
+    - "(^|/)Interlocutori$"
+    - "(^|/)Personaggi$"
+    - "(^|/)Note\\b.*"
+    - "(^|/)Nota\\b.*"
+    - "(^|/)Notizia\\b.*"
+    - "(^|/)Sommario\\b.*"
+    - "(^|/)Copertina$"
+
+works:
+  # --- Pirandello ----------------------------------------------------------------
+  - {id: pirandello-esclusa, author: Luigi Pirandello, title: "L'esclusa", date: {from: 1901, to: 1908, note: "serialised 1901, in volume 1908; Wikisource edition 1919"}, genre: narrative prose, movement: Modernism, tradition: novel, form: prose, variety: literary Italian, region: Sicily, period: early-20th}
+  - {id: pirandello-mattia-pascal, author: Luigi Pirandello, title: "Il fu Mattia Pascal", date: {from: 1904, to: 1904, note: "printed 1904; Wikisource edition 1919"}, genre: narrative prose, movement: Modernism, tradition: novel, form: prose, variety: literary Italian, region: "Sicily, Liguria", period: early-20th}
+  - {id: pirandello-vecchi-giovani, author: Luigi Pirandello, title: "I vecchi e i giovani", date: {from: 1909, to: 1913, note: "serialised 1909, in volume 1913"}, genre: narrative prose, movement: Modernism, tradition: historical novel, form: prose, variety: literary Italian, region: "Sicily, Lazio", period: early-20th}
+  - {id: pirandello-serafino-gubbio, author: Luigi Pirandello, title: "Quaderni di Serafino Gubbio operatore", date: {from: 1915, to: 1925, note: "first published 1915 as 'Si gira...'; Wikisource text from the revised 1925 edition"}, genre: narrative prose, movement: Modernism, tradition: novel, form: prose, variety: literary Italian, region: Lazio, period: early-20th}
+  - {id: pirandello-cosi-e, author: Luigi Pirandello, title: "Così è (se vi pare)", date: {from: 1917, to: 1918, note: "staged 1917; Wikisource text from Maschere nude, 1918"}, genre: theatre, movement: Modernism, tradition: prose drama, form: prose, variety: literary Italian, region: Sicily, period: early-20th, flags: [unproofread]}
+  - {id: pirandello-liola, author: Luigi Pirandello, title: "Liolà", date: {from: 1916, to: 1916, note: "staged 1916; Sicilian text from the Mondadori Maschere nude"}, genre: theatre, movement: Modernism, tradition: dialect comedy, form: prose, variety: Sicilian, region: Sicily, period: early-20th, flags: [dialect, selection], status_note: "The edition prints the Sicilian original and Pirandello's Italian version; only the Sicilian acts are used."}
+  # --- Crepuscolari and lyric ----------------------------------------------------
+  - {id: gozzano-via-rifugio, author: Guido Gozzano, title: "La via del rifugio", date: {from: 1907, to: 1907, note: "printed 1907"}, genre: lyric verse, movement: Crepuscolarismo, tradition: lyric collection, form: verse, variety: literary Italian, region: Piedmont, period: early-20th}
+  - {id: gozzano-colloqui, author: Guido Gozzano, title: "I colloqui", date: {from: 1911, to: 1911, note: "printed 1911"}, genre: lyric verse, movement: Crepuscolarismo, tradition: lyric collection, form: verse, variety: literary Italian, region: Piedmont, period: early-20th}
+  - {id: corazzini-liriche, author: Sergio Corazzini, title: "Liriche", date: {from: 1904, to: 1907, note: "collections 1904-06; Wikisource edition 1935"}, genre: lyric verse, movement: Crepuscolarismo, tradition: lyric collection, form: verse, variety: literary Italian, region: Lazio (Rome), period: early-20th, status_note: "Includes the 'Poemetti in prosa' of the edition."}
+  - {id: onofri-liriche, author: Arturo Onofri, title: "Liriche", date: {from: 1907, to: 1907, note: "printed 1907"}, genre: lyric verse, movement: Symbolism, tradition: lyric collection, form: verse, variety: literary Italian, region: Lazio (Rome), period: early-20th}
+  - {id: negri-esilio, author: Ada Negri, title: "Esilio", date: {from: 1914, to: 1914, note: "printed 1914"}, genre: lyric verse, movement: Late Romanticism, tradition: lyric collection, form: verse, variety: literary Italian, region: Lombardy, period: early-20th, flags: [woman_author]}
+  - {id: dannunzio-merope, author: Gabriele D'Annunzio, title: "Merope (Laudi IV)", date: {from: 1911, to: 1912, note: "printed 1912"}, genre: lyric verse, movement: Decadentism, tradition: political canzone, form: verse, variety: literary Italian, region: Abruzzo, period: early-20th}
+  - {id: michelstaedter-poesie, author: Carlo Michelstaedter, title: "Poesie", date: {from: 1905, to: 1910, note: "written 1905-10; printed 1912"}, genre: lyric verse, movement: Vocianesimo, tradition: lyric collection, form: verse, variety: literary Italian, region: Friuli-Venezia Giulia (Gorizia), period: early-20th}
+  # --- Futurism ------------------------------------------------------------------
+  - {id: marinetti-manifesti, author: Filippo Tommaso Marinetti and others, title: "I manifesti del futurismo", date: {from: 1909, to: 1914, note: "manifestos 1909-14; collected 1914"}, genre: treatise / dialogue, movement: Futurism, tradition: manifesto, form: prose, variety: literary Italian, region: Lombardy, period: early-20th, status_note: "The founding manifesto was first published in French (Le Figaro, 1909); the collection prints the Italian texts."}
+  - {id: marinetti-manifesto, author: Filippo Tommaso Marinetti, title: "Manifesto del Futurismo", date: {from: 1909, to: 1909, note: "published 1909"}, genre: treatise / dialogue, movement: Futurism, form: prose, period: early-20th, status: excluded_source, status_note: "Included in marinetti-manifesti (the 1914 collection), not acquired separately."}
+  - {id: marinetti-zang-tumb, author: Filippo Tommaso Marinetti, title: "Zang Tumb Tuuum", date: {from: 1914, to: 1914, note: "printed 1914"}, genre: lyric verse, movement: Futurism, form: mixed, period: early-20th, status: excluded_source, status_note: "Not on it.wikisource (checked 2026-12-03)."}
+  - {id: marinetti-mafarka, author: Filippo Tommaso Marinetti, title: "Mafarka il futurista", date: {from: 1909, to: 1910, note: "French original 1909; Italian translation 1910"}, genre: narrative prose, movement: Futurism, form: prose, period: early-20th, status: excluded_quality, status_note: "The Wikisource text is Decio Cinti's Italian translation of the French original (checked 2026-12-03); translations are not used."}
+  # --- Narrative prose -----------------------------------------------------------
+  - {id: tozzi-bestie, author: Federigo Tozzi, title: "Bestie", date: {from: 1917, to: 1917, note: "printed 1917"}, genre: narrative prose, movement: Modernism, tradition: prose fragments, form: prose, variety: literary Italian, region: Tuscany (Siena), period: early-20th}
+  - {id: tozzi-occhi-chiusi, author: Federigo Tozzi, title: "Con gli occhi chiusi", date: {from: 1919, to: 1919, note: "printed 1919"}, genre: narrative prose, movement: Modernism, tradition: novel, form: prose, variety: literary Italian, region: Tuscany (Siena), period: early-20th}
+  - {id: tozzi-tre-croci, author: Federigo Tozzi, title: "Tre croci", date: {from: 1920, to: 1920, note: "printed 1920"}, genre: narrative prose, movement: Modernism, tradition: novel, form: prose, variety: literary Italian, region: Tuscany (Siena), period: early-20th}
+  - {id: deledda-marianna-sirca, author: Grazia Deledda, title: "Marianna Sirca", date: {from: 1915, to: 1915, note: "printed 1915"}, genre: narrative prose, movement: Verismo and Decadentism, tradition: novel, form: prose, variety: literary Italian, region: Sardinia, period: early-20th, flags: [woman_author]}
+  - {id: deledda-madre, author: Grazia Deledda, title: "La madre", date: {from: 1920, to: 1920, note: "printed 1920"}, genre: narrative prose, movement: Verismo and Decadentism, tradition: novel, form: prose, variety: literary Italian, region: Sardinia, period: early-20th, flags: [woman_author]}
+  - {id: serao-suor-giovanna, author: Matilde Serao, title: "Suor Giovanna della Croce", date: {from: 1901, to: 1901, note: "printed 1901"}, genre: narrative prose, movement: Verismo, tradition: novel, form: prose, variety: literary Italian, region: Campania (Naples), period: early-20th, flags: [woman_author]}
+  - {id: negri-solitarie, author: Ada Negri, title: "Le solitarie", date: {from: 1917, to: 1917, note: "printed 1917"}, genre: narrative prose, movement: Late Romanticism, tradition: novella, form: prose, variety: literary Italian, region: Lombardy, period: early-20th, flags: [woman_author]}
+  - {id: guglielminetti-ore-inutili, author: Amalia Guglielminetti, title: "Le ore inutili", date: {from: 1919, to: 1919, note: "printed 1919"}, genre: narrative prose, movement: Crepuscolarismo, tradition: novella, form: prose, variety: literary Italian, region: Piedmont, period: early-20th, flags: [woman_author]}
+  - {id: vivanti-naja, author: Annie Vivanti, title: "Naja tripudians", date: {from: 1920, to: 1921, note: "printed 1920; Wikisource edition 1921"}, genre: narrative prose, movement: Modernism, tradition: novel, form: prose, variety: literary Italian, region: "Lombardy, England", period: early-20th, flags: [woman_author], status_note: "Vivanti wrote in Italian and English; this novel was published in Italian."}
+  - {id: panzini-lanterna, author: Alfredo Panzini, title: "La lanterna di Diogene", date: {from: 1907, to: 1907, note: "printed 1907"}, genre: narrative prose, movement: Modernism, tradition: travel narrative, form: prose, variety: literary Italian, region: "Lombardy, Romagna", period: early-20th}
+  - {id: panzini-viaggio, author: Alfredo Panzini, title: "Viaggio di un povero letterato", date: {from: 1919, to: 1920, note: "printed 1919; Wikisource header 1920"}, genre: narrative prose, movement: Modernism, tradition: travel narrative, form: prose, variety: literary Italian, region: "Romagna, Lombardy", period: early-20th}
+  - {id: morselli-favole, author: Ercole Luigi Morselli, title: "Favole per i Re d'oggi", date: {from: 1909, to: 1909, note: "printed 1909"}, genre: narrative prose, movement: Modernism, tradition: fable, form: prose, variety: literary Italian, region: Tuscany, period: early-20th}
+  - {id: gozzano-cuna-mondo, author: Guido Gozzano, title: "Verso la cuna del mondo", date: {from: 1912, to: 1917, note: "travel letters from India 1912-14; printed 1917"}, genre: travel prose, movement: Crepuscolarismo, tradition: travel narrative, form: prose, variety: literary Italian, region: "Piedmont, India", period: early-20th}
+  - {id: dannunzio-notturno, author: Gabriele D'Annunzio, title: "Notturno", date: {from: 1916, to: 1921, note: "written 1916; printed 1921"}, genre: autobiography, movement: Decadentism, tradition: lyric prose, form: prose, variety: literary Italian, region: Veneto (Venice), period: early-20th}
+  # --- Theatre -------------------------------------------------------------------
+  - {id: benelli-tignola, author: Sem Benelli, title: "Tignola", date: {from: 1908, to: 1911, note: "staged 1908; Wikisource edition 1911"}, genre: theatre, movement: Modernism, tradition: prose comedy, form: prose, variety: literary Italian, region: Tuscany, period: early-20th}
+  # --- Essays: La Voce and nationalism ---------------------------------------------
+  - {id: michelstaedter-persuasione, author: Carlo Michelstaedter, title: "La persuasione e la rettorica", date: {from: 1910, to: 1913, note: "written 1910; printed 1913"}, genre: philosophical prose, movement: Vocianesimo, tradition: treatise, form: prose, variety: literary Italian, region: Friuli-Venezia Giulia (Gorizia), period: early-20th, flags: [unproofread]}
+  - {id: serra-esame, author: Renato Serra, title: "Esame di coscienza di un letterato", date: {from: 1915, to: 1915, note: "printed 1915; Wikisource text from Scritti, 1938"}, genre: literary criticism, movement: Vocianesimo, tradition: essay, form: prose, variety: literary Italian, region: Romagna, period: early-20th}
+  - {id: slataper-confini, author: Scipio Slataper, title: "I confini necessari all'Italia", date: {from: 1915, to: 1915, note: "printed 1915"}, genre: political prose, movement: Vocianesimo, tradition: essay, form: prose, variety: literary Italian, region: Friuli-Venezia Giulia (Trieste), period: early-20th}
+  - {id: corradini-nuovo-impero, author: Enrico Corradini, title: "Sopra le vie del nuovo impero", date: {from: 1912, to: 1912, note: "printed 1912"}, genre: political prose, movement: Nationalism, tradition: journalism, form: prose, variety: literary Italian, region: "Tuscany, Libya", period: early-20th}
+  # --- Catalogued, not acquired: no text on it.wikisource --------------------------
+  - {id: slataper-mio-carso, author: Scipio Slataper, title: "Il mio Carso", date: {from: 1912, to: 1912, note: "printed 1912"}, genre: narrative prose, movement: Vocianesimo, form: prose, period: early-20th, status: excluded_source, status_note: "Not on it.wikisource (the Autore: page lists only I confini necessari all'Italia; checked 2026-12-03)."}
+  - {id: boine-peccato, author: Giovanni Boine, title: "Il peccato", date: {from: 1913, to: 1913, note: "printed 1913"}, genre: narrative prose, movement: Vocianesimo, form: prose, period: early-20th, status: excluded_source, status_note: "No Autore: page or text on it.wikisource (checked 2026-12-03)."}
+  # --- Catalogued, not acquired: protected -----------------------------------------
+  - id: palazzeschi-perela
+    author: Aldo Palazzeschi
+    title: "Il codice di Perelà"
+    date: {from: 1911, to: 1911, note: "printed 1911"}
+    genre: narrative prose
+    movement: Futurism
+    form: prose
+    period: early-20th
+    status: excluded_copyright
+    status_note: "Author died 1974: protected in Italy until 1 January 2045."
+  - id: ungaretti-porto-sepolto
+    author: Giuseppe Ungaretti
+    title: "Il porto sepolto"
+    date: {from: 1916, to: 1916, note: "printed 1916"}
+    genre: lyric verse
+    movement: Hermeticism (early)
+    form: verse
+    period: early-20th
+    status: excluded_copyright
+    status_note: "Author died 1970: protected in Italy until 1 January 2041."
+  - id: saba-canzoniere
+    author: Umberto Saba
+    title: "Il Canzoniere"
+    date: {from: 1921, to: 1921, note: "first edition 1921"}
+    genre: lyric verse
+    movement: Modernism
+    form: verse
+    period: early-20th
+    status: excluded_copyright
+    status_note: "Author died 1957: protected in Italy until 1 January 2028."
+  - id: rebora-frammenti
+    author: Clemente Rebora
+    title: "Frammenti lirici"
+    date: {from: 1913, to: 1913, note: "printed 1913"}
+    genre: lyric verse
+    movement: Vocianesimo
+    form: verse
+    period: early-20th
+    status: excluded_copyright
+    status_note: "Author died 1957: protected in Italy until 1 January 2028."
+  - id: aleramo-una-donna
+    author: Sibilla Aleramo
+    title: "Una donna"
+    date: {from: 1906, to: 1906, note: "printed 1906"}
+    genre: narrative prose
+    movement: Modernism
+    form: prose
+    period: early-20th
+    flags: [woman_author]
+    status: excluded_copyright
+    status_note: "Author died 1960: protected in Italy until 1 January 2031."
+  - {id: papini-uomo-finito, author: Giovanni Papini, title: "Un uomo finito", date: {from: 1913, to: 1913, note: "printed 1913"}, genre: autobiography, movement: Vocianesimo, form: prose, period: early-20th, status: excluded_copyright, status_note: "Author died 8 July 1956: protected in Italy until 1 January 2027 (one month after this batch)."}
+  - {id: govoni-fuochi, author: Corrado Govoni, title: "Fuochi d'artifizio", date: {from: 1905, to: 1905, note: "printed 1905"}, genre: lyric verse, movement: Crepuscolarismo, form: verse, period: early-20th, status: excluded_copyright, status_note: "Author died 1965: protected in Italy until 1 January 2036."}
+  - {id: moretti-poesie-lapis, author: Marino Moretti, title: "Poesie scritte col lapis", date: {from: 1910, to: 1910, note: "printed 1910"}, genre: lyric verse, movement: Crepuscolarismo, form: verse, period: early-20th, status: excluded_copyright, status_note: "Author died 1979: protected in Italy until 1 January 2050."}
+  - {id: soffici-lemmonio, author: Ardengo Soffici, title: "Lemmonio Boreo", date: {from: 1912, to: 1912, note: "printed 1912"}, genre: narrative prose, movement: Vocianesimo, form: prose, period: early-20th, status: excluded_copyright, status_note: "Author died 1964: protected in Italy until 1 January 2035."}
+  - {id: sbarbaro-pianissimo, author: Camillo Sbarbaro, title: "Pianissimo", date: {from: 1914, to: 1914, note: "printed 1914"}, genre: lyric verse, movement: Vocianesimo, form: verse, period: early-20th, status: excluded_copyright, status_note: "Author died 1967: protected in Italy until 1 January 2038."}
+  - {id: jahier-ragazzo, author: Piero Jahier, title: "Ragazzo", date: {from: 1919, to: 1919, note: "printed 1919"}, genre: narrative prose, movement: Vocianesimo, form: prose, period: early-20th, status: excluded_copyright, status_note: "Author died 1966: protected in Italy until 1 January 2037."}
+
+recipes:
+  pirandello-esclusa: {mode: tree, root: "L'Esclusa"}
+  pirandello-mattia-pascal: {mode: tree, root: "Il fu Mattia Pascal"}
+  pirandello-vecchi-giovani: {mode: tree, root: "I vecchi e i giovani"}
+  pirandello-serafino-gubbio: {mode: tree, root: "Quaderni di Serafino Gubbio operatore"}
+  pirandello-cosi-e: {mode: tree, root: "Così è (se vi pare)"}
+  # the Sicilian acts only (the Italian version "Atto I-III" and the Avvertenza are excluded)
+  pirandello-liola: {mode: tree, root: "Liolà", exclude: ["^Atto ", "^Avvertenza$"]}
+  gozzano-via-rifugio: {mode: tree, root: "La via del rifugio", verse_only: true}
+  gozzano-colloqui: {mode: tree, root: "I colloqui", verse_only: true}
+  corazzini-liriche: {mode: tree, root: "Liriche (Corazzini 1935)"}
+  onofri-liriche: {mode: tree, root: "Liriche (Onofri)", verse_only: true}
+  negri-esilio: {mode: tree, root: "Esilio", verse_only: true}
+  dannunzio-merope: {mode: tree, root: "Merope (D'Annunzio)", verse_only: true}
+  michelstaedter-poesie: {mode: tree, root: "Poesie (Michelstaedter)", verse_only: true}
+  marinetti-manifesti: {mode: tree, root: "I Manifesti del futurismo"}
+  tozzi-bestie: {mode: pages, pages: ["Bestie"]}
+  tozzi-occhi-chiusi: {mode: pages, pages: ["Con gli occhi chiusi"]}
+  tozzi-tre-croci: {mode: tree, root: "Tre croci"}
+  deledda-marianna-sirca: {mode: tree, root: "Marianna Sirca"}
+  deledda-madre: {mode: tree, root: "La madre (Deledda)"}
+  serao-suor-giovanna: {mode: tree, root: "Suor Giovanna della Croce", exclude: ["^A Paolo Bourget$"]}
+  negri-solitarie: {mode: tree, root: "Le solitarie", exclude: ["^Lettera aperta"]}
+  guglielminetti-ore-inutili: {mode: tree, root: "Le ore inutili"}
+  vivanti-naja: {mode: tree, root: "Naja Tripudians"}
+  panzini-lanterna: {mode: tree, root: "La lanterna di Diogene"}
+  panzini-viaggio: {mode: tree, root: "Viaggio di un povero letterato"}
+  morselli-favole: {mode: tree, root: "Favole per i Re d'oggi"}
+  gozzano-cuna-mondo: {mode: tree, root: "Verso la cuna del mondo"}
+  dannunzio-notturno: {mode: tree, root: "Notturno (D'Annunzio)"}
+  benelli-tignola: {mode: tree, root: "Tignola"}
+  michelstaedter-persuasione: {mode: tree, root: "La persuasione e la rettorica (1913)"}
+  serra-esame: {mode: pages, pages: ["Esame di coscienza di un letterato"]}
+  slataper-confini: {mode: tree, root: "I confini necessari all'Italia"}
+  corradini-nuovo-impero: {mode: tree, root: "Sopra le vie del nuovo impero"}

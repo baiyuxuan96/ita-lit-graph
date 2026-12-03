@@ -1,0 +1,329 @@
+{
+ "batch": "realism-decadentism",
+ "stats": {
+  "carducci-odi-barbare": {
+   "sections": 52,
+   "words": 13220
+  },
+  "carducci-rime-nuove": {
+   "sections": 105,
+   "words": 18906
+  },
+  "pascoli-myricae": {
+   "sections": 156,
+   "words": 15934
+  },
+  "pascoli-castelvecchio": {
+   "sections": 66,
+   "words": 20684
+  },
+  "dannunzio-alcyone": {
+   "sections": 64,
+   "words": 33095
+  },
+  "dannunzio-paradisiaco": {
+   "sections": 54,
+   "words": 12266
+  },
+  "negri-fatalita": {
+   "sections": 61,
+   "words": 11857
+  },
+  "campana-canti-orfici": {
+   "sections": 31,
+   "words": 16037
+  },
+  "aboito-libro-versi": {
+   "sections": 16,
+   "words": 3902
+  },
+  "praga-penombre": {
+   "sections": 56,
+   "words": 16429
+  },
+  "stecchetti-postuma": {
+   "sections": 55,
+   "words": 7067
+  },
+  "rapisardi-lucifero": {
+   "sections": 16,
+   "words": 61409
+  },
+  "graf-danaidi": {
+   "sections": 57,
+   "words": 15744
+  },
+  "lara-versi": {
+   "sections": 112,
+   "words": 13782
+  },
+  "aganoor-leggenda-eterna": {
+   "sections": 97,
+   "words": 18331
+  },
+  "pascarella-sonetti": {
+   "sections": 31,
+   "words": 6930
+  },
+  "pascarella-scoperta": {
+   "sections": 50,
+   "words": 4627
+  },
+  "verga-capinera": {
+   "sections": 51,
+   "words": 31002
+  },
+  "verga-vita-dei-campi": {
+   "sections": 9,
+   "words": 38505
+  },
+  "verga-malavoglia": {
+   "sections": 15,
+   "words": 88202
+  },
+  "verga-novelle-rusticane": {
+   "sections": 12,
+   "words": 38563
+  },
+  "verga-cavalleria": {
+   "sections": 1,
+   "words": 4283
+  },
+  "verga-mastro-don-gesualdo": {
+   "sections": 21,
+   "words": 109079
+  },
+  "capuana-giacinta": {
+   "sections": 49,
+   "words": 50285
+  },
+  "capuana-roccaverdina": {
+   "sections": 34,
+   "words": 75802
+  },
+  "deroberto-vicere": {
+   "sections": 27,
+   "words": 205885
+  },
+  "serao-fantasia": {
+   "sections": 26,
+   "words": 85552
+  },
+  "serao-ventre-napoli": {
+   "sections": 9,
+   "words": 13859
+  },
+  "tarchetti-fosca": {
+   "sections": 51,
+   "words": 57350
+  },
+  "cboito-senso": {
+   "sections": 20,
+   "words": 58424
+  },
+  "dossi-altrieri": {
+   "sections": 14,
+   "words": 21678
+  },
+  "imbriani-orsenigo": {
+   "sections": 25,
+   "words": 40326
+  },
+  "deamicis-cuore": {
+   "sections": 100,
+   "words": 83968
+  },
+  "collodi-pinocchio": {
+   "sections": 36,
+   "words": 41058
+  },
+  "demarchi-cappello-prete": {
+   "sections": 25,
+   "words": 56826
+  },
+  "neera-teresa": {
+   "sections": 22,
+   "words": 53672
+  },
+  "colombi-matrimonio": {
+   "sections": 1,
+   "words": 26058
+  },
+  "sperani-fabbrica": {
+   "sections": 16,
+   "words": 41332
+  },
+  "salgari-corsaro-nero": {
+   "sections": 36,
+   "words": 98931
+  },
+  "fogazzaro-malombra": {
+   "sections": 27,
+   "words": 140198
+  },
+  "fogazzaro-piccolo-mondo": {
+   "sections": 21,
+   "words": 109033
+  },
+  "dannunzio-piacere": {
+   "sections": 16,
+   "words": 102467
+  },
+  "dannunzio-figlia-iorio": {
+   "sections": 3,
+   "words": 16723
+  },
+  "giacosa-partita-scacchi": {
+   "sections": 3,
+   "words": 5213
+  },
+  "svevo-una-vita": {
+   "sections": 20,
+   "words": 114251
+  },
+  "svevo-senilita": {
+   "sections": 14,
+   "words": 65732
+  },
+  "deledda-elias-portolu": {
+   "sections": 10,
+   "words": 46137
+  },
+  "deledda-canne-vento": {
+   "sections": 17,
+   "words": 60371
+  },
+  "settembrini-ricordanze": {
+   "sections": 104,
+   "words": 148615
+  },
+  "abba-quarto-volturno": {
+   "sections": 1,
+   "words": 47438
+  },
+  "belgioioso-condizione-donne": {
+   "sections": 1,
+   "words": 6767
+  },
+  "desanctis-storia": {
+   "sections": 40,
+   "words": 262187
+  }
+ },
+ "flags": {
+  "pascoli-myricae": [
+   [
+    "Pianto",
+    "short",
+    "27 words"
+   ],
+   [
+    "Il passato",
+    "short",
+    "27 words"
+   ],
+   [
+    "Temporale",
+    "short",
+    "26 words"
+   ],
+   [
+    "Notte di neve",
+    "short",
+    "34 words"
+   ]
+  ],
+  "stecchetti-postuma": [
+   [
+    "LXVII",
+    "short",
+    "32 words"
+   ]
+  ],
+  "graf-danaidi": [
+   [
+    "“Sic transit...„",
+    "short",
+    "39 words"
+   ]
+  ],
+  "aganoor-leggenda-eterna": [
+   [
+    "\"Stelle chiare\"",
+    "short",
+    "37 words"
+   ]
+  ],
+  "verga-capinera": [
+   [
+    "Introduzione",
+    "editorial",
+    "Aveva visto una povera capinera chiusa i"
+   ],
+   [
+    "XLIII",
+    "short",
+    "8 words"
+   ],
+   [
+    "XLIII",
+    "digits",
+    "12% numeric tokens"
+   ],
+   [
+    "XLIV",
+    "short",
+    "11 words"
+   ],
+   [
+    "XLIV",
+    "digits",
+    "9% numeric tokens"
+   ]
+  ],
+  "dossi-altrieri": [
+   [
+    "Introduzione",
+    "editorial",
+    "I mièi dolci ricordi! Allorchè mi trovo"
+   ]
+  ],
+  "settembrini-ricordanze": [
+   [
+    "III. Notizie statistiche dell'ergastolo di Santo Stefano",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "XXVII. La compagnia malvagia",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "XXXV. Piano d'evasione (contin.)",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "XLIX. Impazienza di partir per l'America",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "L. Attesa",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "LIII. Difficoltá",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "LVII. Delusione",
+    "digits",
+    "3% numeric tokens"
+   ]
+  ]
+ }
+}

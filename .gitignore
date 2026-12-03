@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.claude/settings.local.json
+
+# Pipeline data (3.8 GB; several files exceed GitHub's 100 MB limit). Rebuild with the
+# pipeline (docs/PIPELINE.md); keep the frozen archives (data/archive/) backed up elsewhere.
+/data/
+
+# Full export of every model set (about 230 MB), rebuilt by `python -m atlante export`.
+# The public site is the single-set build in site/ (`python -m atlante.site`), which is committed.
+/web/data/

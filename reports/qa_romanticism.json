@@ -1,0 +1,2047 @@
+{
+ "batch": "romanticism",
+ "stats": {
+  "foscolo-ortis": {
+   "sections": 3,
+   "words": 42303
+  },
+  "foscolo-carmi": {
+   "sections": 4,
+   "words": 11850
+  },
+  "monti-bassvilliana": {
+   "sections": 4,
+   "words": 8412
+  },
+  "pindemonte-poesie-campestri": {
+   "sections": 12,
+   "words": 9250
+  },
+  "averri-notti-romane": {
+   "sections": 21,
+   "words": 50410
+  },
+  "cuoco-saggio": {
+   "sections": 61,
+   "words": 92223
+  },
+  "daponte-memorie": {
+   "sections": 5,
+   "words": 138795
+  },
+  "leopardi-canti": {
+   "sections": 41,
+   "words": 23741
+  },
+  "leopardi-operette": {
+   "sections": 23,
+   "words": 65414
+  },
+  "leopardi-zibaldone": {
+   "sections": 4522,
+   "words": 938891
+  },
+  "leopardi-paralipomeni": {
+   "sections": 8,
+   "words": 19565
+  },
+  "manzoni-promessi-sposi": {
+   "sections": 39,
+   "words": 218187
+  },
+  "manzoni-adelchi": {
+   "sections": 5,
+   "words": 16525
+  },
+  "manzoni-carmagnola": {
+   "sections": 24,
+   "words": 14607
+  },
+  "manzoni-inni-sacri": {
+   "sections": 7,
+   "words": 2936
+  },
+  "manzoni-colonna-infame": {
+   "sections": 8,
+   "words": 34199
+  },
+  "manzoni-morale-cattolica": {
+   "sections": 20,
+   "words": 54964
+  },
+  "pellico-francesca": {
+   "sections": 5,
+   "words": 6825
+  },
+  "grossi-ildegonda": {
+   "sections": 4,
+   "words": 14727
+  },
+  "prati-edmenegarda": {
+   "sections": 5,
+   "words": 13001
+  },
+  "saluzzo-ipazia": {
+   "sections": 5,
+   "words": 3933
+  },
+  "giusti-versi": {
+   "sections": 86,
+   "words": 42681
+  },
+  "porta-poesie": {
+   "sections": 194,
+   "words": 67362
+  },
+  "belli-sonetti": {
+   "sections": 2007,
+   "words": 200108
+  },
+  "grossi-marco-visconti": {
+   "sections": 33,
+   "words": 80290
+  },
+  "dazeglio-fieramosca": {
+   "sections": 20,
+   "words": 88568
+  },
+  "tommaseo-fede-bellezza": {
+   "sections": 6,
+   "words": 46256
+  },
+  "guerrazzi-asino": {
+   "sections": 18,
+   "words": 142263
+  },
+  "cantu-novelle-lombarde": {
+   "sections": 15,
+   "words": 74871
+  },
+  "percoto-racconti": {
+   "sections": 15,
+   "words": 28583
+  },
+  "nievo-confessioni": {
+   "sections": 23,
+   "words": 331769
+  },
+  "berchet-lettera-semiseria": {
+   "sections": 1,
+   "words": 16677
+  },
+  "pellico-prigioni": {
+   "sections": 100,
+   "words": 51607
+  },
+  "teotochi-lettere": {
+   "sections": 37,
+   "words": 8621
+  },
+  "colletta-storia-napoli": {
+   "sections": 34,
+   "words": 282455
+  },
+  "balbo-speranze": {
+   "sections": 9,
+   "words": 21958
+  },
+  "mazzini-doveri": {
+   "sections": 13,
+   "words": 34452
+  },
+  "gioberti-rinnovamento": {
+   "sections": 27,
+   "words": 335207
+  },
+  "rosmini-cinque-piaghe": {
+   "sections": 6,
+   "words": 61958
+  }
+ },
+ "flags": {
+  "cuoco-saggio": [
+   [
+    "Capitolo Avvertimento",
+    "editorial",
+    "AVVERTIMENTO"
+   ]
+  ],
+  "leopardi-zibaldone": [
+   [
+    "114",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "223",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "231",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "233",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "338",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "454",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "465",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "473",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "474",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "476",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "477",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "502",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "510",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "519",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "526",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "536",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "599",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "601",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "653",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "678",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "683",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "703",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "708",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "717",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "722",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "723",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "807",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "929",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "943",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "944",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "950",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "955",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "956",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "975",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "980",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "981",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "983",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "984",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "991",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "1000",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "1001",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "1010",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "1011",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "1013",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "1014",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "1023",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "1028",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "1055",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "1139",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "1154",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "1155",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "1163",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "1167",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "1445",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "1623",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "1654",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "1787",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "1798",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "1806",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "1847",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "1949",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "1961",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "1965",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "2012",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "2039",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "2052",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "2076",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2079",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2095",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "2138",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2199",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "2222",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "2225",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2250",
+    "digits",
+    "9% numeric tokens"
+   ],
+   [
+    "2277",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "2291",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "2299",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "2340",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "2341",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "2349",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2350",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2359",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "2360",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "2363",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "2367",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2368",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "2386",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "2390",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2397",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "2401",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2402",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "2443",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2451",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2454",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2643",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "2644",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "2648",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "2655",
+    "digits",
+    "10% numeric tokens"
+   ],
+   [
+    "2656",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "2660",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2661",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2662",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2663",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "2664",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "2665",
+    "digits",
+    "9% numeric tokens"
+   ],
+   [
+    "2670",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2671",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "2672",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "2673",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2674",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2675",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "2683",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "2686",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2693",
+    "digits",
+    "9% numeric tokens"
+   ],
+   [
+    "2705",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "2715",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2721",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "2789",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2793",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "2796",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2810",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "2811",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2825",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "2835",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "2864",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "2974",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2976",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "2995",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3018",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3035",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3037",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3040",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3057",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3060",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "3061",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3062",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "3063",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3070",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3072",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3073",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3074",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3169",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3170",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "3177",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "3235",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3263",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3264",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3298",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "3341",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3359",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3477",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3488",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "3544",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3557",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "3560",
+    "digits",
+    "9% numeric tokens"
+   ],
+   [
+    "3568",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3588",
+    "digits",
+    "8% numeric tokens"
+   ],
+   [
+    "3636",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3695",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3708",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3710",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3731",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3736",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3756",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3764",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3796",
+    "editorial",
+    "prefazione sí in altri molti luoghi, e d"
+   ],
+   [
+    "3815",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3852",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3885",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3896",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3900",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3901",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3904",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3907",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3931",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3938",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3960",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3961",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3969",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3979",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3980",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3987",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "3989",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "3992",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4002",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4004",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4005",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4007",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4008",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4009",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4014",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4017",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "4018",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "4019",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4020",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4022",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4024",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4025",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4026",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4030",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4033",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4034",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4035",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4036",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4040",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4041",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4042",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4044",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4046",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4050",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "4053",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4055",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4068",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4073",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "4076",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4081",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4082",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "4083",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "4085",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4087",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "4088",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4089",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4090",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4093",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "4094",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4095",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4101",
+    "digits",
+    "10% numeric tokens"
+   ],
+   [
+    "4102",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "4103",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4104",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4108",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4109",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4110",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4112",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "4114",
+    "digits",
+    "9% numeric tokens"
+   ],
+   [
+    "4115",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4116",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "4117",
+    "digits",
+    "9% numeric tokens"
+   ],
+   [
+    "4118",
+    "digits",
+    "11% numeric tokens"
+   ],
+   [
+    "4119",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "4120",
+    "digits",
+    "10% numeric tokens"
+   ],
+   [
+    "4121",
+    "digits",
+    "9% numeric tokens"
+   ],
+   [
+    "4122",
+    "digits",
+    "11% numeric tokens"
+   ],
+   [
+    "4123",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4124",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "4125",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "4126",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4127",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4135",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4139",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "4140",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "4145",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4148",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4149",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "4152",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4154",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4155",
+    "digits",
+    "8% numeric tokens"
+   ],
+   [
+    "4156",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "4158",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4159",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4162",
+    "digits",
+    "8% numeric tokens"
+   ],
+   [
+    "4163",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4164",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4165",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4166",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4170",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4173",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4182",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "4188",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4190",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "4200",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4201",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4208",
+    "apparatus",
+    "3 apparatus-like references"
+   ],
+   [
+    "4208",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4210",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4211",
+    "apparatus",
+    "4 apparatus-like references"
+   ],
+   [
+    "4211",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "4212",
+    "apparatus",
+    "3 apparatus-like references"
+   ],
+   [
+    "4212",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4213",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4224",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4226",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4227",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4231",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4237",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4243",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4245",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4248",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4282",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4300",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4301",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4308",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "4312",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "4330",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4340",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4352",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4361",
+    "digits",
+    "8% numeric tokens"
+   ],
+   [
+    "4362",
+    "digits",
+    "8% numeric tokens"
+   ],
+   [
+    "4363",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4364",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4370",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4371",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4372",
+    "digits",
+    "8% numeric tokens"
+   ],
+   [
+    "4373",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4374",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "4375",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "4376",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4378",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "4399",
+    "digits",
+    "8% numeric tokens"
+   ],
+   [
+    "4400",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4402",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "4403",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4408",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "4411",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4412",
+    "digits",
+    "8% numeric tokens"
+   ],
+   [
+    "4417",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4426",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4431",
+    "digits",
+    "7% numeric tokens"
+   ],
+   [
+    "4432",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4435",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4436",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4438",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4440",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4442",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4451",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4460",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4461",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4463",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4464",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4465",
+    "digits",
+    "9% numeric tokens"
+   ],
+   [
+    "4469",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4470",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4472",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4473",
+    "digits",
+    "6% numeric tokens"
+   ],
+   [
+    "4482",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4483",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4485",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4502",
+    "digits",
+    "3% numeric tokens"
+   ],
+   [
+    "4520",
+    "digits",
+    "4% numeric tokens"
+   ],
+   [
+    "4524",
+    "digits",
+    "5% numeric tokens"
+   ],
+   [
+    "4526",
+    "short",
+    "5 words"
+   ],
+   [
+    "4526",
+    "digits",
+    "20% numeric tokens"
+   ]
+  ],
+  "manzoni-promessi-sposi": [
+   [
+    "Introduzione",
+    "editorial",
+    "INTRODUZIONE."
+   ]
+  ],
+  "manzoni-inni-sacri": [
+   [
+    "Dio nella natura",
+    "short",
+    "39 words"
+   ]
+  ],
+  "manzoni-colonna-infame": [
+   [
+    "Introduzione",
+    "editorial",
+    "INTRODUZIONE."
+   ]
+  ],
+  "porta-poesie": [
+   [
+    "134 - I Fradej Gup, che staven a l'insegna",
+    "short",
+    "37 words"
+   ]
+  ],
+  "belli-sonetti": [
+   [
+    "L'astrazzione de Roma",
+    "digits",
+    "6% numeric tokens"
+   ]
+  ],
+  "grossi-marco-visconti": [
+   [
+    "Capitolo X.",
+    "untranscribed",
+    "1 scan pages not transcribed at source"
+   ],
+   [
+    "Capitolo XVI.",
+    "untranscribed",
+    "15 scan pages not transcribed at source"
+   ],
+   [
+    "Capitolo XVII.",
+    "untranscribed",
+    "8 scan pages not transcribed at source"
+   ],
+   [
+    "Capitolo XVIII.",
+    "untranscribed",
+    "7 scan pages not transcribed at source"
+   ],
+   [
+    "Capitolo XIX.",
+    "untranscribed",
+    "10 scan pages not transcribed at source"
+   ],
+   [
+    "Capitolo XX.",
+    "untranscribed",
+    "8 scan pages not transcribed at source"
+   ],
+   [
+    "Capitolo XXI.",
+    "untranscribed",
+    "6 scan pages not transcribed at source"
+   ],
+   [
+    "Capitolo XXII.",
+    "untranscribed",
+    "7 scan pages not transcribed at source"
+   ],
+   [
+    "Capitolo XXIII.",
+    "untranscribed",
+    "8 scan pages not transcribed at source"
+   ],
+   [
+    "Capitolo XXIII.",
+    "short",
+    "19 words"
+   ],
+   [
+    "Capitolo XXIV.",
+    "untranscribed",
+    "7 scan pages not transcribed at source"
+   ],
+   [
+    "Capitolo XXV.",
+    "untranscribed",
+    "15 scan pages not transcribed at source"
+   ],
+   [
+    "Capitolo XXV.",
+    "short",
+    "19 words"
+   ],
+   [
+    "Capitolo XXVI.",
+    "untranscribed",
+    "7 scan pages not transcribed at source"
+   ],
+   [
+    "Capitolo XXVII.",
+    "untranscribed",
+    "9 scan pages not transcribed at source"
+   ],
+   [
+    "Capitolo XXVIII.",
+    "untranscribed",
+    "4 scan pages not transcribed at source"
+   ],
+   [
+    "Capitolo XXIX.",
+    "untranscribed",
+    "6 scan pages not transcribed at source"
+   ],
+   [
+    "Capitolo XXX.",
+    "untranscribed",
+    "14 scan pages not transcribed at source"
+   ],
+   [
+    "Capitolo XXXI.",
+    "untranscribed",
+    "11 scan pages not transcribed at source"
+   ],
+   [
+    "Capitolo XXXII.",
+    "untranscribed",
+    "1 scan pages not transcribed at source"
+   ]
+  ],
+  "guerrazzi-asino": [
+   [
+    "Introduzione",
+    "editorial",
+    "INTRODUZIONE"
+   ]
+  ],
+  "cantu-novelle-lombarde": [
+   [
+    "La Liberazione",
+    "editorial",
+    "NOTA. \n \n La gioja della liberazione dal carcere fu dall’aut"
+   ]
+  ],
+  "pellico-prigioni": [
+   [
+    "Introduzione",
+    "editorial",
+    "Ho io scritto queste Memorie per vanità"
+   ]
+  ],
+  "balbo-speranze": [
+   [
+    "Capo VIII",
+    "untranscribed",
+    "9 scan pages not transcribed at source"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+# Conventional periodisation of Italian literature used by the catalogue, the
+# filters of the atlas and the period-specific models. These are labels for
+# organising and evaluating the corpus; they are never used to place points.
+# Boundaries are deliberately approximate and overlapping in practice: a work is
+# assigned to a period in its catalogue entry, not by its date alone.
+#
+# batch: the acquisition batch that covers the period (Phase 4 plan).
+
+periods:
+  - {id: medieval,       label: "Origins and Trecento",               from: 1200, to: 1400, batch: medieval}
+  - {id: renaissance,    label: "Humanism and Renaissance",           from: 1400, to: 1600, batch: renaissance}
+  - {id: baroque,        label: "Baroque",                            from: 1600, to: 1690, batch: baroque-enlightenment}
+  - {id: arcadia-enlightenment, label: "Arcadia and Enlightenment",  from: 1690, to: 1790, batch: baroque-enlightenment}
+  - {id: neoclassicism-romanticism, label: "Neoclassicism and Romanticism", from: 1790, to: 1861, batch: romanticism}
+  - {id: realism,        label: "Late Romanticism, Realism and Verismo", from: 1861, to: 1900, batch: realism-decadentism}
+  - {id: decadentism,    label: "Decadentism and Symbolism",          from: 1880, to: 1915, batch: realism-decadentism}
+  - {id: early-20th,     label: "Avant-gardes and early Modernism",   from: 1900, to: 1920, batch: early-20th}
+  - {id: interwar,       label: "Interwar period and Second World War", from: 1920, to: 1945, batch: interwar}
+  - {id: postwar,        label: "Post-war",                           from: 1945, to: 2000, batch: postwar}
+
+# Copyright rule of thumb used for planning (Italy, L. 633/1941 art. 25: 70 years
+# after the author's death, counted from 1 January of the following year). Every
+# work is still assessed individually in its catalogue entry; see docs/PHASE4_STRATEGY.md.
+public_domain_if_author_died_before: 1956   # as of 2026; becomes 1957 on 1 January 2027

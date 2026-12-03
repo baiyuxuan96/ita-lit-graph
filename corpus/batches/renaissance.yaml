@@ -1,0 +1,717 @@
+# Batch 1 of Phase 4: Humanism and Renaissance (c. 1400-1600).
+#
+# Catalogue entries (works) and Wikisource locations (recipes). Research done on
+# 2026-12-02 against it.wikisource Autore: pages and title searches (see
+# corpus/acquisition_log.jsonl and docs/PHASE4_STRATEGY.md).
+#
+# Labels (genre, movement, tradition, variety) are conventional literary-historical
+# categories, used only for colour, filters and evaluation, never as analysis input.
+# Dates: conventional composition ranges (approximate).
+# Rights: every author below died before 1600, so the works are in the public
+# domain. The Wikisource transcriptions are CC BY-SA 3.0 / GFDL. Modern critical
+# editions behind some transcriptions are covered by the 20-year rule (art.
+# 85-quater L. 633/1941); the declared edition is recorded in corpus/editions.json.
+
+batch:
+  id: renaissance
+  order: 1
+  period: renaissance
+  title: "Humanism and Renaissance (c. 1400-1600)"
+  researched: 2026-12-02
+  state: complete
+  # editorial and paratextual pages that are never part of the literary text
+  exclude:
+    - "(^|/)Errori$"
+    - "(^|/)Annotazioni\\b.*"
+    - "(^|/)Catalogo\\b.*"
+    - "(^|/)A' l[ee]?[gt]+[io]ri$"
+    - "(^|/)Indici\\b.*"
+    - "(^|/)Interlocutori$"
+    - "(^|/)Fac-simile$"
+    - "(^|/)Agli editori$"
+    - "(^|/)Introduzione$"
+    - "(^|/)Personaggi$"
+    - "(^|/)Notizia bibliografica$"
+
+works:
+  # --- Narrative and chivalric verse ------------------------------------------
+  - id: pulci-morgante
+    author: Luigi Pulci
+    title: Morgante
+    date: {from: 1461, to: 1483, note: approx}
+    genre: narrative verse
+    movement: Quattrocento humanism
+    tradition: chivalric poem
+    form: verse
+    variety: Florentine
+    region: Tuscany
+  - id: boiardo-innamorato
+    author: Matteo Maria Boiardo
+    title: Orlando innamorato
+    date: {from: 1476, to: 1494, note: approx}
+    genre: narrative verse
+    movement: Quattrocento humanism
+    tradition: chivalric poem
+    form: verse
+    variety: Emilian-Tuscan koine
+    region: Emilia (Ferrara court)
+    flags: [unfinished]
+  - id: ariosto-furioso
+    author: Ludovico Ariosto
+    title: Orlando furioso
+    date: {from: 1505, to: 1532, note: "1532 edition"}
+    genre: narrative verse
+    movement: High Renaissance classicism
+    tradition: chivalric poem
+    form: verse
+    variety: Tuscanised literary Italian
+    region: Emilia (Ferrara court)
+  - id: tasso-liberata
+    author: Torquato Tasso
+    title: Gerusalemme liberata
+    date: {from: 1565, to: 1581, note: approx}
+    genre: narrative verse
+    movement: Late Renaissance (Counter-Reformation)
+    tradition: heroic poem
+    form: verse
+    variety: literary Italian
+    region: Emilia (Ferrara court)
+  - id: poliziano-stanze
+    author: Angelo Poliziano
+    title: Stanze per la giostra
+    date: {from: 1475, to: 1478, note: unfinished}
+    genre: narrative verse
+    movement: Quattrocento humanism
+    tradition: encomiastic poem
+    form: verse
+    variety: Florentine
+    region: Tuscany
+    flags: [unfinished]
+  - id: alamanni-coltivazione
+    author: Luigi Alamanni
+    title: La coltivazione
+    date: {from: 1530, to: 1546, note: approx}
+    genre: didactic verse
+    movement: High Renaissance classicism
+    tradition: georgic poem
+    form: verse
+    variety: Florentine
+    region: Tuscany (exile in France)
+
+  # --- Lyric verse -----------------------------------------------------------
+  - id: lorenzo-opere
+    author: Lorenzo de' Medici
+    title: Opere (rime, selve, comento, canti)
+    date: {from: 1465, to: 1492, note: approx}
+    genre: lyric verse
+    movement: Quattrocento humanism
+    tradition: Medicean lyric
+    form: mixed
+    variety: Florentine
+    region: Tuscany
+    flags: [collection, partial]
+    status_note: "The Rime and Rime spirituali sections are not transcribed on it.wikisource (index pages only); poems of doubtful authenticity excluded."
+  - id: bembo-rime
+    author: Pietro Bembo
+    title: Rime
+    date: {from: 1510, to: 1548, note: approx}
+    genre: lyric verse
+    movement: Petrarchism
+    tradition: Petrarchan lyric
+    form: verse
+    variety: literary Italian
+    region: Veneto
+  - id: stampa-rime
+    author: Gaspara Stampa
+    title: Rime
+    date: {from: 1545, to: 1554, note: "published posthumously 1554"}
+    genre: lyric verse
+    movement: Petrarchism
+    tradition: Petrarchan lyric
+    form: verse
+    variety: literary Italian
+    region: Veneto (Padua, Venice)
+    flags: [woman_author]
+  - id: colonna-rime
+    author: Vittoria Colonna
+    title: Rime
+    date: {from: 1525, to: 1547, note: approx}
+    genre: lyric verse
+    movement: Petrarchism
+    tradition: Petrarchan and spiritual lyric
+    form: verse
+    variety: literary Italian
+    region: Lazio, Campania
+    flags: [woman_author]
+  - id: morra-rime
+    author: Isabella di Morra
+    title: Rime
+    date: {from: 1540, to: 1546, note: approx}
+    genre: lyric verse
+    movement: Petrarchism
+    tradition: Petrarchan lyric
+    form: verse
+    variety: literary Italian
+    region: Basilicata
+    flags: [woman_author]
+  - id: franco-rime
+    author: Veronica Franco
+    title: Rime (Terze rime)
+    date: {from: 1570, to: 1575, note: "published 1575"}
+    genre: lyric verse
+    movement: Late Renaissance (Counter-Reformation)
+    tradition: capitoli in terza rima
+    form: verse
+    variety: literary Italian with Venetian traits
+    region: Veneto (Venice)
+    flags: [woman_author]
+  - id: michelangelo-rime
+    author: Michelangelo Buonarroti
+    title: Rime
+    date: {from: 1503, to: 1560, note: approx}
+    genre: lyric verse
+    movement: Petrarchism
+    tradition: Neoplatonic lyric
+    form: verse
+    variety: Florentine
+    region: Tuscany, Rome
+  - id: tasso-rime
+    author: Torquato Tasso
+    title: Rime d'amore
+    date: {from: 1567, to: 1593, note: approx}
+    genre: lyric verse
+    movement: Late Renaissance (Counter-Reformation)
+    tradition: Petrarchan lyric
+    form: verse
+    variety: literary Italian
+    region: Emilia (Ferrara court)
+  - id: berni-rime
+    author: Francesco Berni
+    title: Rime
+    date: {from: 1518, to: 1535, note: approx}
+    genre: lyric verse
+    movement: Anti-classicism and burlesque
+    tradition: burlesque (bernesque) poetry
+    form: verse
+    variety: Florentine
+    region: Tuscany, Rome
+  - id: ariosto-satire
+    author: Ludovico Ariosto
+    title: Satire
+    date: {from: 1517, to: 1525, note: approx}
+    genre: satirical verse
+    movement: High Renaissance classicism
+    tradition: Horatian satire
+    form: verse
+    variety: literary Italian
+    region: Emilia (Ferrara court)
+
+  # --- Religious verse ---------------------------------------------------------
+  - id: tornabuoni-laudi
+    author: Lucrezia Tornabuoni
+    title: Laudi
+    date: {from: 1460, to: 1482, note: approx}
+    genre: religious verse
+    movement: Quattrocento humanism
+    tradition: lauda
+    form: verse
+    variety: Florentine
+    region: Tuscany
+    flags: [woman_author]
+  - id: savonarola-poesie
+    author: Girolamo Savonarola
+    title: Poesie
+    date: {from: 1472, to: 1498, note: approx}
+    genre: religious verse
+    movement: Quattrocento humanism
+    tradition: devotional poetry
+    form: verse
+    variety: literary Italian
+    region: Emilia (Ferrara), Tuscany
+
+  # --- Pastoral and prosimetrum ---------------------------------------------------
+  - id: sannazaro-arcadia
+    author: Jacopo Sannazaro
+    title: Arcadia
+    date: {from: 1480, to: 1504, note: "final edition 1504"}
+    genre: prosimetrum
+    movement: Quattrocento humanism
+    tradition: pastoral romance
+    form: prosimetrum
+    variety: literary Italian
+    region: Campania (Naples)
+  - id: colonna-hypnerotomachia
+    author: Francesco Colonna
+    title: Hypnerotomachia Poliphili
+    date: {from: 1467, to: 1499, note: "printed 1499"}
+    genre: narrative prose
+    movement: Quattrocento humanism
+    tradition: allegorical romance
+    form: prose
+    variety: Latinate vernacular
+    region: Veneto
+    flags: [heavily_latinised, attribution_conventional]
+  - id: bembo-asolani
+    author: Pietro Bembo
+    title: Gli Asolani
+    date: {from: 1497, to: 1505, note: "printed 1505"}
+    genre: treatise / dialogue
+    movement: High Renaissance classicism
+    tradition: love dialogue
+    form: prosimetrum
+    variety: literary Italian
+    region: Veneto
+
+  # --- Theatre -------------------------------------------------------------------
+  - id: tasso-aminta
+    author: Torquato Tasso
+    title: Aminta
+    date: {from: 1573, to: 1573, note: "first performed 1573"}
+    genre: theatre
+    movement: Late Renaissance (Counter-Reformation)
+    tradition: pastoral drama
+    form: verse
+    variety: literary Italian
+    region: Emilia (Ferrara court)
+  - id: machiavelli-mandragola
+    author: Niccolò Machiavelli
+    title: La mandragola
+    date: {from: 1518, to: 1518, note: approx}
+    genre: theatre
+    movement: High Renaissance classicism
+    tradition: erudite comedy
+    form: prose
+    variety: Florentine
+    region: Tuscany
+  - id: bibbiena-calandria
+    author: Bernardo Dovizi da Bibbiena
+    title: La Calandria
+    date: {from: 1513, to: 1513, note: "first performed 1513"}
+    genre: theatre
+    movement: High Renaissance classicism
+    tradition: erudite comedy
+    form: prose
+    variety: Florentine
+    region: Marche (Urbino court)
+  - id: ariosto-lena
+    author: Ludovico Ariosto
+    title: La Lena
+    date: {from: 1528, to: 1529, note: approx}
+    genre: theatre
+    movement: High Renaissance classicism
+    tradition: erudite comedy
+    form: verse
+    variety: literary Italian
+    region: Emilia (Ferrara court)
+  - id: aretino-cortigiana
+    author: Pietro Aretino
+    title: La Cortigiana (1525)
+    date: {from: 1525, to: 1525, note: "first version"}
+    genre: theatre
+    movement: Anti-classicism and burlesque
+    tradition: comedy
+    form: prose
+    variety: Tuscan with Roman traits
+    region: Lazio (Rome)
+
+  # --- Novella and narrative prose ---------------------------------------------------
+  - id: masuccio-novellino
+    author: Masuccio Salernitano
+    title: Il Novellino
+    date: {from: 1450, to: 1476, note: "printed 1476"}
+    genre: narrative prose
+    movement: Quattrocento humanism
+    tradition: novella
+    form: prose
+    variety: Neapolitan-influenced vernacular
+    region: Campania
+  - id: sabadino-porretane
+    author: Giovanni Sabadino degli Arienti
+    title: Le Porretane
+    date: {from: 1475, to: 1483, note: approx}
+    genre: narrative prose
+    movement: Quattrocento humanism
+    tradition: novella
+    form: prose
+    variety: Bolognese-influenced vernacular
+    region: Emilia (Bologna)
+    flags: [partial]
+  - id: bandello-novelle
+    author: Matteo Bandello
+    title: Novelle
+    date: {from: 1510, to: 1560, note: "printed 1554 and 1573"}
+    genre: narrative prose
+    movement: High Renaissance classicism
+    tradition: novella
+    form: prose
+    variety: literary Italian with Lombard traits
+    region: Lombardy
+  - id: straparola-notti
+    author: Giovanni Francesco Straparola
+    title: Le piacevoli notti
+    date: {from: 1550, to: 1553, note: "printed 1550-53"}
+    genre: narrative prose
+    movement: Late Renaissance (Counter-Reformation)
+    tradition: novella and fairy tale
+    form: mixed
+    variety: literary Italian
+    region: Lombardy, Veneto
+  - id: grazzini-cene
+    author: Anton Francesco Grazzini (il Lasca)
+    title: Le cene
+    date: {from: 1540, to: 1584, note: approx}
+    genre: narrative prose
+    movement: Anti-classicism and burlesque
+    tradition: novella
+    form: prose
+    variety: Florentine
+    region: Tuscany
+    flags: [partial]
+
+  # --- Treatises, dialogues and political thought ---------------------------------------
+  - id: alberti-famiglia
+    author: Leon Battista Alberti
+    title: I libri della famiglia
+    date: {from: 1433, to: 1440, note: approx}
+    genre: treatise / dialogue
+    movement: Quattrocento humanism
+    tradition: civic humanism
+    form: prose
+    variety: Florentine
+    region: Tuscany
+  - id: leonardo-frammenti
+    author: Leonardo da Vinci
+    title: Frammenti letterari e filosofici
+    date: {from: 1478, to: 1518, note: approx}
+    genre: treatise / dialogue
+    movement: High Renaissance classicism
+    tradition: notebooks (editorial anthology)
+    form: prose
+    variety: Florentine
+    region: Tuscany, Lombardy
+    flags: [editorial_selection]
+  - id: machiavelli-principe
+    author: Niccolò Machiavelli
+    title: Il Principe
+    date: {from: 1513, to: 1514, note: approx}
+    genre: political prose
+    movement: High Renaissance classicism
+    tradition: political thought
+    form: prose
+    variety: Florentine
+    region: Tuscany
+  - id: machiavelli-discorsi
+    author: Niccolò Machiavelli
+    title: Discorsi sopra la prima Deca di Tito Livio
+    date: {from: 1513, to: 1519, note: approx}
+    genre: political prose
+    movement: High Renaissance classicism
+    tradition: political thought
+    form: prose
+    variety: Florentine
+    region: Tuscany
+  - id: castiglione-cortegiano
+    author: Baldassarre Castiglione
+    title: Il libro del Cortegiano
+    date: {from: 1513, to: 1528, note: "printed 1528"}
+    genre: treatise / dialogue
+    movement: High Renaissance classicism
+    tradition: court treatise
+    form: prose
+    variety: literary Italian (lingua cortigiana)
+    region: Marche (Urbino court)
+  - id: bembo-prose
+    author: Pietro Bembo
+    title: Prose della volgar lingua
+    date: {from: 1512, to: 1525, note: "printed 1525"}
+    genre: treatise / dialogue
+    movement: High Renaissance classicism
+    tradition: language question
+    form: prose
+    variety: literary Italian
+    region: Veneto
+  - id: dellacasa-galateo
+    author: Giovanni Della Casa
+    title: Galateo
+    date: {from: 1551, to: 1555, note: approx}
+    genre: treatise / dialogue
+    movement: Late Renaissance (Counter-Reformation)
+    tradition: conduct treatise
+    form: prose
+    variety: Florentine
+    region: Tuscany
+  - id: gelli-circe
+    author: Giovan Battista Gelli
+    title: La Circe
+    date: {from: 1549, to: 1549, note: "printed 1549"}
+    genre: treatise / dialogue
+    movement: High Renaissance classicism
+    tradition: moral dialogue
+    form: prose
+    variety: Florentine
+    region: Tuscany
+  - id: aretino-ragionamenti
+    author: Pietro Aretino
+    title: Ragionamenti
+    date: {from: 1534, to: 1536, note: approx}
+    genre: treatise / dialogue
+    movement: Anti-classicism and burlesque
+    tradition: satirical dialogue
+    form: prose
+    variety: Tuscan with Roman traits
+    region: Veneto (Venice)
+  - id: bruno-cena
+    author: Giordano Bruno
+    title: La cena de le ceneri
+    date: {from: 1584, to: 1584, note: "printed 1584"}
+    genre: philosophical prose
+    movement: Late Renaissance (Counter-Reformation)
+    tradition: philosophical dialogue
+    form: prose
+    variety: literary Italian with Neapolitan traits
+    region: Campania (written in London)
+  - id: bruno-spaccio
+    author: Giordano Bruno
+    title: Spaccio de la bestia trionfante
+    date: {from: 1584, to: 1584, note: "printed 1584"}
+    genre: philosophical prose
+    movement: Late Renaissance (Counter-Reformation)
+    tradition: philosophical dialogue
+    form: prose
+    variety: literary Italian with Neapolitan traits
+    region: Campania (written in London)
+
+  # --- History and life-writing -----------------------------------------------------
+  - id: machiavelli-istorie
+    author: Niccolò Machiavelli
+    title: Istorie fiorentine
+    date: {from: 1520, to: 1525, note: approx}
+    genre: historiography
+    movement: High Renaissance classicism
+    tradition: humanist historiography
+    form: prose
+    variety: Florentine
+    region: Tuscany
+  - id: guicciardini-storia
+    author: Francesco Guicciardini
+    title: Storia d'Italia
+    date: {from: 1537, to: 1540, note: approx}
+    genre: historiography
+    movement: High Renaissance classicism
+    tradition: humanist historiography
+    form: prose
+    variety: Florentine
+    region: Tuscany
+  - id: guicciardini-ricordi
+    author: Francesco Guicciardini
+    title: Ricordi
+    date: {from: 1512, to: 1530, note: approx}
+    genre: political prose
+    movement: High Renaissance classicism
+    tradition: political maxims
+    form: prose
+    variety: Florentine
+    region: Tuscany
+  - id: collenuccio-compendio
+    author: Pandolfo Collenuccio
+    title: Compendio de le istorie del Regno di Napoli
+    date: {from: 1498, to: 1504, note: approx}
+    genre: historiography
+    movement: Quattrocento humanism
+    tradition: humanist historiography
+    form: prose
+    variety: literary Italian
+    region: Marche (Pesaro), on the Kingdom of Naples
+  - id: cellini-vita
+    author: Benvenuto Cellini
+    title: La vita
+    date: {from: 1558, to: 1566, note: approx}
+    genre: autobiography
+    movement: Late Renaissance (Counter-Reformation)
+    tradition: autobiography
+    form: prose
+    variety: spoken Florentine
+    region: Tuscany
+
+  # --- Catalogued but not processed (coverage) ------------------------------------------
+  - id: ruzante-teatro
+    author: Angelo Beolco (Ruzante)
+    title: Commedie (La Moscheta, Parlamento, Bilora)
+    date: {from: 1520, to: 1535, note: approx}
+    genre: theatre
+    movement: Anti-classicism and burlesque
+    tradition: dialect comedy
+    form: prose
+    variety: Paduan dialect
+    region: Veneto
+    status: excluded_source
+    status_note: "Autore:Angelo Beolco on it.wikisource links no texts (checked 2026-12-02). To research: Liber Liber, Biblioteca Italiana."
+  - id: burchiello-sonetti
+    author: Burchiello (Domenico di Giovanni)
+    title: Sonetti
+    date: {from: 1425, to: 1449, note: approx}
+    genre: lyric verse
+    movement: Quattrocento humanism
+    tradition: burlesque (burchiellesque) poetry
+    form: verse
+    variety: Florentine
+    region: Tuscany
+    status: excluded_source
+    status_note: "No text on it.wikisource (Autore page links none; title search 2026-12-02)."
+  - id: tullia-rime
+    author: Tullia d'Aragona
+    title: Rime
+    date: {from: 1540, to: 1547, note: "printed 1547"}
+    genre: lyric verse
+    movement: Petrarchism
+    tradition: Petrarchan lyric
+    form: verse
+    variety: literary Italian
+    region: Lazio, Tuscany
+    flags: [woman_author]
+    status: excluded_source
+    status_note: "No text on it.wikisource (checked 2026-12-02)."
+  - id: matraini-rime
+    author: Chiara Matraini
+    title: Rime e lettere
+    date: {from: 1555, to: 1597, note: approx}
+    genre: lyric verse
+    movement: Petrarchism
+    tradition: Petrarchan lyric
+    form: verse
+    variety: literary Italian
+    region: Tuscany (Lucca)
+    flags: [woman_author]
+    status: excluded_source
+    status_note: "No text on it.wikisource (checked 2026-12-02)."
+  - id: battiferri-rime
+    author: Laura Battiferri
+    title: Il primo libro delle opere toscane
+    date: {from: 1560, to: 1560, note: "printed 1560"}
+    genre: lyric verse
+    movement: Petrarchism
+    tradition: Petrarchan lyric
+    form: verse
+    variety: literary Italian
+    region: Marche, Tuscany
+    flags: [woman_author]
+    status: excluded_source
+    status_note: "No text on it.wikisource (checked 2026-12-02)."
+  - id: fonte-merito
+    author: Moderata Fonte (Modesta Pozzo)
+    title: Il merito delle donne
+    date: {from: 1592, to: 1600, note: "printed 1600"}
+    genre: treatise / dialogue
+    movement: Late Renaissance (Counter-Reformation)
+    tradition: querelle des femmes dialogue
+    form: prose
+    variety: literary Italian
+    region: Veneto (Venice)
+    flags: [woman_author]
+    status: excluded_source
+    status_note: "Not on it.wikisource (only the short 'Amor disarmato' entry, with no subpages). To research: Liber Liber, Internet Archive scans."
+  - id: trissino-opere
+    author: Gian Giorgio Trissino
+    title: Sofonisba; L'Italia liberata dai Goti
+    date: {from: 1515, to: 1548, note: approx}
+    genre: theatre
+    movement: High Renaissance classicism
+    tradition: regular tragedy; heroic poem
+    form: verse
+    variety: literary Italian (reformed alphabet)
+    region: Veneto (Vicenza)
+    status: excluded_source
+    status_note: "Only Trissino's linguistic writings, transcribed in his reformed alphabet (ε, ω), are on it.wikisource."
+  - id: vasari-vite
+    author: Giorgio Vasari
+    title: Le vite de' più eccellenti pittori, scultori e architettori
+    date: {from: 1550, to: 1568, note: "editions 1550 and 1568"}
+    genre: biography
+    movement: Late Renaissance (Counter-Reformation)
+    tradition: artists' lives
+    form: prose
+    variety: Florentine
+    region: Tuscany
+    status: metadata_only
+    status_note: "Available on it.wikisource (1550 and 1568 editions, several hundred pages). Deferred to a later sub-batch because of its size."
+  - id: folengo-baldus
+    author: Teofilo Folengo
+    title: Baldus
+    date: {from: 1517, to: 1552, note: approx}
+    genre: narrative verse
+    movement: Anti-classicism and burlesque
+    tradition: macaronic poem
+    form: verse
+    variety: macaronic Latin
+    region: Lombardy
+    status: metadata_only
+    status_note: "Macaronic Latin: outside the vernacular scope of the text models; catalogued for coverage."
+  - id: caro-eneide
+    author: Annibal Caro
+    title: Eneide (translation)
+    date: {from: 1563, to: 1566, note: approx}
+    genre: narrative verse
+    movement: Late Renaissance (Counter-Reformation)
+    tradition: verse translation
+    form: verse
+    variety: literary Italian
+    region: Marche, Rome
+    flags: [translation]
+    status: metadata_only
+    status_note: "On it.wikisource. Translations are deferred until a policy on translated texts is decided (docs/PHASE4_STRATEGY.md)."
+
+recipes:
+  pulci-morgante: {mode: tree, root: "Morgante", verse_only: true, line_group: 8}
+  boiardo-innamorato: {mode: tree, root: "Orlando innamorato", verse_only: true, line_group: 8, exclude: ["(^|/)Aggiunte e correzioni$"]}
+  ariosto-furioso: {mode: tree, root: "Orlando furioso (1928)", verse_only: true, line_group: 8}
+  tasso-liberata: {mode: tree, root: "Gerusalemme liberata (1930)", verse_only: true, line_group: 8}
+  poliziano-stanze: {mode: tree, root: "Stanze de messer Angelo Politiano cominciate per la giostra del magnifico Giuliano di Pietro de Medici", verse_only: true, line_group: 8}
+  alamanni-coltivazione: {mode: tree, root: "Della coltivazione", verse_only: true, exclude: ["(^|/)Alla serenissima", "(^|/)Intorno alla vita"]}
+  # "III. Rime" and the parts of "XII. Rime spirituali" are index pages whose poems are not transcribed;
+  # "XVII. Rime varie o di dubbia autenticità" is excluded for attribution
+  lorenzo-opere: {mode: tree, root: "Opere (Lorenzo de' Medici)", exclude: ["(^|/)III[.] Rime$", "(^|/)XII[.] Rime spirituali", "(^|/)XVII[.] Rime varie"]}
+  bembo-rime: {mode: tree, root: "Rime (Bembo)", verse_only: true}
+  stampa-rime: {mode: tree, root: "Rime (Stampa)", verse_only: true}
+  colonna-rime: {mode: tree, root: "Rime (Vittoria Colonna)", verse_only: true}
+  morra-rime: {mode: tree, root: "Rime (Morra)", verse_only: true}
+  franco-rime: {mode: tree, root: "Rime (Veronica Franco)", verse_only: true, line_group: 3}
+  michelangelo-rime: {mode: tree, root: "Rime (Michelangelo)", verse_only: true}
+  # the root links only the editor's "Libro" introductions; the poems are numbered subpages
+  tasso-rime: {mode: subpages, root: "Rime d'amore (Torquato Tasso)", leaf_pattern: "[0-9]+", verse_only: true}
+  berni-rime: {mode: tree, root: "Rime (Berni)", verse_only: true}
+  ariosto-satire: {mode: tree, root: "Satire (Ariosto 1857)", verse_only: true, line_group: 3}
+  tornabuoni-laudi: {mode: tree, root: "Le laudi", verse_only: true}
+  savonarola-poesie: {mode: tree, root: "Poesie (Savonarola)", verse_only: true}
+  sannazaro-arcadia: {mode: tree, root: "Arcadia (1806)", exclude: ["(^|/)Dichiarazione$"]}
+  colonna-hypnerotomachia: {mode: tree, root: "Hypnerotomachia Poliphili", exclude: ["(^|/)Dediche$", "(^|/)Epitaphium Poliae$"]}
+  bembo-asolani: {mode: tree, root: "Asolani"}
+  tasso-aminta: {mode: tree, root: "Aminta", verse_only: true, exclude: ["(^|/)All'Ill"]}
+  # "Canzone" duplicates "Canzone da dirsi innanzi alla commedia..."
+  machiavelli-mandragola: {mode: tree, root: "La mandragola", exclude: ["^Canzone$"]}
+  bibbiena-calandria: {mode: tree, root: "La Calandria"}
+  ariosto-lena: {mode: tree, root: "La Lena", verse_only: true}
+  aretino-cortigiana: {mode: tree, root: "La Cortigiana (1525)"}
+  masuccio-novellino: {mode: tree, root: "Il Novellino"}
+  sabadino-porretane: {mode: tree, root: "Le porretane", exclude: ["(^|/)Lettera dedicatoria$"]}
+  # the "Parte" pages do not link their novelle (only the navigation box does)
+  bandello-novelle: {mode: subpages, root: "Novelle (Bandello, 1910)", leaf_pattern: "Parte [IV]+/Novella [IVXLC]+"}
+  straparola-notti: {mode: tree, root: "Le piacevoli notti (1927)"}
+  grazzini-cene: {mode: tree, root: "Le cene ed altre prose"}
+  alberti-famiglia: {mode: tree, root: "I libri della famiglia"}
+  leonardo-frammenti: {mode: tree, root: "Frammenti letterari e filosofici", exclude: ["(^|/)Sommarii e riferimenti$"]}
+  machiavelli-principe: {mode: tree, root: "Il Principe"}
+  machiavelli-discorsi: {mode: tree, root: "Discorsi sopra la prima Deca di Tito Livio"}
+  castiglione-cortegiano: {mode: tree, root: "Il libro del Cortegiano", exclude: ["(^|/)Varianti$"]}
+  bembo-prose: {mode: tree, root: "Prose della volgar lingua"}
+  dellacasa-galateo: {mode: tree, root: "Galateo ovvero de' costumi", exclude: ["(^|/)Lettere dedicatorie$"]}
+  gelli-circe: {mode: tree, root: "La Circe"}
+  aretino-ragionamenti: {mode: tree, root: "Ragionamenti"}
+  # "Proemio" is the modern editor's introduction
+  bruno-cena: {mode: tree, root: "Cena de le ceneri", exclude: ["^Proemio$"]}
+  bruno-spaccio: {mode: tree, root: "Spaccio de la bestia trionfante"}
+  machiavelli-istorie: {mode: tree, root: "Istorie fiorentine", exclude: ["(^|/)Privilegio di Clemente VII$"]}
+  # "Libro secondo" is a stray index page; book II is "Libro II"
+  guicciardini-storia: {mode: tree, root: "Storia d'Italia", exclude: ["^Libro secondo$"]}
+  guicciardini-ricordi: {mode: tree, root: "Ricordi (Guicciardini)"}
+  collenuccio-compendio: {mode: tree, root: "Compendio de le istorie del Regno di Napoli"}
+  cellini-vita: {mode: tree, root: "La vita di Benvenuto di Maestro Giovanni Cellini fiorentino, scritta, per lui medesimo, in Firenze"}

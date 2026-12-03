@@ -1,0 +1,742 @@
+{
+ "batch": "renaissance",
+ "stats": {
+  "pulci-morgante": {
+   "sections": 28,
+   "words": 203850
+  },
+  "boiardo-innamorato": {
+   "sections": 69,
+   "words": 240489
+  },
+  "ariosto-furioso": {
+   "sections": 46,
+   "words": 271981
+  },
+  "tasso-liberata": {
+   "sections": 20,
+   "words": 111578
+  },
+  "poliziano-stanze": {
+   "sections": 2,
+   "words": 9368
+  },
+  "alamanni-coltivazione": {
+   "sections": 6,
+   "words": 38367
+  },
+  "lorenzo-opere": {
+   "sections": 71,
+   "words": 100792
+  },
+  "bembo-rime": {
+   "sections": 165,
+   "words": 20143
+  },
+  "stampa-rime": {
+   "sections": 311,
+   "words": 34253
+  },
+  "colonna-rime": {
+   "sections": 343,
+   "words": 37831
+  },
+  "morra-rime": {
+   "sections": 13,
+   "words": 2584
+  },
+  "franco-rime": {
+   "sections": 41,
+   "words": 27709
+  },
+  "michelangelo-rime": {
+   "sections": 300,
+   "words": 25547
+  },
+  "tasso-rime": {
+   "sections": 499,
+   "words": 45755
+  },
+  "berni-rime": {
+   "sections": 74,
+   "words": 26782
+  },
+  "ariosto-satire": {
+   "sections": 7,
+   "words": 13375
+  },
+  "tornabuoni-laudi": {
+   "sections": 8,
+   "words": 1577
+  },
+  "savonarola-poesie": {
+   "sections": 24,
+   "words": 5508
+  },
+  "sannazaro-arcadia": {
+   "sections": 26,
+   "words": 38533
+  },
+  "colonna-hypnerotomachia": {
+   "sections": 38,
+   "words": 147954
+  },
+  "bembo-asolani": {
+   "sections": 92,
+   "words": 57786
+  },
+  "tasso-aminta": {
+   "sections": 14,
+   "words": 12863
+  },
+  "machiavelli-mandragola": {
+   "sections": 43,
+   "words": 13588
+  },
+  "bibbiena-calandria": {
+   "sections": 7,
+   "words": 20773
+  },
+  "ariosto-lena": {
+   "sections": 7,
+   "words": 12824
+  },
+  "aretino-cortigiana": {
+   "sections": 113,
+   "words": 23579
+  },
+  "masuccio-novellino": {
+   "sections": 56,
+   "words": 131684
+  },
+  "sabadino-porretane": {
+   "sections": 3,
+   "words": 3602
+  },
+  "bandello-novelle": {
+   "sections": 214,
+   "words": 739840
+  },
+  "straparola-notti": {
+   "sections": 74,
+   "words": 143611
+  },
+  "grazzini-cene": {
+   "sections": 2,
+   "words": 4019
+  },
+  "alberti-famiglia": {
+   "sections": 6,
+   "words": 116976
+  },
+  "leonardo-frammenti": {
+   "sections": 20,
+   "words": 58089
+  },
+  "machiavelli-principe": {
+   "sections": 26,
+   "words": 26900
+  },
+  "machiavelli-discorsi": {
+   "sections": 142,
+   "words": 116192
+  },
+  "castiglione-cortegiano": {
+   "sections": 5,
+   "words": 113927
+  },
+  "bembo-prose": {
+   "sections": 121,
+   "words": 66679
+  },
+  "dellacasa-galateo": {
+   "sections": 30,
+   "words": 22852
+  },
+  "gelli-circe": {
+   "sections": 4,
+   "words": 14766
+  },
+  "aretino-ragionamenti": {
+   "sections": 6,
+   "words": 126970
+  },
+  "bruno-cena": {
+   "sections": 7,
+   "words": 34592
+  },
+  "bruno-spaccio": {
+   "sections": 4,
+   "words": 18019
+  },
+  "machiavelli-istorie": {
+   "sections": 9,
+   "words": 145585
+  },
+  "guicciardini-storia": {
+   "sections": 314,
+   "words": 595309
+  },
+  "guicciardini-ricordi": {
+   "sections": 2,
+   "words": 29211
+  },
+  "collenuccio-compendio": {
+   "sections": 6,
+   "words": 104942
+  },
+  "cellini-vita": {
+   "sections": 243,
+   "words": 163477
+  }
+ },
+ "flags": {
+  "michelangelo-rime": [
+   [
+    "2. Sol io ardendo all'ombra mi rimango",
+    "short",
+    "29 words"
+   ],
+   [
+    "9. Colui che 'l tutto fe', fece ogni parte",
+    "short",
+    "29 words"
+   ],
+   [
+    "16. D'un oggetto leggiadro e pellegrino",
+    "short",
+    "13 words"
+   ],
+   [
+    "29. Ogn'ira, ogni miseria e ogni forza",
+    "short",
+    "12 words"
+   ],
+   [
+    "48. Come fiamma più cresce più contesa",
+    "short",
+    "20 words"
+   ],
+   [
+    "49. Amor, la tuo beltà non è mortale",
+    "short",
+    "28 words"
+   ],
+   [
+    "50. Che fie doppo molt'anni di costei",
+    "short",
+    "31 words"
+   ],
+   [
+    "56. Vivo della mie morte e, se ben guardo",
+    "short",
+    "28 words"
+   ],
+   [
+    "57. S'i' vivo più di chi più m'arde e cuoce",
+    "short",
+    "31 words"
+   ],
+   [
+    "64. Se 'l foco il sasso rompe e 'l ferro squaglia",
+    "short",
+    "29 words"
+   ],
+   [
+    "65. In quel medesmo tempo ch'io v'adoro",
+    "short",
+    "34 words"
+   ],
+   [
+    "69. Ben provvide natura, né conviene",
+    "short",
+    "36 words"
+   ],
+   [
+    "73. Mentre del foco son scacciata e priva",
+    "short",
+    "33 words"
+   ],
+   [
+    "110. Io dico a voi c'al mondo avete dato",
+    "short",
+    "24 words"
+   ],
+   [
+    "115. Lezi, vezzi, carezze, or, feste e perle",
+    "short",
+    "39 words"
+   ],
+   [
+    "177. In noi vive e qui giace la divina",
+    "short",
+    "28 words"
+   ],
+   [
+    "179. Se qui son chiusi i begli occhi e sepolti",
+    "short",
+    "32 words"
+   ],
+   [
+    "180. Deh serbi, s'è di me pietate alcuna",
+    "short",
+    "30 words"
+   ],
+   [
+    "181. Perché ne' volti offesi non entrasti",
+    "short",
+    "32 words"
+   ],
+   [
+    "182. Non volse Morte non ancider senza",
+    "short",
+    "29 words"
+   ],
+   [
+    "183. La beltà che qui giace al mondo vinse",
+    "short",
+    "29 words"
+   ],
+   [
+    "184. Qui son de' Bracci, deboli a l'impresa",
+    "short",
+    "30 words"
+   ],
+   [
+    "185. Qui son sepulto, e poco innanzi nato",
+    "short",
+    "31 words"
+   ],
+   [
+    "186. Non può per morte già chi qui mi serra",
+    "short",
+    "30 words"
+   ],
+   [
+    "187. L'alma di dentro di fuor non vedea",
+    "short",
+    "30 words"
+   ],
+   [
+    "188. Se dalla morte è vinta la natura",
+    "short",
+    "32 words"
+   ],
+   [
+    "189. Qui son chiusi i begli occhi, che aperti",
+    "short",
+    "33 words"
+   ],
+   [
+    "190. Qui son morto creduto; e per conforto",
+    "short",
+    "30 words"
+   ],
+   [
+    "191. Se l'alma vive del suo corpo fora",
+    "short",
+    "34 words"
+   ],
+   [
+    "194. Qui vuol mie sorte c'anzi tempo i' dorma",
+    "short",
+    "31 words"
+   ],
+   [
+    "195. Se qui cent'anni t'han tolto due ore",
+    "short",
+    "33 words"
+   ],
+   [
+    "196. Gran ventura qui morto esser mi veggio",
+    "short",
+    "31 words"
+   ],
+   [
+    "197. La carne terra, e qui l'ossa mie, prive",
+    "short",
+    "31 words"
+   ],
+   [
+    "198. Se fussin, perch'i' viva un'altra volta",
+    "short",
+    "27 words"
+   ],
+   [
+    "199. Chi qui morto mi piange indarno spera",
+    "short",
+    "25 words"
+   ],
+   [
+    "200. S'i' fu' già vivo, tu sol, pietra, il sai",
+    "short",
+    "34 words"
+   ],
+   [
+    "201. I' temo più, fuor degli anni e dell'ore",
+    "short",
+    "31 words"
+   ],
+   [
+    "202. I' fu de' Bracci, e se ritratto e privo",
+    "short",
+    "30 words"
+   ],
+   [
+    "203. De' Bracci nacqui, e dopo 'l primo pianto",
+    "short",
+    "32 words"
+   ],
+   [
+    "204. Più che vivo non ero, morto sono",
+    "short",
+    "32 words"
+   ],
+   [
+    "205. Se morte ha di virtù qui 'l primo fiore",
+    "short",
+    "32 words"
+   ],
+   [
+    "206. Dal ciel fu la beltà mie diva e 'ntera",
+    "short",
+    "33 words"
+   ],
+   [
+    "207. Per sempre a morte, e prima a voi fu' dato",
+    "short",
+    "32 words"
+   ],
+   [
+    "208. Qui chiuso è 'l sol di c'ancor piangi e ardi",
+    "short",
+    "32 words"
+   ],
+   [
+    "209. Qui sol per tempo convien posi e dorma",
+    "short",
+    "30 words"
+   ],
+   [
+    "210. Se gli occhi aperti mie fur vita e pace",
+    "short",
+    "34 words"
+   ],
+   [
+    "211. Se, vivo al mondo, d'alcun vita fui",
+    "short",
+    "30 words"
+   ],
+   [
+    "212. Perc'all'altru' ferir non ave' pari",
+    "short",
+    "29 words"
+   ],
+   [
+    "213. Sepulto è qui quel Braccio, che Dio volse",
+    "short",
+    "31 words"
+   ],
+   [
+    "214. Era la vita vostra il suo splendore",
+    "short",
+    "32 words"
+   ],
+   [
+    "215. A la terra la terra e l'alma al cielo",
+    "short",
+    "33 words"
+   ],
+   [
+    "216. Qui serro il Braccio e suo beltà divina",
+    "short",
+    "31 words"
+   ],
+   [
+    "217. S'avvien come fenice mai rinnuovi",
+    "short",
+    "32 words"
+   ],
+   [
+    "218. Col sol de' Bracci il sol della natura",
+    "short",
+    "30 words"
+   ],
+   [
+    "219. I' fui de' Bracci, e qui mie vita è morte",
+    "short",
+    "31 words"
+   ],
+   [
+    "220. Deposto ha qui Cecchin sì nobil salma",
+    "short",
+    "33 words"
+   ],
+   [
+    "221. Qui giace il Braccio, e men non si desìa",
+    "short",
+    "36 words"
+   ],
+   [
+    "222. Qui stese il Braccio e colse acerbo il frutto",
+    "short",
+    "33 words"
+   ],
+   [
+    "223. I' fu' Cecchin mortale e or son divo",
+    "short",
+    "34 words"
+   ],
+   [
+    "224. Chiusi ha qui gli occhi e 'l corpo, e l'alma sciolta",
+    "short",
+    "33 words"
+   ],
+   [
+    "225. I' fu' de' Bracci, e qui dell'alma privo",
+    "short",
+    "31 words"
+   ],
+   [
+    "226. Che l'alma viva, i' che qui morto sono",
+    "short",
+    "33 words"
+   ],
+   [
+    "227. Ripreso ha 'l divin Braccio il suo bel velo",
+    "short",
+    "31 words"
+   ],
+   [
+    "228. Se 'l mondo il corpo, e l'alma il ciel ne presta",
+    "short",
+    "33 words"
+   ],
+   [
+    "238. Non è non degna l'alma che n'attende",
+    "short",
+    "28 words"
+   ],
+   [
+    "247. Caro m'è 'l sonno, e più l'esser di sasso",
+    "short",
+    "31 words"
+   ],
+   [
+    "270. Tu mi da' di quel c'ognor t'avanza",
+    "short",
+    "16 words"
+   ],
+   [
+    "278. Chi non vuol delle foglie",
+    "short",
+    "10 words"
+   ],
+   [
+    "282. Con tanta servitù, con tanto tedio",
+    "short",
+    "19 words"
+   ],
+   [
+    "286. Gl'infiniti pensier mie d'error pieni",
+    "short",
+    "35 words"
+   ],
+   [
+    "287. Di giorno in giorno insin da' mie prim'anni",
+    "short",
+    "28 words"
+   ],
+   [
+    "297. Se lungo spazio del trist'uso e folle",
+    "short",
+    "29 words"
+   ]
+  ],
+  "tasso-rime": [
+   [
+    "139",
+    "short",
+    "39 words"
+   ],
+   [
+    "198",
+    "short",
+    "37 words"
+   ],
+   [
+    "247",
+    "short",
+    "37 words"
+   ],
+   [
+    "274",
+    "short",
+    "33 words"
+   ],
+   [
+    "284",
+    "short",
+    "37 words"
+   ],
+   [
+    "302",
+    "short",
+    "38 words"
+   ],
+   [
+    "303",
+    "short",
+    "36 words"
+   ],
+   [
+    "305",
+    "short",
+    "28 words"
+   ],
+   [
+    "308",
+    "short",
+    "35 words"
+   ],
+   [
+    "311",
+    "short",
+    "39 words"
+   ],
+   [
+    "326",
+    "short",
+    "38 words"
+   ],
+   [
+    "345",
+    "short",
+    "37 words"
+   ],
+   [
+    "347",
+    "short",
+    "39 words"
+   ],
+   [
+    "349",
+    "short",
+    "38 words"
+   ],
+   [
+    "373",
+    "short",
+    "35 words"
+   ],
+   [
+    "418",
+    "short",
+    "39 words"
+   ],
+   [
+    "467",
+    "short",
+    "35 words"
+   ],
+   [
+    "471",
+    "short",
+    "38 words"
+   ],
+   [
+    "479",
+    "short",
+    "39 words"
+   ],
+   [
+    "489",
+    "short",
+    "36 words"
+   ],
+   [
+    "495",
+    "short",
+    "34 words"
+   ],
+   [
+    "497",
+    "short",
+    "29 words"
+   ],
+   [
+    "499",
+    "short",
+    "35 words"
+   ]
+  ],
+  "berni-rime": [
+   [
+    "LXIX.",
+    "short",
+    "27 words"
+   ]
+  ],
+  "machiavelli-mandragola": [
+   [
+    "Scena seconda",
+    "short",
+    "14 words"
+   ],
+   [
+    "Scena seconda",
+    "digits",
+    "14% numeric tokens"
+   ]
+  ],
+  "aretino-cortigiana": [
+   [
+    "Scena quinta",
+    "short",
+    "29 words"
+   ],
+   [
+    "Scena decima",
+    "short",
+    "25 words"
+   ],
+   [
+    "Scena ventiduesima",
+    "short",
+    "38 words"
+   ],
+   [
+    "Scena sedicesima",
+    "short",
+    "22 words"
+   ],
+   [
+    "Scena nona",
+    "short",
+    "36 words"
+   ],
+   [
+    "Scena tredicesima",
+    "short",
+    "23 words"
+   ],
+   [
+    "Scena sedicesima",
+    "short",
+    "29 words"
+   ],
+   [
+    "Scena diciannovesima",
+    "short",
+    "39 words"
+   ]
+  ],
+  "bruno-spaccio": [
+   [
+    "Parte terza",
+    "untranscribed",
+    "18 scan pages not transcribed at source"
+   ]
+  ]
+ }
+}

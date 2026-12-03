@@ -1,0 +1,11030 @@
+{
+ "medieval-v1": {
+  "A": {
+   "n_works": 33,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.554,
+      "ci95": [
+       0.266,
+       0.767
+      ]
+     },
+     "verse_share": {
+      "rho": -0.844,
+      "ci95": [
+       -0.868,
+       -0.752
+      ]
+     },
+     "date_mid": {
+      "rho": 0.412,
+      "ci95": [
+       0.111,
+       0.686
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.375,
+      "ci95": [
+       0.029,
+       0.659
+      ]
+     },
+     "probe_love": {
+      "rho": -0.644,
+      "ci95": [
+       -0.813,
+       -0.335
+      ]
+     },
+     "probe_political": {
+      "rho": 0.482,
+      "ci95": [
+       0.174,
+       0.752
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.237,
+      "ci95": [
+       -0.167,
+       0.572
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.12,
+      "ci95": [
+       -0.191,
+       0.445
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.533,
+      "ci95": [
+       0.265,
+       0.72
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.179,
+      "ci95": [
+       -0.529,
+       0.199
+      ]
+     },
+     "verse_share": {
+      "rho": -0.027,
+      "ci95": [
+       -0.323,
+       0.391
+      ]
+     },
+     "date_mid": {
+      "rho": -0.355,
+      "ci95": [
+       -0.662,
+       -0.047
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.152,
+      "ci95": [
+       -0.253,
+       0.509
+      ]
+     },
+     "probe_love": {
+      "rho": -0.274,
+      "ci95": [
+       -0.608,
+       0.102
+      ]
+     },
+     "probe_political": {
+      "rho": -0.066,
+      "ci95": [
+       -0.425,
+       0.336
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.136,
+      "ci95": [
+       -0.514,
+       0.336
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.015,
+      "ci95": [
+       -0.339,
+       0.308
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.261,
+      "ci95": [
+       -0.541,
+       0.076
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.086,
+      "ci95": [
+       -0.304,
+       0.407
+      ]
+     },
+     "verse_share": {
+      "rho": 0.167,
+      "ci95": [
+       -0.23,
+       0.558
+      ]
+     },
+     "date_mid": {
+      "rho": 0.268,
+      "ci95": [
+       -0.1,
+       0.61
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.128,
+      "ci95": [
+       -0.431,
+       0.198
+      ]
+     },
+     "probe_love": {
+      "rho": 0.118,
+      "ci95": [
+       -0.281,
+       0.436
+      ]
+     },
+     "probe_political": {
+      "rho": -0.11,
+      "ci95": [
+       -0.488,
+       0.325
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.106,
+      "ci95": [
+       -0.275,
+       0.439
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.255,
+      "ci95": [
+       -0.563,
+       0.108
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.073,
+      "ci95": [
+       -0.429,
+       0.304
+      ]
+     }
+    }
+   }
+  },
+  "A-verse": {
+   "n_works": 20,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.08,
+      "ci95": [
+       -0.397,
+       0.499
+      ]
+     },
+     "verse_share": {
+      "rho": -0.219,
+      "ci95": [
+       -0.464,
+       -0.099
+      ]
+     },
+     "date_mid": {
+      "rho": -0.296,
+      "ci95": [
+       -0.688,
+       0.285
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.292,
+      "ci95": [
+       -0.628,
+       0.132
+      ]
+     },
+     "probe_love": {
+      "rho": 0.17,
+      "ci95": [
+       -0.384,
+       0.648
+      ]
+     },
+     "probe_political": {
+      "rho": 0.286,
+      "ci95": [
+       -0.312,
+       0.702
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.317,
+      "ci95": [
+       -0.233,
+       0.722
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.144,
+      "ci95": [
+       -0.606,
+       0.336
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.274,
+      "ci95": [
+       -0.224,
+       0.753
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.265,
+      "ci95": [
+       -0.221,
+       0.63
+      ]
+     },
+     "verse_share": {
+      "rho": 0.06,
+      "ci95": [
+       -0.116,
+       0.278
+      ]
+     },
+     "date_mid": {
+      "rho": 0.75,
+      "ci95": [
+       0.43,
+       0.89
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.149,
+      "ci95": [
+       -0.549,
+       0.27
+      ]
+     },
+     "probe_love": {
+      "rho": 0.205,
+      "ci95": [
+       -0.264,
+       0.591
+      ]
+     },
+     "probe_political": {
+      "rho": 0.248,
+      "ci95": [
+       -0.248,
+       0.679
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.149,
+      "ci95": [
+       -0.292,
+       0.567
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.241,
+      "ci95": [
+       -0.232,
+       0.655
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.377,
+      "ci95": [
+       -0.12,
+       0.737
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.371,
+      "ci95": [
+       -0.037,
+       0.688
+      ]
+     },
+     "verse_share": {
+      "rho": 0.179,
+      "ci95": [
+       -0.027,
+       0.412
+      ]
+     },
+     "date_mid": {
+      "rho": 0.441,
+      "ci95": [
+       0.003,
+       0.73
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.047,
+      "ci95": [
+       -0.492,
+       0.479
+      ]
+     },
+     "probe_love": {
+      "rho": -0.143,
+      "ci95": [
+       -0.563,
+       0.298
+      ]
+     },
+     "probe_political": {
+      "rho": 0.074,
+      "ci95": [
+       -0.475,
+       0.598
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.238,
+      "ci95": [
+       -0.596,
+       0.254
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.044,
+      "ci95": [
+       -0.476,
+       0.576
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.075,
+      "ci95": [
+       -0.386,
+       0.503
+      ]
+     }
+    }
+   }
+  },
+  "A-prose": {
+   "n_works": 14,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.086,
+      "ci95": [
+       -0.359,
+       0.648
+      ]
+     },
+     "verse_share": {
+      "rho": -0.103,
+      "ci95": [
+       -0.478,
+       0.241
+      ]
+     },
+     "date_mid": {
+      "rho": 0.407,
+      "ci95": [
+       -0.23,
+       0.781
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.099,
+      "ci95": [
+       -0.751,
+       0.615
+      ]
+     },
+     "probe_love": {
+      "rho": 0.341,
+      "ci95": [
+       -0.212,
+       0.724
+      ]
+     },
+     "probe_political": {
+      "rho": -0.38,
+      "ci95": [
+       -0.906,
+       0.178
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.007,
+      "ci95": [
+       -0.563,
+       0.558
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.516,
+      "ci95": [
+       -0.839,
+       0.057
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.029,
+      "ci95": [
+       -0.605,
+       0.55
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.134,
+      "ci95": [
+       -0.589,
+       0.617
+      ]
+     },
+     "verse_share": {
+      "rho": 0.31,
+      "ci95": [
+       0.173,
+       0.631
+      ]
+     },
+     "date_mid": {
+      "rho": -0.055,
+      "ci95": [
+       -0.572,
+       0.489
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.376,
+      "ci95": [
+       -0.178,
+       0.702
+      ]
+     },
+     "probe_love": {
+      "rho": -0.363,
+      "ci95": [
+       -0.834,
+       0.237
+      ]
+     },
+     "probe_political": {
+      "rho": -0.165,
+      "ci95": [
+       -0.745,
+       0.387
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.424,
+      "ci95": [
+       -0.131,
+       0.868
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.363,
+      "ci95": [
+       -0.752,
+       0.197
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.459,
+      "ci95": [
+       -0.832,
+       0.125
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.275,
+      "ci95": [
+       -0.697,
+       0.293
+      ]
+     },
+     "verse_share": {
+      "rho": 0.31,
+      "ci95": [
+       0.173,
+       0.613
+      ]
+     },
+     "date_mid": {
+      "rho": 0.068,
+      "ci95": [
+       -0.506,
+       0.533
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.635,
+      "ci95": [
+       0.283,
+       0.959
+      ]
+     },
+     "probe_love": {
+      "rho": -0.411,
+      "ci95": [
+       -0.71,
+       0.267
+      ]
+     },
+     "probe_political": {
+      "rho": 0.059,
+      "ci95": [
+       -0.596,
+       0.539
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.055,
+      "ci95": [
+       -0.595,
+       0.645
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.13,
+      "ci95": [
+       -0.716,
+       0.331
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.116,
+      "ci95": [
+       -0.633,
+       0.373
+      ]
+     }
+    }
+   }
+  },
+  "B": {
+   "n_works": 33,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": -0.365,
+      "ci95": [
+       -0.59,
+       -0.092
+      ]
+     },
+     "verse_share": {
+      "rho": 0.598,
+      "ci95": [
+       0.281,
+       0.818
+      ]
+     },
+     "date_mid": {
+      "rho": -0.292,
+      "ci95": [
+       -0.558,
+       0.056
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.236,
+      "ci95": [
+       -0.533,
+       0.102
+      ]
+     },
+     "probe_love": {
+      "rho": 0.749,
+      "ci95": [
+       0.567,
+       0.863
+      ]
+     },
+     "probe_political": {
+      "rho": -0.626,
+      "ci95": [
+       -0.839,
+       -0.322
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.269,
+      "ci95": [
+       -0.084,
+       0.592
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.633,
+      "ci95": [
+       -0.818,
+       -0.344
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.541,
+      "ci95": [
+       -0.786,
+       -0.228
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.179,
+      "ci95": [
+       -0.536,
+       0.122
+      ]
+     },
+     "verse_share": {
+      "rho": -0.171,
+      "ci95": [
+       -0.54,
+       0.202
+      ]
+     },
+     "date_mid": {
+      "rho": -0.243,
+      "ci95": [
+       -0.647,
+       0.129
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.546,
+      "ci95": [
+       0.193,
+       0.779
+      ]
+     },
+     "probe_love": {
+      "rho": 0.027,
+      "ci95": [
+       -0.321,
+       0.363
+      ]
+     },
+     "probe_political": {
+      "rho": -0.14,
+      "ci95": [
+       -0.467,
+       0.265
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.542,
+      "ci95": [
+       0.218,
+       0.73
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.144,
+      "ci95": [
+       -0.451,
+       0.162
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.173,
+      "ci95": [
+       -0.199,
+       0.488
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.352,
+      "ci95": [
+       0.02,
+       0.665
+      ]
+     },
+     "verse_share": {
+      "rho": -0.305,
+      "ci95": [
+       -0.608,
+       0.035
+      ]
+     },
+     "date_mid": {
+      "rho": 0.552,
+      "ci95": [
+       0.266,
+       0.756
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.057,
+      "ci95": [
+       -0.453,
+       0.353
+      ]
+     },
+     "probe_love": {
+      "rho": 0.093,
+      "ci95": [
+       -0.233,
+       0.371
+      ]
+     },
+     "probe_political": {
+      "rho": 0.203,
+      "ci95": [
+       -0.142,
+       0.497
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.457,
+      "ci95": [
+       0.064,
+       0.722
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.086,
+      "ci95": [
+       -0.46,
+       0.288
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.54,
+      "ci95": [
+       0.244,
+       0.767
+      ]
+     }
+    }
+   }
+  }
+ },
+ "global-v7": {
+  "A": {
+   "n_works": 282,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.399,
+      "ci95": [
+       0.286,
+       0.494
+      ]
+     },
+     "verse_share": {
+      "rho": -0.742,
+      "ci95": [
+       -0.792,
+       -0.676
+      ]
+     },
+     "date_mid": {
+      "rho": 0.301,
+      "ci95": [
+       0.176,
+       0.407
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.143,
+      "ci95": [
+       -0.254,
+       -0.026
+      ]
+     },
+     "probe_love": {
+      "rho": -0.504,
+      "ci95": [
+       -0.594,
+       -0.391
+      ]
+     },
+     "probe_political": {
+      "rho": 0.201,
+      "ci95": [
+       0.095,
+       0.308
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.414,
+      "ci95": [
+       0.32,
+       0.497
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.06,
+      "ci95": [
+       -0.069,
+       0.177
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.186,
+      "ci95": [
+       0.077,
+       0.315
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.023,
+      "ci95": [
+       -0.123,
+       0.092
+      ]
+     },
+     "verse_share": {
+      "rho": -0.448,
+      "ci95": [
+       -0.53,
+       -0.35
+      ]
+     },
+     "date_mid": {
+      "rho": 0.541,
+      "ci95": [
+       0.45,
+       0.621
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.035,
+      "ci95": [
+       -0.079,
+       0.155
+      ]
+     },
+     "probe_love": {
+      "rho": -0.243,
+      "ci95": [
+       -0.349,
+       -0.122
+      ]
+     },
+     "probe_political": {
+      "rho": -0.063,
+      "ci95": [
+       -0.168,
+       0.05
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.049,
+      "ci95": [
+       -0.158,
+       0.055
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.023,
+      "ci95": [
+       -0.095,
+       0.142
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.257,
+      "ci95": [
+       0.14,
+       0.381
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.021,
+      "ci95": [
+       -0.131,
+       0.092
+      ]
+     },
+     "verse_share": {
+      "rho": 0.062,
+      "ci95": [
+       -0.051,
+       0.179
+      ]
+     },
+     "date_mid": {
+      "rho": 0.441,
+      "ci95": [
+       0.345,
+       0.527
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.143,
+      "ci95": [
+       0.029,
+       0.275
+      ]
+     },
+     "probe_love": {
+      "rho": 0.309,
+      "ci95": [
+       0.19,
+       0.41
+      ]
+     },
+     "probe_political": {
+      "rho": -0.157,
+      "ci95": [
+       -0.279,
+       -0.052
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.329,
+      "ci95": [
+       -0.431,
+       -0.198
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.124,
+      "ci95": [
+       0.001,
+       0.265
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.156,
+      "ci95": [
+       0.03,
+       0.276
+      ]
+     }
+    }
+   }
+  },
+  "A-verse": {
+   "n_works": 110,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": -0.277,
+      "ci95": [
+       -0.46,
+       -0.102
+      ]
+     },
+     "verse_share": {
+      "rho": -0.17,
+      "ci95": [
+       -0.325,
+       0.013
+      ]
+     },
+     "date_mid": {
+      "rho": 0.589,
+      "ci95": [
+       0.454,
+       0.695
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.314,
+      "ci95": [
+       0.117,
+       0.475
+      ]
+     },
+     "probe_love": {
+      "rho": -0.135,
+      "ci95": [
+       -0.293,
+       0.06
+      ]
+     },
+     "probe_political": {
+      "rho": 0.125,
+      "ci95": [
+       -0.035,
+       0.294
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.068,
+      "ci95": [
+       -0.244,
+       0.109
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.065,
+      "ci95": [
+       -0.264,
+       0.104
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.045,
+      "ci95": [
+       -0.229,
+       0.141
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.193,
+      "ci95": [
+       0.026,
+       0.335
+      ]
+     },
+     "verse_share": {
+      "rho": -0.125,
+      "ci95": [
+       -0.321,
+       0.071
+      ]
+     },
+     "date_mid": {
+      "rho": 0.336,
+      "ci95": [
+       0.163,
+       0.498
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.08,
+      "ci95": [
+       -0.154,
+       0.289
+      ]
+     },
+     "probe_love": {
+      "rho": -0.159,
+      "ci95": [
+       -0.33,
+       0.021
+      ]
+     },
+     "probe_political": {
+      "rho": 0.132,
+      "ci95": [
+       -0.047,
+       0.307
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.052,
+      "ci95": [
+       -0.14,
+       0.218
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.08,
+      "ci95": [
+       -0.104,
+       0.294
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.015,
+      "ci95": [
+       -0.182,
+       0.238
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.091,
+      "ci95": [
+       -0.082,
+       0.277
+      ]
+     },
+     "verse_share": {
+      "rho": -0.033,
+      "ci95": [
+       -0.215,
+       0.151
+      ]
+     },
+     "date_mid": {
+      "rho": 0.07,
+      "ci95": [
+       -0.136,
+       0.261
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.127,
+      "ci95": [
+       -0.302,
+       0.069
+      ]
+     },
+     "probe_love": {
+      "rho": -0.274,
+      "ci95": [
+       -0.431,
+       -0.063
+      ]
+     },
+     "probe_political": {
+      "rho": -0.234,
+      "ci95": [
+       -0.383,
+       -0.059
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.228,
+      "ci95": [
+       -0.425,
+       -0.038
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.005,
+      "ci95": [
+       -0.215,
+       0.199
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.146,
+      "ci95": [
+       -0.053,
+       0.349
+      ]
+     }
+    }
+   }
+  },
+  "A-prose": {
+   "n_works": 187,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.167,
+      "ci95": [
+       0.013,
+       0.321
+      ]
+     },
+     "verse_share": {
+      "rho": -0.006,
+      "ci95": [
+       -0.115,
+       0.11
+      ]
+     },
+     "date_mid": {
+      "rho": -0.064,
+      "ci95": [
+       -0.211,
+       0.102
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.083,
+      "ci95": [
+       -0.233,
+       0.066
+      ]
+     },
+     "probe_love": {
+      "rho": -0.229,
+      "ci95": [
+       -0.373,
+       -0.092
+      ]
+     },
+     "probe_political": {
+      "rho": 0.246,
+      "ci95": [
+       0.098,
+       0.383
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.324,
+      "ci95": [
+       0.191,
+       0.449
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.175,
+      "ci95": [
+       -0.31,
+       -0.027
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.358,
+      "ci95": [
+       -0.493,
+       -0.235
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.067,
+      "ci95": [
+       -0.066,
+       0.197
+      ]
+     },
+     "verse_share": {
+      "rho": 0.146,
+      "ci95": [
+       -0.003,
+       0.273
+      ]
+     },
+     "date_mid": {
+      "rho": -0.67,
+      "ci95": [
+       -0.753,
+       -0.566
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.113,
+      "ci95": [
+       -0.28,
+       0.042
+      ]
+     },
+     "probe_love": {
+      "rho": -0.34,
+      "ci95": [
+       -0.469,
+       -0.205
+      ]
+     },
+     "probe_political": {
+      "rho": 0.238,
+      "ci95": [
+       0.097,
+       0.4
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.496,
+      "ci95": [
+       0.36,
+       0.618
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.104,
+      "ci95": [
+       -0.257,
+       0.067
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.239,
+      "ci95": [
+       -0.381,
+       -0.104
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.24,
+      "ci95": [
+       -0.386,
+       -0.101
+      ]
+     },
+     "verse_share": {
+      "rho": -0.057,
+      "ci95": [
+       -0.208,
+       0.12
+      ]
+     },
+     "date_mid": {
+      "rho": 0.16,
+      "ci95": [
+       -0.0,
+       0.318
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.011,
+      "ci95": [
+       -0.149,
+       0.153
+      ]
+     },
+     "probe_love": {
+      "rho": -0.371,
+      "ci95": [
+       -0.493,
+       -0.254
+      ]
+     },
+     "probe_political": {
+      "rho": 0.237,
+      "ci95": [
+       0.081,
+       0.371
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.281,
+      "ci95": [
+       0.122,
+       0.409
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.332,
+      "ci95": [
+       -0.451,
+       -0.198
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.451,
+      "ci95": [
+       -0.56,
+       -0.317
+      ]
+     }
+    }
+   }
+  },
+  "B": {
+   "n_works": 282,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.391,
+      "ci95": [
+       0.28,
+       0.477
+      ]
+     },
+     "verse_share": {
+      "rho": -0.757,
+      "ci95": [
+       -0.799,
+       -0.711
+      ]
+     },
+     "date_mid": {
+      "rho": 0.432,
+      "ci95": [
+       0.33,
+       0.512
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.173,
+      "ci95": [
+       -0.28,
+       -0.037
+      ]
+     },
+     "probe_love": {
+      "rho": -0.55,
+      "ci95": [
+       -0.621,
+       -0.468
+      ]
+     },
+     "probe_political": {
+      "rho": 0.139,
+      "ci95": [
+       0.022,
+       0.255
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.194,
+      "ci95": [
+       0.093,
+       0.29
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.221,
+      "ci95": [
+       0.104,
+       0.328
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.402,
+      "ci95": [
+       0.295,
+       0.498
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.013,
+      "ci95": [
+       -0.106,
+       0.119
+      ]
+     },
+     "verse_share": {
+      "rho": -0.081,
+      "ci95": [
+       -0.19,
+       0.036
+      ]
+     },
+     "date_mid": {
+      "rho": 0.511,
+      "ci95": [
+       0.41,
+       0.603
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.044,
+      "ci95": [
+       -0.077,
+       0.177
+      ]
+     },
+     "probe_love": {
+      "rho": 0.373,
+      "ci95": [
+       0.258,
+       0.474
+      ]
+     },
+     "probe_political": {
+      "rho": -0.469,
+      "ci95": [
+       -0.56,
+       -0.359
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.448,
+      "ci95": [
+       -0.542,
+       -0.35
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.131,
+      "ci95": [
+       0.022,
+       0.241
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.335,
+      "ci95": [
+       0.225,
+       0.425
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.123,
+      "ci95": [
+       -0.251,
+       -0.007
+      ]
+     },
+     "verse_share": {
+      "rho": -0.103,
+      "ci95": [
+       -0.224,
+       0.014
+      ]
+     },
+     "date_mid": {
+      "rho": 0.229,
+      "ci95": [
+       0.116,
+       0.341
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.068,
+      "ci95": [
+       -0.047,
+       0.176
+      ]
+     },
+     "probe_love": {
+      "rho": 0.172,
+      "ci95": [
+       0.046,
+       0.306
+      ]
+     },
+     "probe_political": {
+      "rho": -0.171,
+      "ci95": [
+       -0.302,
+       -0.055
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.513,
+      "ci95": [
+       0.418,
+       0.592
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.344,
+      "ci95": [
+       -0.447,
+       -0.241
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.244,
+      "ci95": [
+       -0.359,
+       -0.128
+      ]
+     }
+    }
+   }
+  }
+ },
+ "interwar-v7": {
+  "A": {
+   "n_works": 34,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.026,
+      "ci95": [
+       -0.323,
+       0.406
+      ]
+     },
+     "verse_share": {
+      "rho": -0.007,
+      "ci95": [
+       -0.3,
+       0.281
+      ]
+     },
+     "date_mid": {
+      "rho": 0.255,
+      "ci95": [
+       -0.063,
+       0.565
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.397,
+      "ci95": [
+       0.067,
+       0.643
+      ]
+     },
+     "probe_love": {
+      "rho": -0.311,
+      "ci95": [
+       -0.599,
+       0.106
+      ]
+     },
+     "probe_political": {
+      "rho": 0.107,
+      "ci95": [
+       -0.276,
+       0.529
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.176,
+      "ci95": [
+       -0.229,
+       0.53
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.158,
+      "ci95": [
+       -0.441,
+       0.204
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.389,
+      "ci95": [
+       -0.649,
+       -0.044
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.557,
+      "ci95": [
+       -0.732,
+       -0.298
+      ]
+     },
+     "verse_share": {
+      "rho": -0.139,
+      "ci95": [
+       -0.33,
+       -0.009
+      ]
+     },
+     "date_mid": {
+      "rho": 0.124,
+      "ci95": [
+       -0.238,
+       0.484
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.188,
+      "ci95": [
+       -0.23,
+       0.512
+      ]
+     },
+     "probe_love": {
+      "rho": -0.641,
+      "ci95": [
+       -0.828,
+       -0.401
+      ]
+     },
+     "probe_political": {
+      "rho": 0.47,
+      "ci95": [
+       0.138,
+       0.724
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.807,
+      "ci95": [
+       0.647,
+       0.888
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.729,
+      "ci95": [
+       -0.841,
+       -0.543
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.504,
+      "ci95": [
+       -0.713,
+       -0.199
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.439,
+      "ci95": [
+       0.096,
+       0.679
+      ]
+     },
+     "verse_share": {
+      "rho": 0.012,
+      "ci95": [
+       -0.46,
+       0.475
+      ]
+     },
+     "date_mid": {
+      "rho": 0.189,
+      "ci95": [
+       -0.173,
+       0.529
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.461,
+      "ci95": [
+       -0.657,
+       -0.217
+      ]
+     },
+     "probe_love": {
+      "rho": 0.194,
+      "ci95": [
+       -0.203,
+       0.618
+      ]
+     },
+     "probe_political": {
+      "rho": -0.514,
+      "ci95": [
+       -0.72,
+       -0.216
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.242,
+      "ci95": [
+       -0.585,
+       0.12
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.223,
+      "ci95": [
+       -0.134,
+       0.535
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.349,
+      "ci95": [
+       0.009,
+       0.631
+      ]
+     }
+    }
+   }
+  },
+  "A-prose": {
+   "n_works": 33,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": -0.014,
+      "ci95": [
+       -0.369,
+       0.37
+      ]
+     },
+     "verse_share": {
+      "rho": 0.186,
+      "ci95": [
+       0.112,
+       0.366
+      ]
+     },
+     "date_mid": {
+      "rho": 0.33,
+      "ci95": [
+       0.008,
+       0.582
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.405,
+      "ci95": [
+       0.096,
+       0.651
+      ]
+     },
+     "probe_love": {
+      "rho": -0.293,
+      "ci95": [
+       -0.594,
+       0.065
+      ]
+     },
+     "probe_political": {
+      "rho": 0.132,
+      "ci95": [
+       -0.264,
+       0.503
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.145,
+      "ci95": [
+       -0.292,
+       0.525
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.189,
+      "ci95": [
+       -0.516,
+       0.197
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.473,
+      "ci95": [
+       -0.694,
+       -0.116
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.547,
+      "ci95": [
+       -0.743,
+       -0.293
+      ]
+     },
+     "verse_share": {
+      "rho": -0.149,
+      "ci95": [
+       -0.334,
+       -0.074
+      ]
+     },
+     "date_mid": {
+      "rho": 0.156,
+      "ci95": [
+       -0.16,
+       0.478
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.164,
+      "ci95": [
+       -0.209,
+       0.575
+      ]
+     },
+     "probe_love": {
+      "rho": -0.661,
+      "ci95": [
+       -0.839,
+       -0.355
+      ]
+     },
+     "probe_political": {
+      "rho": 0.457,
+      "ci95": [
+       0.12,
+       0.752
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.83,
+      "ci95": [
+       0.675,
+       0.901
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.75,
+      "ci95": [
+       -0.846,
+       -0.564
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.547,
+      "ci95": [
+       -0.767,
+       -0.228
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.448,
+      "ci95": [
+       0.144,
+       0.694
+      ]
+     },
+     "verse_share": {
+      "rho": -0.278,
+      "ci95": [
+       -0.527,
+       -0.242
+      ]
+     },
+     "date_mid": {
+      "rho": 0.101,
+      "ci95": [
+       -0.309,
+       0.43
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.496,
+      "ci95": [
+       -0.7,
+       -0.218
+      ]
+     },
+     "probe_love": {
+      "rho": 0.16,
+      "ci95": [
+       -0.183,
+       0.539
+      ]
+     },
+     "probe_political": {
+      "rho": -0.55,
+      "ci95": [
+       -0.755,
+       -0.291
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.207,
+      "ci95": [
+       -0.601,
+       0.185
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.291,
+      "ci95": [
+       -0.052,
+       0.632
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.503,
+      "ci95": [
+       0.213,
+       0.714
+      ]
+     }
+    }
+   }
+  },
+  "B": {
+   "n_works": 34,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.381,
+      "ci95": [
+       0.054,
+       0.637
+      ]
+     },
+     "verse_share": {
+      "rho": -0.035,
+      "ci95": [
+       -0.231,
+       0.127
+      ]
+     },
+     "date_mid": {
+      "rho": -0.245,
+      "ci95": [
+       -0.584,
+       0.145
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.495,
+      "ci95": [
+       -0.758,
+       -0.211
+      ]
+     },
+     "probe_love": {
+      "rho": 0.62,
+      "ci95": [
+       0.298,
+       0.798
+      ]
+     },
+     "probe_political": {
+      "rho": -0.522,
+      "ci95": [
+       -0.786,
+       -0.154
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.616,
+      "ci95": [
+       -0.811,
+       -0.327
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.44,
+      "ci95": [
+       0.099,
+       0.696
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.692,
+      "ci95": [
+       0.435,
+       0.868
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.106,
+      "ci95": [
+       -0.297,
+       0.469
+      ]
+     },
+     "verse_share": {
+      "rho": -0.086,
+      "ci95": [
+       -0.248,
+       0.079
+      ]
+     },
+     "date_mid": {
+      "rho": -0.018,
+      "ci95": [
+       -0.35,
+       0.298
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.258,
+      "ci95": [
+       -0.622,
+       0.103
+      ]
+     },
+     "probe_love": {
+      "rho": 0.022,
+      "ci95": [
+       -0.313,
+       0.313
+      ]
+     },
+     "probe_political": {
+      "rho": -0.094,
+      "ci95": [
+       -0.495,
+       0.343
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.215,
+      "ci95": [
+       -0.553,
+       0.115
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.018,
+      "ci95": [
+       -0.365,
+       0.407
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.321,
+      "ci95": [
+       -0.057,
+       0.655
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.337,
+      "ci95": [
+       0.04,
+       0.625
+      ]
+     },
+     "verse_share": {
+      "rho": 0.332,
+      "ci95": [
+       0.187,
+       0.58
+      ]
+     },
+     "date_mid": {
+      "rho": 0.258,
+      "ci95": [
+       -0.073,
+       0.53
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.307,
+      "ci95": [
+       -0.013,
+       0.649
+      ]
+     },
+     "probe_love": {
+      "rho": 0.366,
+      "ci95": [
+       0.063,
+       0.616
+      ]
+     },
+     "probe_political": {
+      "rho": -0.108,
+      "ci95": [
+       -0.416,
+       0.224
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.673,
+      "ci95": [
+       -0.811,
+       -0.454
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.341,
+      "ci95": [
+       0.087,
+       0.597
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.138,
+      "ci95": [
+       -0.447,
+       0.244
+      ]
+     }
+    }
+   }
+  }
+ },
+ "global-v6": {
+  "A": {
+   "n_works": 248,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.465,
+      "ci95": [
+       0.358,
+       0.562
+      ]
+     },
+     "verse_share": {
+      "rho": -0.763,
+      "ci95": [
+       -0.809,
+       -0.715
+      ]
+     },
+     "date_mid": {
+      "rho": 0.223,
+      "ci95": [
+       0.101,
+       0.322
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.167,
+      "ci95": [
+       -0.291,
+       -0.052
+      ]
+     },
+     "probe_love": {
+      "rho": -0.497,
+      "ci95": [
+       -0.599,
+       -0.401
+      ]
+     },
+     "probe_political": {
+      "rho": 0.235,
+      "ci95": [
+       0.117,
+       0.353
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.448,
+      "ci95": [
+       0.337,
+       0.553
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.109,
+      "ci95": [
+       -0.009,
+       0.228
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.24,
+      "ci95": [
+       0.107,
+       0.356
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.031,
+      "ci95": [
+       -0.073,
+       0.141
+      ]
+     },
+     "verse_share": {
+      "rho": -0.436,
+      "ci95": [
+       -0.545,
+       -0.321
+      ]
+     },
+     "date_mid": {
+      "rho": 0.493,
+      "ci95": [
+       0.38,
+       0.593
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.095,
+      "ci95": [
+       -0.031,
+       0.206
+      ]
+     },
+     "probe_love": {
+      "rho": -0.23,
+      "ci95": [
+       -0.349,
+       -0.107
+      ]
+     },
+     "probe_political": {
+      "rho": -0.037,
+      "ci95": [
+       -0.153,
+       0.094
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.063,
+      "ci95": [
+       -0.196,
+       0.068
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.07,
+      "ci95": [
+       -0.055,
+       0.188
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.263,
+      "ci95": [
+       0.15,
+       0.376
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.071,
+      "ci95": [
+       -0.179,
+       0.06
+      ]
+     },
+     "verse_share": {
+      "rho": 0.105,
+      "ci95": [
+       -0.024,
+       0.222
+      ]
+     },
+     "date_mid": {
+      "rho": 0.515,
+      "ci95": [
+       0.425,
+       0.595
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.175,
+      "ci95": [
+       0.029,
+       0.292
+      ]
+     },
+     "probe_love": {
+      "rho": 0.29,
+      "ci95": [
+       0.159,
+       0.393
+      ]
+     },
+     "probe_political": {
+      "rho": -0.115,
+      "ci95": [
+       -0.241,
+       0.003
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.281,
+      "ci95": [
+       -0.4,
+       -0.148
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.058,
+      "ci95": [
+       -0.073,
+       0.192
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.098,
+      "ci95": [
+       -0.027,
+       0.217
+      ]
+     }
+    }
+   }
+  },
+  "A-verse": {
+   "n_works": 108,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.288,
+      "ci95": [
+       0.112,
+       0.447
+      ]
+     },
+     "verse_share": {
+      "rho": 0.158,
+      "ci95": [
+       -0.034,
+       0.326
+      ]
+     },
+     "date_mid": {
+      "rho": -0.576,
+      "ci95": [
+       -0.674,
+       -0.446
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.315,
+      "ci95": [
+       -0.475,
+       -0.127
+      ]
+     },
+     "probe_love": {
+      "rho": 0.123,
+      "ci95": [
+       -0.069,
+       0.292
+      ]
+     },
+     "probe_political": {
+      "rho": -0.125,
+      "ci95": [
+       -0.307,
+       0.074
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.041,
+      "ci95": [
+       -0.128,
+       0.224
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.078,
+      "ci95": [
+       -0.132,
+       0.284
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.039,
+      "ci95": [
+       -0.162,
+       0.229
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.169,
+      "ci95": [
+       -0.026,
+       0.362
+      ]
+     },
+     "verse_share": {
+      "rho": -0.084,
+      "ci95": [
+       -0.27,
+       0.106
+      ]
+     },
+     "date_mid": {
+      "rho": 0.323,
+      "ci95": [
+       0.129,
+       0.507
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.091,
+      "ci95": [
+       -0.115,
+       0.278
+      ]
+     },
+     "probe_love": {
+      "rho": -0.148,
+      "ci95": [
+       -0.34,
+       0.075
+      ]
+     },
+     "probe_political": {
+      "rho": 0.154,
+      "ci95": [
+       -0.028,
+       0.328
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.09,
+      "ci95": [
+       -0.097,
+       0.272
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.06,
+      "ci95": [
+       -0.127,
+       0.238
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.024,
+      "ci95": [
+       -0.185,
+       0.228
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.102,
+      "ci95": [
+       -0.099,
+       0.273
+      ]
+     },
+     "verse_share": {
+      "rho": 0.091,
+      "ci95": [
+       -0.086,
+       0.267
+      ]
+     },
+     "date_mid": {
+      "rho": 0.196,
+      "ci95": [
+       0.028,
+       0.369
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.151,
+      "ci95": [
+       -0.33,
+       0.047
+      ]
+     },
+     "probe_love": {
+      "rho": -0.296,
+      "ci95": [
+       -0.461,
+       -0.109
+      ]
+     },
+     "probe_political": {
+      "rho": 0.056,
+      "ci95": [
+       -0.164,
+       0.251
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.367,
+      "ci95": [
+       -0.512,
+       -0.175
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.047,
+      "ci95": [
+       -0.138,
+       0.244
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.239,
+      "ci95": [
+       0.017,
+       0.429
+      ]
+     }
+    }
+   }
+  },
+  "A-prose": {
+   "n_works": 154,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.189,
+      "ci95": [
+       0.005,
+       0.364
+      ]
+     },
+     "verse_share": {
+      "rho": -0.055,
+      "ci95": [
+       -0.21,
+       0.097
+      ]
+     },
+     "date_mid": {
+      "rho": -0.071,
+      "ci95": [
+       -0.246,
+       0.102
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.2,
+      "ci95": [
+       -0.348,
+       -0.024
+      ]
+     },
+     "probe_love": {
+      "rho": -0.215,
+      "ci95": [
+       -0.356,
+       -0.052
+      ]
+     },
+     "probe_political": {
+      "rho": 0.233,
+      "ci95": [
+       0.054,
+       0.41
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.367,
+      "ci95": [
+       0.215,
+       0.492
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.184,
+      "ci95": [
+       -0.355,
+       -0.045
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.327,
+      "ci95": [
+       -0.471,
+       -0.157
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.034,
+      "ci95": [
+       -0.131,
+       0.182
+      ]
+     },
+     "verse_share": {
+      "rho": 0.159,
+      "ci95": [
+       -0.008,
+       0.308
+      ]
+     },
+     "date_mid": {
+      "rho": -0.724,
+      "ci95": [
+       -0.798,
+       -0.631
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.158,
+      "ci95": [
+       -0.325,
+       0.003
+      ]
+     },
+     "probe_love": {
+      "rho": -0.361,
+      "ci95": [
+       -0.516,
+       -0.208
+      ]
+     },
+     "probe_political": {
+      "rho": 0.257,
+      "ci95": [
+       0.114,
+       0.399
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.521,
+      "ci95": [
+       0.351,
+       0.631
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.147,
+      "ci95": [
+       -0.294,
+       0.019
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.24,
+      "ci95": [
+       -0.377,
+       -0.095
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.098,
+      "ci95": [
+       -0.266,
+       0.069
+      ]
+     },
+     "verse_share": {
+      "rho": -0.071,
+      "ci95": [
+       -0.262,
+       0.115
+      ]
+     },
+     "date_mid": {
+      "rho": 0.036,
+      "ci95": [
+       -0.113,
+       0.185
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.064,
+      "ci95": [
+       -0.24,
+       0.09
+      ]
+     },
+     "probe_love": {
+      "rho": -0.34,
+      "ci95": [
+       -0.475,
+       -0.209
+      ]
+     },
+     "probe_political": {
+      "rho": 0.198,
+      "ci95": [
+       0.028,
+       0.361
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.242,
+      "ci95": [
+       0.067,
+       0.4
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.247,
+      "ci95": [
+       -0.4,
+       -0.079
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.418,
+      "ci95": [
+       -0.548,
+       -0.281
+      ]
+     }
+    }
+   }
+  },
+  "B": {
+   "n_works": 248,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.495,
+      "ci95": [
+       0.397,
+       0.577
+      ]
+     },
+     "verse_share": {
+      "rho": -0.765,
+      "ci95": [
+       -0.811,
+       -0.702
+      ]
+     },
+     "date_mid": {
+      "rho": 0.179,
+      "ci95": [
+       0.075,
+       0.296
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.179,
+      "ci95": [
+       -0.301,
+       -0.068
+      ]
+     },
+     "probe_love": {
+      "rho": -0.584,
+      "ci95": [
+       -0.647,
+       -0.502
+      ]
+     },
+     "probe_political": {
+      "rho": 0.248,
+      "ci95": [
+       0.116,
+       0.372
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.232,
+      "ci95": [
+       0.12,
+       0.347
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.333,
+      "ci95": [
+       0.228,
+       0.435
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.456,
+      "ci95": [
+       0.357,
+       0.551
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.008,
+      "ci95": [
+       -0.119,
+       0.117
+      ]
+     },
+     "verse_share": {
+      "rho": -0.102,
+      "ci95": [
+       -0.242,
+       0.011
+      ]
+     },
+     "date_mid": {
+      "rho": 0.591,
+      "ci95": [
+       0.504,
+       0.672
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.127,
+      "ci95": [
+       0.0,
+       0.246
+      ]
+     },
+     "probe_love": {
+      "rho": 0.352,
+      "ci95": [
+       0.226,
+       0.466
+      ]
+     },
+     "probe_political": {
+      "rho": -0.457,
+      "ci95": [
+       -0.556,
+       -0.343
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.41,
+      "ci95": [
+       -0.512,
+       -0.308
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.109,
+      "ci95": [
+       -0.024,
+       0.232
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.307,
+      "ci95": [
+       0.186,
+       0.413
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.04,
+      "ci95": [
+       -0.092,
+       0.151
+      ]
+     },
+     "verse_share": {
+      "rho": -0.213,
+      "ci95": [
+       -0.317,
+       -0.097
+      ]
+     },
+     "date_mid": {
+      "rho": -0.081,
+      "ci95": [
+       -0.2,
+       0.062
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.046,
+      "ci95": [
+       -0.174,
+       0.087
+      ]
+     },
+     "probe_love": {
+      "rho": 0.164,
+      "ci95": [
+       0.028,
+       0.301
+      ]
+     },
+     "probe_political": {
+      "rho": -0.132,
+      "ci95": [
+       -0.281,
+       -0.006
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.67,
+      "ci95": [
+       0.588,
+       0.738
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.228,
+      "ci95": [
+       -0.358,
+       -0.094
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.085,
+      "ci95": [
+       -0.196,
+       0.039
+      ]
+     }
+    }
+   }
+  }
+ },
+ "early-20th-v6": {
+  "A": {
+   "n_works": 33,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.44,
+      "ci95": [
+       0.076,
+       0.682
+      ]
+     },
+     "verse_share": {
+      "rho": -0.446,
+      "ci95": [
+       -0.711,
+       -0.129
+      ]
+     },
+     "date_mid": {
+      "rho": 0.131,
+      "ci95": [
+       -0.165,
+       0.371
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.07,
+      "ci95": [
+       -0.467,
+       0.309
+      ]
+     },
+     "probe_love": {
+      "rho": -0.18,
+      "ci95": [
+       -0.531,
+       0.174
+      ]
+     },
+     "probe_political": {
+      "rho": 0.062,
+      "ci95": [
+       -0.328,
+       0.429
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.042,
+      "ci95": [
+       -0.428,
+       0.257
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.111,
+      "ci95": [
+       -0.292,
+       0.502
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.115,
+      "ci95": [
+       -0.212,
+       0.458
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.38,
+      "ci95": [
+       -0.625,
+       -0.026
+      ]
+     },
+     "verse_share": {
+      "rho": 0.461,
+      "ci95": [
+       0.207,
+       0.703
+      ]
+     },
+     "date_mid": {
+      "rho": -0.192,
+      "ci95": [
+       -0.553,
+       0.18
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.134,
+      "ci95": [
+       -0.192,
+       0.51
+      ]
+     },
+     "probe_love": {
+      "rho": -0.017,
+      "ci95": [
+       -0.411,
+       0.403
+      ]
+     },
+     "probe_political": {
+      "rho": 0.234,
+      "ci95": [
+       -0.155,
+       0.592
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.099,
+      "ci95": [
+       -0.289,
+       0.463
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.425,
+      "ci95": [
+       -0.719,
+       -0.019
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.671,
+      "ci95": [
+       -0.863,
+       -0.422
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.39,
+      "ci95": [
+       0.052,
+       0.672
+      ]
+     },
+     "verse_share": {
+      "rho": -0.603,
+      "ci95": [
+       -0.808,
+       -0.268
+      ]
+     },
+     "date_mid": {
+      "rho": 0.11,
+      "ci95": [
+       -0.206,
+       0.4
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.426,
+      "ci95": [
+       -0.689,
+       -0.036
+      ]
+     },
+     "probe_love": {
+      "rho": -0.513,
+      "ci95": [
+       -0.73,
+       -0.189
+      ]
+     },
+     "probe_political": {
+      "rho": 0.187,
+      "ci95": [
+       -0.18,
+       0.552
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.098,
+      "ci95": [
+       -0.356,
+       0.475
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.075,
+      "ci95": [
+       -0.457,
+       0.336
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.162,
+      "ci95": [
+       -0.247,
+       0.536
+      ]
+     }
+    }
+   }
+  },
+  "A-verse": {
+   "n_works": 8,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.286,
+      "ci95": [
+       -0.923,
+       0.975
+      ]
+     },
+     "verse_share": {
+      "rho": -0.436,
+      "ci95": [
+       -0.93,
+       0.272
+      ]
+     },
+     "date_mid": {
+      "rho": 0.048,
+      "ci95": [
+       -0.839,
+       0.925
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.024,
+      "ci95": [
+       -0.95,
+       0.852
+      ]
+     },
+     "probe_love": {
+      "rho": 0.214,
+      "ci95": [
+       -0.671,
+       0.924
+      ]
+     },
+     "probe_political": {
+      "rho": -0.238,
+      "ci95": [
+       -0.921,
+       0.643
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.048,
+      "ci95": [
+       -0.842,
+       0.812
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.119,
+      "ci95": [
+       -0.939,
+       0.726
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.286,
+      "ci95": [
+       -0.367,
+       1.0
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.405,
+      "ci95": [
+       -1.0,
+       0.568
+      ]
+     },
+     "verse_share": {
+      "rho": -0.514,
+      "ci95": [
+       -0.948,
+       0.128
+      ]
+     },
+     "date_mid": {
+      "rho": -0.275,
+      "ci95": [
+       -0.994,
+       0.532
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.357,
+      "ci95": [
+       -0.926,
+       0.848
+      ]
+     },
+     "probe_love": {
+      "rho": 0.024,
+      "ci95": [
+       -0.701,
+       0.777
+      ]
+     },
+     "probe_political": {
+      "rho": 0.0,
+      "ci95": [
+       -0.817,
+       0.806
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.31,
+      "ci95": [
+       -0.491,
+       0.902
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.571,
+      "ci95": [
+       -1.0,
+       0.333
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.476,
+      "ci95": [
+       -0.926,
+       0.316
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.214,
+      "ci95": [
+       -0.973,
+       0.615
+      ]
+     },
+     "verse_share": {
+      "rho": -0.171,
+      "ci95": [
+       -0.867,
+       0.541
+      ]
+     },
+     "date_mid": {
+      "rho": -0.431,
+      "ci95": [
+       -1.0,
+       0.538
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.429,
+      "ci95": [
+       -0.651,
+       0.948
+      ]
+     },
+     "probe_love": {
+      "rho": 0.19,
+      "ci95": [
+       -0.775,
+       0.912
+      ]
+     },
+     "probe_political": {
+      "rho": -0.357,
+      "ci95": [
+       -1.0,
+       0.56
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.452,
+      "ci95": [
+       -0.608,
+       0.921
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.143,
+      "ci95": [
+       -0.643,
+       0.882
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.595,
+      "ci95": [
+       -0.975,
+       0.118
+      ]
+     }
+    }
+   }
+  },
+  "A-prose": {
+   "n_works": 27,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.125,
+      "ci95": [
+       -0.26,
+       0.475
+      ]
+     },
+     "verse_share": {
+      "rho": 0.082,
+      "ci95": [
+       -0.17,
+       0.351
+      ]
+     },
+     "date_mid": {
+      "rho": -0.151,
+      "ci95": [
+       -0.475,
+       0.208
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.213,
+      "ci95": [
+       -0.159,
+       0.549
+      ]
+     },
+     "probe_love": {
+      "rho": 0.071,
+      "ci95": [
+       -0.37,
+       0.483
+      ]
+     },
+     "probe_political": {
+      "rho": 0.171,
+      "ci95": [
+       -0.249,
+       0.583
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.005,
+      "ci95": [
+       -0.409,
+       0.387
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.074,
+      "ci95": [
+       -0.535,
+       0.373
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.288,
+      "ci95": [
+       -0.64,
+       0.166
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.018,
+      "ci95": [
+       -0.312,
+       0.441
+      ]
+     },
+     "verse_share": {
+      "rho": 0.122,
+      "ci95": [
+       -0.157,
+       0.372
+      ]
+     },
+     "date_mid": {
+      "rho": -0.146,
+      "ci95": [
+       -0.472,
+       0.196
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.076,
+      "ci95": [
+       -0.534,
+       0.391
+      ]
+     },
+     "probe_love": {
+      "rho": -0.227,
+      "ci95": [
+       -0.583,
+       0.248
+      ]
+     },
+     "probe_political": {
+      "rho": 0.28,
+      "ci95": [
+       -0.192,
+       0.703
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.045,
+      "ci95": [
+       -0.399,
+       0.443
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.448,
+      "ci95": [
+       -0.708,
+       -0.109
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.49,
+      "ci95": [
+       -0.752,
+       -0.143
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.306,
+      "ci95": [
+       -0.653,
+       0.042
+      ]
+     },
+     "verse_share": {
+      "rho": 0.368,
+      "ci95": [
+       0.135,
+       0.582
+      ]
+     },
+     "date_mid": {
+      "rho": 0.232,
+      "ci95": [
+       -0.122,
+       0.541
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.074,
+      "ci95": [
+       -0.324,
+       0.423
+      ]
+     },
+     "probe_love": {
+      "rho": 0.021,
+      "ci95": [
+       -0.379,
+       0.415
+      ]
+     },
+     "probe_political": {
+      "rho": -0.145,
+      "ci95": [
+       -0.442,
+       0.264
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.012,
+      "ci95": [
+       -0.385,
+       0.4
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.078,
+      "ci95": [
+       -0.503,
+       0.322
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.183,
+      "ci95": [
+       -0.506,
+       0.196
+      ]
+     }
+    }
+   }
+  },
+  "B": {
+   "n_works": 33,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.405,
+      "ci95": [
+       0.133,
+       0.639
+      ]
+     },
+     "verse_share": {
+      "rho": -0.351,
+      "ci95": [
+       -0.577,
+       -0.106
+      ]
+     },
+     "date_mid": {
+      "rho": 0.276,
+      "ci95": [
+       -0.17,
+       0.553
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.07,
+      "ci95": [
+       -0.452,
+       0.301
+      ]
+     },
+     "probe_love": {
+      "rho": 0.316,
+      "ci95": [
+       -0.055,
+       0.601
+      ]
+     },
+     "probe_political": {
+      "rho": -0.529,
+      "ci95": [
+       -0.775,
+       -0.143
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.308,
+      "ci95": [
+       -0.629,
+       0.064
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.241,
+      "ci95": [
+       -0.119,
+       0.504
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.539,
+      "ci95": [
+       0.254,
+       0.701
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.275,
+      "ci95": [
+       -0.585,
+       0.074
+      ]
+     },
+     "verse_share": {
+      "rho": 0.587,
+      "ci95": [
+       0.264,
+       0.791
+      ]
+     },
+     "date_mid": {
+      "rho": -0.2,
+      "ci95": [
+       -0.486,
+       0.074
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.506,
+      "ci95": [
+       0.204,
+       0.745
+      ]
+     },
+     "probe_love": {
+      "rho": 0.418,
+      "ci95": [
+       0.089,
+       0.688
+      ]
+     },
+     "probe_political": {
+      "rho": -0.037,
+      "ci95": [
+       -0.436,
+       0.356
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.09,
+      "ci95": [
+       -0.285,
+       0.398
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.17,
+      "ci95": [
+       -0.541,
+       0.236
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.598,
+      "ci95": [
+       -0.845,
+       -0.268
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.311,
+      "ci95": [
+       -0.621,
+       0.047
+      ]
+     },
+     "verse_share": {
+      "rho": 0.467,
+      "ci95": [
+       0.16,
+       0.719
+      ]
+     },
+     "date_mid": {
+      "rho": -0.307,
+      "ci95": [
+       -0.575,
+       0.012
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.227,
+      "ci95": [
+       -0.124,
+       0.592
+      ]
+     },
+     "probe_love": {
+      "rho": 0.167,
+      "ci95": [
+       -0.211,
+       0.58
+      ]
+     },
+     "probe_political": {
+      "rho": 0.081,
+      "ci95": [
+       -0.355,
+       0.506
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.145,
+      "ci95": [
+       -0.221,
+       0.521
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.188,
+      "ci95": [
+       -0.557,
+       0.214
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.205,
+      "ci95": [
+       -0.546,
+       0.126
+      ]
+     }
+    }
+   }
+  }
+ },
+ "global-v5": {
+  "A": {
+   "n_works": 215,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.482,
+      "ci95": [
+       0.372,
+       0.573
+      ]
+     },
+     "verse_share": {
+      "rho": -0.796,
+      "ci95": [
+       -0.837,
+       -0.739
+      ]
+     },
+     "date_mid": {
+      "rho": 0.217,
+      "ci95": [
+       0.086,
+       0.329
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.182,
+      "ci95": [
+       -0.308,
+       -0.039
+      ]
+     },
+     "probe_love": {
+      "rho": -0.529,
+      "ci95": [
+       -0.643,
+       -0.392
+      ]
+     },
+     "probe_political": {
+      "rho": 0.253,
+      "ci95": [
+       0.109,
+       0.371
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.483,
+      "ci95": [
+       0.371,
+       0.574
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.106,
+      "ci95": [
+       -0.029,
+       0.224
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.247,
+      "ci95": [
+       0.119,
+       0.352
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.036,
+      "ci95": [
+       -0.092,
+       0.16
+      ]
+     },
+     "verse_share": {
+      "rho": -0.39,
+      "ci95": [
+       -0.519,
+       -0.265
+      ]
+     },
+     "date_mid": {
+      "rho": 0.401,
+      "ci95": [
+       0.269,
+       0.503
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.133,
+      "ci95": [
+       -0.013,
+       0.25
+      ]
+     },
+     "probe_love": {
+      "rho": -0.227,
+      "ci95": [
+       -0.349,
+       -0.089
+      ]
+     },
+     "probe_political": {
+      "rho": 0.004,
+      "ci95": [
+       -0.11,
+       0.154
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.068,
+      "ci95": [
+       -0.197,
+       0.052
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.068,
+      "ci95": [
+       -0.074,
+       0.211
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.24,
+      "ci95": [
+       0.11,
+       0.347
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.066,
+      "ci95": [
+       -0.212,
+       0.07
+      ]
+     },
+     "verse_share": {
+      "rho": 0.119,
+      "ci95": [
+       -0.021,
+       0.242
+      ]
+     },
+     "date_mid": {
+      "rho": 0.585,
+      "ci95": [
+       0.488,
+       0.658
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.179,
+      "ci95": [
+       0.053,
+       0.31
+      ]
+     },
+     "probe_love": {
+      "rho": 0.262,
+      "ci95": [
+       0.134,
+       0.392
+      ]
+     },
+     "probe_political": {
+      "rho": -0.077,
+      "ci95": [
+       -0.207,
+       0.052
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.284,
+      "ci95": [
+       -0.425,
+       -0.157
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.025,
+      "ci95": [
+       -0.102,
+       0.16
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.047,
+      "ci95": [
+       -0.089,
+       0.196
+      ]
+     }
+    }
+   }
+  },
+  "A-verse": {
+   "n_works": 100,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.273,
+      "ci95": [
+       0.079,
+       0.444
+      ]
+     },
+     "verse_share": {
+      "rho": 0.138,
+      "ci95": [
+       -0.03,
+       0.332
+      ]
+     },
+     "date_mid": {
+      "rho": -0.512,
+      "ci95": [
+       -0.636,
+       -0.354
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.257,
+      "ci95": [
+       -0.444,
+       -0.057
+      ]
+     },
+     "probe_love": {
+      "rho": 0.133,
+      "ci95": [
+       -0.079,
+       0.303
+      ]
+     },
+     "probe_political": {
+      "rho": -0.151,
+      "ci95": [
+       -0.338,
+       0.038
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.094,
+      "ci95": [
+       -0.093,
+       0.279
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.062,
+      "ci95": [
+       -0.156,
+       0.258
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.002,
+      "ci95": [
+       -0.203,
+       0.22
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.158,
+      "ci95": [
+       -0.032,
+       0.349
+      ]
+     },
+     "verse_share": {
+      "rho": -0.104,
+      "ci95": [
+       -0.324,
+       0.091
+      ]
+     },
+     "date_mid": {
+      "rho": 0.339,
+      "ci95": [
+       0.146,
+       0.528
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.075,
+      "ci95": [
+       -0.137,
+       0.269
+      ]
+     },
+     "probe_love": {
+      "rho": -0.166,
+      "ci95": [
+       -0.362,
+       0.075
+      ]
+     },
+     "probe_political": {
+      "rho": 0.216,
+      "ci95": [
+       0.017,
+       0.388
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.083,
+      "ci95": [
+       -0.114,
+       0.275
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.051,
+      "ci95": [
+       -0.181,
+       0.256
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.01,
+      "ci95": [
+       -0.177,
+       0.231
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.151,
+      "ci95": [
+       -0.07,
+       0.348
+      ]
+     },
+     "verse_share": {
+      "rho": 0.03,
+      "ci95": [
+       -0.165,
+       0.211
+      ]
+     },
+     "date_mid": {
+      "rho": 0.07,
+      "ci95": [
+       -0.137,
+       0.269
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.177,
+      "ci95": [
+       -0.382,
+       0.005
+      ]
+     },
+     "probe_love": {
+      "rho": -0.316,
+      "ci95": [
+       -0.499,
+       -0.126
+      ]
+     },
+     "probe_political": {
+      "rho": -0.177,
+      "ci95": [
+       -0.368,
+       0.045
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.295,
+      "ci95": [
+       -0.455,
+       -0.096
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.005,
+      "ci95": [
+       -0.189,
+       0.174
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.263,
+      "ci95": [
+       0.054,
+       0.454
+      ]
+     }
+    }
+   }
+  },
+  "A-prose": {
+   "n_works": 127,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.159,
+      "ci95": [
+       -0.016,
+       0.342
+      ]
+     },
+     "verse_share": {
+      "rho": -0.079,
+      "ci95": [
+       -0.249,
+       0.095
+      ]
+     },
+     "date_mid": {
+      "rho": 0.114,
+      "ci95": [
+       -0.062,
+       0.285
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.25,
+      "ci95": [
+       -0.444,
+       -0.06
+      ]
+     },
+     "probe_love": {
+      "rho": -0.237,
+      "ci95": [
+       -0.398,
+       -0.066
+      ]
+     },
+     "probe_political": {
+      "rho": 0.193,
+      "ci95": [
+       -0.013,
+       0.368
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.367,
+      "ci95": [
+       0.19,
+       0.508
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.195,
+      "ci95": [
+       -0.351,
+       -0.027
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.363,
+      "ci95": [
+       -0.514,
+       -0.176
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.022,
+      "ci95": [
+       -0.15,
+       0.191
+      ]
+     },
+     "verse_share": {
+      "rho": 0.147,
+      "ci95": [
+       -0.026,
+       0.306
+      ]
+     },
+     "date_mid": {
+      "rho": -0.763,
+      "ci95": [
+       -0.839,
+       -0.655
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.151,
+      "ci95": [
+       -0.311,
+       0.021
+      ]
+     },
+     "probe_love": {
+      "rho": -0.322,
+      "ci95": [
+       -0.478,
+       -0.144
+      ]
+     },
+     "probe_political": {
+      "rho": 0.24,
+      "ci95": [
+       0.078,
+       0.393
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.55,
+      "ci95": [
+       0.412,
+       0.663
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.118,
+      "ci95": [
+       -0.273,
+       0.049
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.144,
+      "ci95": [
+       -0.301,
+       0.018
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.09,
+      "ci95": [
+       -0.272,
+       0.086
+      ]
+     },
+     "verse_share": {
+      "rho": -0.033,
+      "ci95": [
+       -0.232,
+       0.144
+      ]
+     },
+     "date_mid": {
+      "rho": -0.127,
+      "ci95": [
+       -0.293,
+       0.045
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.083,
+      "ci95": [
+       -0.288,
+       0.114
+      ]
+     },
+     "probe_love": {
+      "rho": -0.396,
+      "ci95": [
+       -0.536,
+       -0.251
+      ]
+     },
+     "probe_political": {
+      "rho": 0.232,
+      "ci95": [
+       0.073,
+       0.402
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.359,
+      "ci95": [
+       0.206,
+       0.497
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.213,
+      "ci95": [
+       -0.38,
+       -0.051
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.464,
+      "ci95": [
+       -0.591,
+       -0.283
+      ]
+     }
+    }
+   }
+  },
+  "B": {
+   "n_works": 215,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.513,
+      "ci95": [
+       0.408,
+       0.597
+      ]
+     },
+     "verse_share": {
+      "rho": -0.768,
+      "ci95": [
+       -0.812,
+       -0.718
+      ]
+     },
+     "date_mid": {
+      "rho": 0.082,
+      "ci95": [
+       -0.031,
+       0.209
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.173,
+      "ci95": [
+       -0.3,
+       -0.052
+      ]
+     },
+     "probe_love": {
+      "rho": -0.623,
+      "ci95": [
+       -0.697,
+       -0.539
+      ]
+     },
+     "probe_political": {
+      "rho": 0.301,
+      "ci95": [
+       0.181,
+       0.453
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.314,
+      "ci95": [
+       0.213,
+       0.405
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.318,
+      "ci95": [
+       0.189,
+       0.453
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.406,
+      "ci95": [
+       0.307,
+       0.52
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.055,
+      "ci95": [
+       -0.065,
+       0.179
+      ]
+     },
+     "verse_share": {
+      "rho": -0.085,
+      "ci95": [
+       -0.212,
+       0.056
+      ]
+     },
+     "date_mid": {
+      "rho": 0.495,
+      "ci95": [
+       0.372,
+       0.588
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.094,
+      "ci95": [
+       -0.053,
+       0.237
+      ]
+     },
+     "probe_love": {
+      "rho": 0.286,
+      "ci95": [
+       0.138,
+       0.419
+      ]
+     },
+     "probe_political": {
+      "rho": -0.375,
+      "ci95": [
+       -0.483,
+       -0.261
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.475,
+      "ci95": [
+       -0.591,
+       -0.37
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.173,
+      "ci95": [
+       0.042,
+       0.301
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.385,
+      "ci95": [
+       0.259,
+       0.498
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.06,
+      "ci95": [
+       -0.199,
+       0.081
+      ]
+     },
+     "verse_share": {
+      "rho": 0.258,
+      "ci95": [
+       0.137,
+       0.382
+      ]
+     },
+     "date_mid": {
+      "rho": 0.082,
+      "ci95": [
+       -0.037,
+       0.212
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.032,
+      "ci95": [
+       -0.094,
+       0.176
+      ]
+     },
+     "probe_love": {
+      "rho": -0.233,
+      "ci95": [
+       -0.373,
+       -0.092
+      ]
+     },
+     "probe_political": {
+      "rho": 0.208,
+      "ci95": [
+       0.081,
+       0.342
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.607,
+      "ci95": [
+       -0.697,
+       -0.51
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.242,
+      "ci95": [
+       0.109,
+       0.363
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.002,
+      "ci95": [
+       -0.125,
+       0.143
+      ]
+     }
+    }
+   }
+  }
+ },
+ "realism-decadentism-v5": {
+  "A": {
+   "n_works": 52,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.598,
+      "ci95": [
+       0.355,
+       0.764
+      ]
+     },
+     "verse_share": {
+      "rho": -0.757,
+      "ci95": [
+       -0.836,
+       -0.618
+      ]
+     },
+     "date_mid": {
+      "rho": -0.081,
+      "ci95": [
+       -0.36,
+       0.197
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.392,
+      "ci95": [
+       -0.642,
+       -0.115
+      ]
+     },
+     "probe_love": {
+      "rho": -0.27,
+      "ci95": [
+       -0.579,
+       0.032
+      ]
+     },
+     "probe_political": {
+      "rho": 0.152,
+      "ci95": [
+       -0.091,
+       0.394
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.292,
+      "ci95": [
+       0.009,
+       0.524
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.094,
+      "ci95": [
+       -0.189,
+       0.399
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.255,
+      "ci95": [
+       -0.008,
+       0.508
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.375,
+      "ci95": [
+       0.074,
+       0.564
+      ]
+     },
+     "verse_share": {
+      "rho": -0.563,
+      "ci95": [
+       -0.736,
+       -0.337
+      ]
+     },
+     "date_mid": {
+      "rho": 0.275,
+      "ci95": [
+       0.023,
+       0.55
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.16,
+      "ci95": [
+       -0.451,
+       0.139
+      ]
+     },
+     "probe_love": {
+      "rho": -0.223,
+      "ci95": [
+       -0.473,
+       0.014
+      ]
+     },
+     "probe_political": {
+      "rho": -0.104,
+      "ci95": [
+       -0.35,
+       0.186
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.158,
+      "ci95": [
+       -0.109,
+       0.411
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.128,
+      "ci95": [
+       -0.158,
+       0.402
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.492,
+      "ci95": [
+       0.243,
+       0.672
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.014,
+      "ci95": [
+       -0.309,
+       0.255
+      ]
+     },
+     "verse_share": {
+      "rho": -0.026,
+      "ci95": [
+       -0.277,
+       0.223
+      ]
+     },
+     "date_mid": {
+      "rho": 0.005,
+      "ci95": [
+       -0.248,
+       0.295
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.3,
+      "ci95": [
+       0.021,
+       0.551
+      ]
+     },
+     "probe_love": {
+      "rho": 0.069,
+      "ci95": [
+       -0.214,
+       0.371
+      ]
+     },
+     "probe_political": {
+      "rho": -0.08,
+      "ci95": [
+       -0.348,
+       0.174
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.056,
+      "ci95": [
+       -0.237,
+       0.314
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.133,
+      "ci95": [
+       -0.178,
+       0.435
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.131,
+      "ci95": [
+       -0.422,
+       0.204
+      ]
+     }
+    }
+   }
+  },
+  "A-verse": {
+   "n_works": 20,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.254,
+      "ci95": [
+       -0.305,
+       0.644
+      ]
+     },
+     "verse_share": {
+      "rho": -0.321,
+      "ci95": [
+       -0.661,
+       0.132
+      ]
+     },
+     "date_mid": {
+      "rho": -0.181,
+      "ci95": [
+       -0.622,
+       0.404
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.438,
+      "ci95": [
+       -0.125,
+       0.835
+      ]
+     },
+     "probe_love": {
+      "rho": 0.299,
+      "ci95": [
+       -0.221,
+       0.689
+      ]
+     },
+     "probe_political": {
+      "rho": 0.185,
+      "ci95": [
+       -0.272,
+       0.571
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.221,
+      "ci95": [
+       -0.269,
+       0.609
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.364,
+      "ci95": [
+       -0.087,
+       0.687
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.495,
+      "ci95": [
+       -0.815,
+       -0.055
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.023,
+      "ci95": [
+       -0.486,
+       0.522
+      ]
+     },
+     "verse_share": {
+      "rho": -0.048,
+      "ci95": [
+       -0.502,
+       0.513
+      ]
+     },
+     "date_mid": {
+      "rho": 0.365,
+      "ci95": [
+       -0.165,
+       0.701
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.553,
+      "ci95": [
+       0.044,
+       0.864
+      ]
+     },
+     "probe_love": {
+      "rho": 0.161,
+      "ci95": [
+       -0.386,
+       0.583
+      ]
+     },
+     "probe_political": {
+      "rho": -0.224,
+      "ci95": [
+       -0.713,
+       0.26
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.102,
+      "ci95": [
+       -0.533,
+       0.436
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.305,
+      "ci95": [
+       -0.07,
+       0.581
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.123,
+      "ci95": [
+       -0.553,
+       0.398
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.301,
+      "ci95": [
+       -0.73,
+       0.226
+      ]
+     },
+     "verse_share": {
+      "rho": -0.185,
+      "ci95": [
+       -0.633,
+       0.306
+      ]
+     },
+     "date_mid": {
+      "rho": 0.068,
+      "ci95": [
+       -0.438,
+       0.621
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.147,
+      "ci95": [
+       -0.677,
+       0.345
+      ]
+     },
+     "probe_love": {
+      "rho": -0.155,
+      "ci95": [
+       -0.586,
+       0.329
+      ]
+     },
+     "probe_political": {
+      "rho": 0.28,
+      "ci95": [
+       -0.188,
+       0.708
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.056,
+      "ci95": [
+       -0.491,
+       0.464
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.245,
+      "ci95": [
+       -0.166,
+       0.655
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.343,
+      "ci95": [
+       -0.068,
+       0.82
+      ]
+     }
+    }
+   }
+  },
+  "A-prose": {
+   "n_works": 34,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.081,
+      "ci95": [
+       -0.307,
+       0.463
+      ]
+     },
+     "verse_share": {
+      "rho": -0.009,
+      "ci95": [
+       -0.228,
+       0.197
+      ]
+     },
+     "date_mid": {
+      "rho": 0.008,
+      "ci95": [
+       -0.355,
+       0.476
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.308,
+      "ci95": [
+       -0.611,
+       0.124
+      ]
+     },
+     "probe_love": {
+      "rho": -0.03,
+      "ci95": [
+       -0.398,
+       0.332
+      ]
+     },
+     "probe_political": {
+      "rho": 0.251,
+      "ci95": [
+       -0.111,
+       0.558
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.303,
+      "ci95": [
+       -0.027,
+       0.587
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.28,
+      "ci95": [
+       -0.623,
+       0.104
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.406,
+      "ci95": [
+       -0.688,
+       -0.084
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.149,
+      "ci95": [
+       -0.513,
+       0.24
+      ]
+     },
+     "verse_share": {
+      "rho": 0.279,
+      "ci95": [
+       0.133,
+       0.489
+      ]
+     },
+     "date_mid": {
+      "rho": -0.241,
+      "ci95": [
+       -0.58,
+       0.117
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.246,
+      "ci95": [
+       -0.12,
+       0.513
+      ]
+     },
+     "probe_love": {
+      "rho": -0.061,
+      "ci95": [
+       -0.382,
+       0.273
+      ]
+     },
+     "probe_political": {
+      "rho": -0.014,
+      "ci95": [
+       -0.366,
+       0.342
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.025,
+      "ci95": [
+       -0.317,
+       0.41
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.179,
+      "ci95": [
+       -0.215,
+       0.536
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.063,
+      "ci95": [
+       -0.385,
+       0.335
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.061,
+      "ci95": [
+       -0.373,
+       0.347
+      ]
+     },
+     "verse_share": {
+      "rho": -0.099,
+      "ci95": [
+       -0.437,
+       0.294
+      ]
+     },
+     "date_mid": {
+      "rho": -0.482,
+      "ci95": [
+       -0.762,
+       -0.197
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.051,
+      "ci95": [
+       -0.287,
+       0.401
+      ]
+     },
+     "probe_love": {
+      "rho": -0.277,
+      "ci95": [
+       -0.543,
+       0.105
+      ]
+     },
+     "probe_political": {
+      "rho": -0.038,
+      "ci95": [
+       -0.39,
+       0.254
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.311,
+      "ci95": [
+       -0.59,
+       0.031
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.34,
+      "ci95": [
+       0.037,
+       0.607
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.052,
+      "ci95": [
+       -0.443,
+       0.304
+      ]
+     }
+    }
+   }
+  },
+  "B": {
+   "n_works": 52,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": -0.591,
+      "ci95": [
+       -0.757,
+       -0.401
+      ]
+     },
+     "verse_share": {
+      "rho": 0.733,
+      "ci95": [
+       0.586,
+       0.837
+      ]
+     },
+     "date_mid": {
+      "rho": -0.202,
+      "ci95": [
+       -0.451,
+       0.114
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.513,
+      "ci95": [
+       0.274,
+       0.668
+      ]
+     },
+     "probe_love": {
+      "rho": 0.403,
+      "ci95": [
+       0.202,
+       0.57
+      ]
+     },
+     "probe_political": {
+      "rho": 0.096,
+      "ci95": [
+       -0.172,
+       0.356
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.072,
+      "ci95": [
+       -0.333,
+       0.206
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.106,
+      "ci95": [
+       -0.335,
+       0.155
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.746,
+      "ci95": [
+       -0.812,
+       -0.646
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.09,
+      "ci95": [
+       -0.379,
+       0.21
+      ]
+     },
+     "verse_share": {
+      "rho": 0.102,
+      "ci95": [
+       -0.174,
+       0.345
+      ]
+     },
+     "date_mid": {
+      "rho": -0.002,
+      "ci95": [
+       -0.256,
+       0.242
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.037,
+      "ci95": [
+       -0.332,
+       0.268
+      ]
+     },
+     "probe_love": {
+      "rho": 0.654,
+      "ci95": [
+       0.482,
+       0.793
+      ]
+     },
+     "probe_political": {
+      "rho": -0.279,
+      "ci95": [
+       -0.56,
+       -0.004
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.234,
+      "ci95": [
+       -0.044,
+       0.438
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.559,
+      "ci95": [
+       -0.759,
+       -0.285
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.231,
+      "ci95": [
+       -0.508,
+       0.088
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.058,
+      "ci95": [
+       -0.267,
+       0.338
+      ]
+     },
+     "verse_share": {
+      "rho": -0.015,
+      "ci95": [
+       -0.295,
+       0.244
+      ]
+     },
+     "date_mid": {
+      "rho": 0.429,
+      "ci95": [
+       0.153,
+       0.636
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.164,
+      "ci95": [
+       -0.104,
+       0.425
+      ]
+     },
+     "probe_love": {
+      "rho": -0.098,
+      "ci95": [
+       -0.384,
+       0.202
+      ]
+     },
+     "probe_political": {
+      "rho": -0.136,
+      "ci95": [
+       -0.364,
+       0.127
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.609,
+      "ci95": [
+       -0.764,
+       -0.388
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.347,
+      "ci95": [
+       0.035,
+       0.571
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.131,
+      "ci95": [
+       -0.175,
+       0.389
+      ]
+     }
+    }
+   }
+  }
+ },
+ "global-v4": {
+  "A": {
+   "n_works": 163,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.471,
+      "ci95": [
+       0.327,
+       0.593
+      ]
+     },
+     "verse_share": {
+      "rho": -0.805,
+      "ci95": [
+       -0.845,
+       -0.747
+      ]
+     },
+     "date_mid": {
+      "rho": 0.266,
+      "ci95": [
+       0.121,
+       0.409
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.204,
+      "ci95": [
+       -0.325,
+       -0.039
+      ]
+     },
+     "probe_love": {
+      "rho": -0.609,
+      "ci95": [
+       -0.717,
+       -0.487
+      ]
+     },
+     "probe_political": {
+      "rho": 0.307,
+      "ci95": [
+       0.153,
+       0.435
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.572,
+      "ci95": [
+       0.458,
+       0.651
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.11,
+      "ci95": [
+       -0.048,
+       0.258
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.266,
+      "ci95": [
+       0.128,
+       0.399
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.071,
+      "ci95": [
+       -0.092,
+       0.231
+      ]
+     },
+     "verse_share": {
+      "rho": -0.425,
+      "ci95": [
+       -0.557,
+       -0.268
+      ]
+     },
+     "date_mid": {
+      "rho": 0.14,
+      "ci95": [
+       -0.021,
+       0.269
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.021,
+      "ci95": [
+       -0.133,
+       0.163
+      ]
+     },
+     "probe_love": {
+      "rho": -0.36,
+      "ci95": [
+       -0.495,
+       -0.212
+      ]
+     },
+     "probe_political": {
+      "rho": 0.189,
+      "ci95": [
+       0.027,
+       0.346
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.129,
+      "ci95": [
+       -0.027,
+       0.284
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.012,
+      "ci95": [
+       -0.126,
+       0.169
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.094,
+      "ci95": [
+       -0.085,
+       0.243
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.12,
+      "ci95": [
+       -0.266,
+       0.019
+      ]
+     },
+     "verse_share": {
+      "rho": 0.165,
+      "ci95": [
+       -0.006,
+       0.318
+      ]
+     },
+     "date_mid": {
+      "rho": 0.611,
+      "ci95": [
+       0.496,
+       0.693
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.062,
+      "ci95": [
+       -0.096,
+       0.207
+      ]
+     },
+     "probe_love": {
+      "rho": 0.149,
+      "ci95": [
+       -0.015,
+       0.284
+      ]
+     },
+     "probe_political": {
+      "rho": 0.068,
+      "ci95": [
+       -0.096,
+       0.226
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.121,
+      "ci95": [
+       -0.282,
+       0.055
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.058,
+      "ci95": [
+       -0.214,
+       0.115
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.159,
+      "ci95": [
+       -0.321,
+       0.003
+      ]
+     }
+    }
+   }
+  },
+  "A-verse": {
+   "n_works": 80,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.24,
+      "ci95": [
+       0.019,
+       0.424
+      ]
+     },
+     "verse_share": {
+      "rho": 0.037,
+      "ci95": [
+       -0.165,
+       0.241
+      ]
+     },
+     "date_mid": {
+      "rho": -0.349,
+      "ci95": [
+       -0.518,
+       -0.141
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.055,
+      "ci95": [
+       -0.249,
+       0.19
+      ]
+     },
+     "probe_love": {
+      "rho": 0.113,
+      "ci95": [
+       -0.096,
+       0.305
+      ]
+     },
+     "probe_political": {
+      "rho": -0.211,
+      "ci95": [
+       -0.416,
+       0.025
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.061,
+      "ci95": [
+       -0.124,
+       0.278
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.148,
+      "ci95": [
+       -0.06,
+       0.35
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.019,
+      "ci95": [
+       -0.192,
+       0.222
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.142,
+      "ci95": [
+       -0.059,
+       0.335
+      ]
+     },
+     "verse_share": {
+      "rho": -0.027,
+      "ci95": [
+       -0.251,
+       0.2
+      ]
+     },
+     "date_mid": {
+      "rho": 0.537,
+      "ci95": [
+       0.344,
+       0.678
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.028,
+      "ci95": [
+       -0.262,
+       0.23
+      ]
+     },
+     "probe_love": {
+      "rho": -0.255,
+      "ci95": [
+       -0.475,
+       -0.039
+      ]
+     },
+     "probe_political": {
+      "rho": 0.224,
+      "ci95": [
+       0.009,
+       0.406
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.005,
+      "ci95": [
+       -0.191,
+       0.24
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.018,
+      "ci95": [
+       -0.191,
+       0.241
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.097,
+      "ci95": [
+       -0.11,
+       0.315
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.127,
+      "ci95": [
+       -0.143,
+       0.327
+      ]
+     },
+     "verse_share": {
+      "rho": 0.043,
+      "ci95": [
+       -0.178,
+       0.27
+      ]
+     },
+     "date_mid": {
+      "rho": -0.247,
+      "ci95": [
+       -0.462,
+       -0.032
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.106,
+      "ci95": [
+       -0.328,
+       0.099
+      ]
+     },
+     "probe_love": {
+      "rho": -0.214,
+      "ci95": [
+       -0.418,
+       -0.005
+      ]
+     },
+     "probe_political": {
+      "rho": -0.208,
+      "ci95": [
+       -0.431,
+       0.017
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.011,
+      "ci95": [
+       -0.221,
+       0.283
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.043,
+      "ci95": [
+       -0.285,
+       0.2
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.175,
+      "ci95": [
+       -0.019,
+       0.375
+      ]
+     }
+    }
+   }
+  },
+  "A-prose": {
+   "n_works": 93,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.203,
+      "ci95": [
+       0.002,
+       0.409
+      ]
+     },
+     "verse_share": {
+      "rho": -0.105,
+      "ci95": [
+       -0.304,
+       0.073
+      ]
+     },
+     "date_mid": {
+      "rho": 0.381,
+      "ci95": [
+       0.229,
+       0.547
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.209,
+      "ci95": [
+       -0.394,
+       0.015
+      ]
+     },
+     "probe_love": {
+      "rho": -0.25,
+      "ci95": [
+       -0.437,
+       -0.057
+      ]
+     },
+     "probe_political": {
+      "rho": 0.123,
+      "ci95": [
+       -0.101,
+       0.348
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.281,
+      "ci95": [
+       0.101,
+       0.471
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.146,
+      "ci95": [
+       -0.345,
+       0.076
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.295,
+      "ci95": [
+       -0.482,
+       -0.079
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.106,
+      "ci95": [
+       -0.121,
+       0.298
+      ]
+     },
+     "verse_share": {
+      "rho": 0.135,
+      "ci95": [
+       -0.054,
+       0.316
+      ]
+     },
+     "date_mid": {
+      "rho": -0.518,
+      "ci95": [
+       -0.643,
+       -0.351
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.002,
+      "ci95": [
+       -0.197,
+       0.195
+      ]
+     },
+     "probe_love": {
+      "rho": 0.157,
+      "ci95": [
+       -0.045,
+       0.356
+      ]
+     },
+     "probe_political": {
+      "rho": -0.062,
+      "ci95": [
+       -0.293,
+       0.151
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.096,
+      "ci95": [
+       -0.153,
+       0.273
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.021,
+      "ci95": [
+       -0.178,
+       0.211
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.396,
+      "ci95": [
+       0.214,
+       0.567
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.057,
+      "ci95": [
+       -0.235,
+       0.148
+      ]
+     },
+     "verse_share": {
+      "rho": -0.076,
+      "ci95": [
+       -0.264,
+       0.144
+      ]
+     },
+     "date_mid": {
+      "rho": -0.162,
+      "ci95": [
+       -0.391,
+       0.097
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.054,
+      "ci95": [
+       -0.266,
+       0.148
+      ]
+     },
+     "probe_love": {
+      "rho": -0.46,
+      "ci95": [
+       -0.61,
+       -0.305
+      ]
+     },
+     "probe_political": {
+      "rho": 0.177,
+      "ci95": [
+       -0.028,
+       0.355
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.461,
+      "ci95": [
+       0.256,
+       0.639
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.186,
+      "ci95": [
+       -0.369,
+       0.05
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.386,
+      "ci95": [
+       -0.53,
+       -0.212
+      ]
+     }
+    }
+   }
+  },
+  "B": {
+   "n_works": 163,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.496,
+      "ci95": [
+       0.395,
+       0.611
+      ]
+     },
+     "verse_share": {
+      "rho": -0.771,
+      "ci95": [
+       -0.817,
+       -0.714
+      ]
+     },
+     "date_mid": {
+      "rho": 0.065,
+      "ci95": [
+       -0.092,
+       0.206
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.144,
+      "ci95": [
+       -0.281,
+       0.028
+      ]
+     },
+     "probe_love": {
+      "rho": -0.675,
+      "ci95": [
+       -0.757,
+       -0.578
+      ]
+     },
+     "probe_political": {
+      "rho": 0.383,
+      "ci95": [
+       0.241,
+       0.516
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.445,
+      "ci95": [
+       0.333,
+       0.548
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.297,
+      "ci95": [
+       0.137,
+       0.428
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.351,
+      "ci95": [
+       0.224,
+       0.485
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.059,
+      "ci95": [
+       -0.195,
+       0.077
+      ]
+     },
+     "verse_share": {
+      "rho": -0.16,
+      "ci95": [
+       -0.312,
+       0.006
+      ]
+     },
+     "date_mid": {
+      "rho": -0.006,
+      "ci95": [
+       -0.157,
+       0.139
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.052,
+      "ci95": [
+       -0.131,
+       0.214
+      ]
+     },
+     "probe_love": {
+      "rho": 0.079,
+      "ci95": [
+       -0.07,
+       0.282
+      ]
+     },
+     "probe_political": {
+      "rho": -0.174,
+      "ci95": [
+       -0.319,
+       0.016
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.714,
+      "ci95": [
+       0.609,
+       0.784
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.305,
+      "ci95": [
+       -0.438,
+       -0.148
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.159,
+      "ci95": [
+       -0.294,
+       -0.009
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.126,
+      "ci95": [
+       -0.282,
+       0.082
+      ]
+     },
+     "verse_share": {
+      "rho": 0.224,
+      "ci95": [
+       0.077,
+       0.369
+      ]
+     },
+     "date_mid": {
+      "rho": 0.082,
+      "ci95": [
+       -0.092,
+       0.237
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.026,
+      "ci95": [
+       -0.118,
+       0.176
+      ]
+     },
+     "probe_love": {
+      "rho": -0.277,
+      "ci95": [
+       -0.396,
+       -0.146
+      ]
+     },
+     "probe_political": {
+      "rho": 0.31,
+      "ci95": [
+       0.19,
+       0.447
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.006,
+      "ci95": [
+       -0.166,
+       0.144
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.175,
+      "ci95": [
+       -0.307,
+       -0.017
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.32,
+      "ci95": [
+       -0.446,
+       -0.157
+      ]
+     }
+    }
+   }
+  }
+ },
+ "romanticism-v4": {
+  "A": {
+   "n_works": 39,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.524,
+      "ci95": [
+       0.173,
+       0.764
+      ]
+     },
+     "verse_share": {
+      "rho": -0.806,
+      "ci95": [
+       -0.867,
+       -0.674
+      ]
+     },
+     "date_mid": {
+      "rho": 0.338,
+      "ci95": [
+       0.026,
+       0.597
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.183,
+      "ci95": [
+       -0.513,
+       0.187
+      ]
+     },
+     "probe_love": {
+      "rho": -0.631,
+      "ci95": [
+       -0.854,
+       -0.313
+      ]
+     },
+     "probe_political": {
+      "rho": 0.315,
+      "ci95": [
+       -0.109,
+       0.618
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.774,
+      "ci95": [
+       0.57,
+       0.89
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.289,
+      "ci95": [
+       -0.051,
+       0.591
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.155,
+      "ci95": [
+       -0.157,
+       0.511
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.137,
+      "ci95": [
+       -0.215,
+       0.476
+      ]
+     },
+     "verse_share": {
+      "rho": -0.433,
+      "ci95": [
+       -0.677,
+       -0.153
+      ]
+     },
+     "date_mid": {
+      "rho": 0.204,
+      "ci95": [
+       -0.124,
+       0.528
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.112,
+      "ci95": [
+       -0.259,
+       0.471
+      ]
+     },
+     "probe_love": {
+      "rho": -0.298,
+      "ci95": [
+       -0.584,
+       0.005
+      ]
+     },
+     "probe_political": {
+      "rho": 0.168,
+      "ci95": [
+       -0.151,
+       0.48
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.409,
+      "ci95": [
+       0.084,
+       0.684
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.02,
+      "ci95": [
+       -0.359,
+       0.294
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.173,
+      "ci95": [
+       -0.5,
+       0.204
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.153,
+      "ci95": [
+       -0.465,
+       0.153
+      ]
+     },
+     "verse_share": {
+      "rho": -0.008,
+      "ci95": [
+       -0.33,
+       0.303
+      ]
+     },
+     "date_mid": {
+      "rho": 0.036,
+      "ci95": [
+       -0.321,
+       0.358
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.231,
+      "ci95": [
+       -0.119,
+       0.57
+      ]
+     },
+     "probe_love": {
+      "rho": 0.524,
+      "ci95": [
+       0.259,
+       0.723
+      ]
+     },
+     "probe_political": {
+      "rho": 0.117,
+      "ci95": [
+       -0.238,
+       0.451
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.267,
+      "ci95": [
+       -0.598,
+       0.076
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.308,
+      "ci95": [
+       0.001,
+       0.628
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.421,
+      "ci95": [
+       0.096,
+       0.703
+      ]
+     }
+    }
+   }
+  },
+  "A-verse": {
+   "n_works": 16,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": -0.215,
+      "ci95": [
+       -0.645,
+       0.206
+      ]
+     },
+     "verse_share": {
+      "rho": -0.028,
+      "ci95": [
+       -0.334,
+       0.198
+      ]
+     },
+     "date_mid": {
+      "rho": 0.134,
+      "ci95": [
+       -0.405,
+       0.603
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.359,
+      "ci95": [
+       -0.345,
+       0.773
+      ]
+     },
+     "probe_love": {
+      "rho": 0.279,
+      "ci95": [
+       -0.194,
+       0.657
+      ]
+     },
+     "probe_political": {
+      "rho": 0.379,
+      "ci95": [
+       -0.112,
+       0.818
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.162,
+      "ci95": [
+       -0.694,
+       0.378
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.071,
+      "ci95": [
+       -0.42,
+       0.693
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.094,
+      "ci95": [
+       -0.509,
+       0.417
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.05,
+      "ci95": [
+       -0.563,
+       0.452
+      ]
+     },
+     "verse_share": {
+      "rho": -0.196,
+      "ci95": [
+       -0.507,
+       0.028
+      ]
+     },
+     "date_mid": {
+      "rho": 0.525,
+      "ci95": [
+       0.074,
+       0.818
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.253,
+      "ci95": [
+       -0.301,
+       0.754
+      ]
+     },
+     "probe_love": {
+      "rho": 0.262,
+      "ci95": [
+       -0.385,
+       0.795
+      ]
+     },
+     "probe_political": {
+      "rho": 0.3,
+      "ci95": [
+       -0.434,
+       0.757
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.738,
+      "ci95": [
+       0.303,
+       0.919
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.371,
+      "ci95": [
+       -0.196,
+       0.767
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.538,
+      "ci95": [
+       0.043,
+       0.83
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.053,
+      "ci95": [
+       -0.549,
+       0.572
+      ]
+     },
+     "verse_share": {
+      "rho": -0.084,
+      "ci95": [
+       -0.368,
+       0.158
+      ]
+     },
+     "date_mid": {
+      "rho": 0.094,
+      "ci95": [
+       -0.474,
+       0.606
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.3,
+      "ci95": [
+       -0.253,
+       0.795
+      ]
+     },
+     "probe_love": {
+      "rho": 0.091,
+      "ci95": [
+       -0.441,
+       0.571
+      ]
+     },
+     "probe_political": {
+      "rho": -0.229,
+      "ci95": [
+       -0.812,
+       0.416
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.112,
+      "ci95": [
+       -0.656,
+       0.442
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.109,
+      "ci95": [
+       -0.606,
+       0.438
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.085,
+      "ci95": [
+       -0.491,
+       0.6
+      ]
+     }
+    }
+   }
+  },
+  "A-prose": {
+   "n_works": 24,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.179,
+      "ci95": [
+       -0.262,
+       0.575
+      ]
+     },
+     "verse_share": {
+      "rho": -0.092,
+      "ci95": [
+       -0.325,
+       0.128
+      ]
+     },
+     "date_mid": {
+      "rho": 0.032,
+      "ci95": [
+       -0.372,
+       0.454
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.181,
+      "ci95": [
+       -0.573,
+       0.198
+      ]
+     },
+     "probe_love": {
+      "rho": -0.763,
+      "ci95": [
+       -0.905,
+       -0.493
+      ]
+     },
+     "probe_political": {
+      "rho": 0.557,
+      "ci95": [
+       0.185,
+       0.855
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.59,
+      "ci95": [
+       0.281,
+       0.784
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.298,
+      "ci95": [
+       -0.618,
+       0.109
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.662,
+      "ci95": [
+       -0.884,
+       -0.353
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.125,
+      "ci95": [
+       -0.621,
+       0.356
+      ]
+     },
+     "verse_share": {
+      "rho": -0.3,
+      "ci95": [
+       -0.522,
+       -0.075
+      ]
+     },
+     "date_mid": {
+      "rho": -0.051,
+      "ci95": [
+       -0.522,
+       0.401
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.009,
+      "ci95": [
+       -0.484,
+       0.479
+      ]
+     },
+     "probe_love": {
+      "rho": -0.497,
+      "ci95": [
+       -0.73,
+       -0.18
+      ]
+     },
+     "probe_political": {
+      "rho": -0.009,
+      "ci95": [
+       -0.421,
+       0.376
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.67,
+      "ci95": [
+       0.315,
+       0.836
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.436,
+      "ci95": [
+       -0.711,
+       -0.014
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.517,
+      "ci95": [
+       -0.8,
+       -0.119
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.185,
+      "ci95": [
+       -0.25,
+       0.568
+      ]
+     },
+     "verse_share": {
+      "rho": 0.024,
+      "ci95": [
+       -0.195,
+       0.231
+      ]
+     },
+     "date_mid": {
+      "rho": -0.035,
+      "ci95": [
+       -0.46,
+       0.428
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.021,
+      "ci95": [
+       -0.433,
+       0.446
+      ]
+     },
+     "probe_love": {
+      "rho": -0.005,
+      "ci95": [
+       -0.351,
+       0.453
+      ]
+     },
+     "probe_political": {
+      "rho": -0.339,
+      "ci95": [
+       -0.677,
+       0.119
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.05,
+      "ci95": [
+       -0.495,
+       0.362
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.021,
+      "ci95": [
+       -0.46,
+       0.397
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.299,
+      "ci95": [
+       -0.267,
+       0.617
+      ]
+     }
+    }
+   }
+  },
+  "B": {
+   "n_works": 39,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.682,
+      "ci95": [
+       0.429,
+       0.85
+      ]
+     },
+     "verse_share": {
+      "rho": -0.831,
+      "ci95": [
+       -0.874,
+       -0.692
+      ]
+     },
+     "date_mid": {
+      "rho": 0.453,
+      "ci95": [
+       0.208,
+       0.693
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.226,
+      "ci95": [
+       -0.54,
+       0.124
+      ]
+     },
+     "probe_love": {
+      "rho": -0.781,
+      "ci95": [
+       -0.905,
+       -0.571
+      ]
+     },
+     "probe_political": {
+      "rho": 0.229,
+      "ci95": [
+       -0.125,
+       0.563
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.727,
+      "ci95": [
+       0.508,
+       0.822
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.262,
+      "ci95": [
+       -0.031,
+       0.534
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.135,
+      "ci95": [
+       -0.223,
+       0.485
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.217,
+      "ci95": [
+       -0.109,
+       0.477
+      ]
+     },
+     "verse_share": {
+      "rho": -0.231,
+      "ci95": [
+       -0.559,
+       0.073
+      ]
+     },
+     "date_mid": {
+      "rho": 0.09,
+      "ci95": [
+       -0.244,
+       0.413
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.163,
+      "ci95": [
+       -0.461,
+       0.175
+      ]
+     },
+     "probe_love": {
+      "rho": 0.197,
+      "ci95": [
+       -0.141,
+       0.475
+      ]
+     },
+     "probe_political": {
+      "rho": -0.322,
+      "ci95": [
+       -0.594,
+       -0.02
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.332,
+      "ci95": [
+       -0.623,
+       0.032
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.374,
+      "ci95": [
+       0.082,
+       0.603
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.576,
+      "ci95": [
+       0.277,
+       0.761
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.048,
+      "ci95": [
+       -0.287,
+       0.329
+      ]
+     },
+     "verse_share": {
+      "rho": -0.315,
+      "ci95": [
+       -0.603,
+       0.006
+      ]
+     },
+     "date_mid": {
+      "rho": 0.162,
+      "ci95": [
+       -0.151,
+       0.444
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.319,
+      "ci95": [
+       -0.017,
+       0.575
+      ]
+     },
+     "probe_love": {
+      "rho": 0.256,
+      "ci95": [
+       -0.067,
+       0.544
+      ]
+     },
+     "probe_political": {
+      "rho": -0.5,
+      "ci95": [
+       -0.747,
+       -0.147
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.372,
+      "ci95": [
+       0.041,
+       0.626
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.01,
+      "ci95": [
+       -0.277,
+       0.301
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.051,
+      "ci95": [
+       -0.24,
+       0.345
+      ]
+     }
+    }
+   }
+  }
+ },
+ "global-v3": {
+  "A": {
+   "n_works": 124,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.473,
+      "ci95": [
+       0.323,
+       0.595
+      ]
+     },
+     "verse_share": {
+      "rho": -0.813,
+      "ci95": [
+       -0.857,
+       -0.736
+      ]
+     },
+     "date_mid": {
+      "rho": 0.204,
+      "ci95": [
+       0.037,
+       0.369
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.257,
+      "ci95": [
+       -0.39,
+       -0.089
+      ]
+     },
+     "probe_love": {
+      "rho": -0.612,
+      "ci95": [
+       -0.727,
+       -0.488
+      ]
+     },
+     "probe_political": {
+      "rho": 0.277,
+      "ci95": [
+       0.114,
+       0.427
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.529,
+      "ci95": [
+       0.407,
+       0.646
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.091,
+      "ci95": [
+       -0.083,
+       0.258
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.293,
+      "ci95": [
+       0.131,
+       0.455
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.049,
+      "ci95": [
+       -0.115,
+       0.236
+      ]
+     },
+     "verse_share": {
+      "rho": -0.428,
+      "ci95": [
+       -0.551,
+       -0.263
+      ]
+     },
+     "date_mid": {
+      "rho": 0.024,
+      "ci95": [
+       -0.16,
+       0.161
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.054,
+      "ci95": [
+       -0.258,
+       0.126
+      ]
+     },
+     "probe_love": {
+      "rho": -0.368,
+      "ci95": [
+       -0.485,
+       -0.217
+      ]
+     },
+     "probe_political": {
+      "rho": 0.167,
+      "ci95": [
+       -0.062,
+       0.34
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.102,
+      "ci95": [
+       -0.08,
+       0.277
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.051,
+      "ci95": [
+       -0.128,
+       0.25
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.167,
+      "ci95": [
+       -0.009,
+       0.335
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.135,
+      "ci95": [
+       -0.322,
+       0.039
+      ]
+     },
+     "verse_share": {
+      "rho": 0.16,
+      "ci95": [
+       -0.017,
+       0.322
+      ]
+     },
+     "date_mid": {
+      "rho": 0.504,
+      "ci95": [
+       0.358,
+       0.649
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.124,
+      "ci95": [
+       -0.285,
+       0.048
+      ]
+     },
+     "probe_love": {
+      "rho": 0.131,
+      "ci95": [
+       -0.033,
+       0.272
+      ]
+     },
+     "probe_political": {
+      "rho": -0.054,
+      "ci95": [
+       -0.243,
+       0.161
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.027,
+      "ci95": [
+       -0.168,
+       0.224
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.132,
+      "ci95": [
+       -0.322,
+       0.054
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.295,
+      "ci95": [
+       -0.451,
+       -0.105
+      ]
+     }
+    }
+   }
+  },
+  "A-verse": {
+   "n_works": 64,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": -0.209,
+      "ci95": [
+       -0.448,
+       0.032
+      ]
+     },
+     "verse_share": {
+      "rho": -0.082,
+      "ci95": [
+       -0.339,
+       0.164
+      ]
+     },
+     "date_mid": {
+      "rho": 0.107,
+      "ci95": [
+       -0.154,
+       0.36
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.147,
+      "ci95": [
+       -0.408,
+       0.127
+      ]
+     },
+     "probe_love": {
+      "rho": -0.085,
+      "ci95": [
+       -0.31,
+       0.184
+      ]
+     },
+     "probe_political": {
+      "rho": 0.061,
+      "ci95": [
+       -0.259,
+       0.297
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.041,
+      "ci95": [
+       -0.221,
+       0.273
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.111,
+      "ci95": [
+       -0.33,
+       0.185
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.017,
+      "ci95": [
+       -0.269,
+       0.264
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.222,
+      "ci95": [
+       0.013,
+       0.448
+      ]
+     },
+     "verse_share": {
+      "rho": -0.048,
+      "ci95": [
+       -0.284,
+       0.183
+      ]
+     },
+     "date_mid": {
+      "rho": 0.502,
+      "ci95": [
+       0.297,
+       0.654
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.181,
+      "ci95": [
+       -0.414,
+       0.07
+      ]
+     },
+     "probe_love": {
+      "rho": -0.312,
+      "ci95": [
+       -0.55,
+       -0.058
+      ]
+     },
+     "probe_political": {
+      "rho": 0.168,
+      "ci95": [
+       -0.102,
+       0.413
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.029,
+      "ci95": [
+       -0.311,
+       0.259
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.025,
+      "ci95": [
+       -0.221,
+       0.265
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.006,
+      "ci95": [
+       -0.27,
+       0.277
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.168,
+      "ci95": [
+       -0.081,
+       0.43
+      ]
+     },
+     "verse_share": {
+      "rho": 0.012,
+      "ci95": [
+       -0.24,
+       0.261
+      ]
+     },
+     "date_mid": {
+      "rho": -0.405,
+      "ci95": [
+       -0.633,
+       -0.163
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.174,
+      "ci95": [
+       -0.429,
+       0.14
+      ]
+     },
+     "probe_love": {
+      "rho": -0.242,
+      "ci95": [
+       -0.473,
+       0.001
+      ]
+     },
+     "probe_political": {
+      "rho": -0.169,
+      "ci95": [
+       -0.44,
+       0.072
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.113,
+      "ci95": [
+       -0.355,
+       0.153
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.005,
+      "ci95": [
+       -0.285,
+       0.257
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.245,
+      "ci95": [
+       -0.012,
+       0.47
+      ]
+     }
+    }
+   }
+  },
+  "A-prose": {
+   "n_works": 69,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.195,
+      "ci95": [
+       -0.053,
+       0.445
+      ]
+     },
+     "verse_share": {
+      "rho": -0.1,
+      "ci95": [
+       -0.295,
+       0.103
+      ]
+     },
+     "date_mid": {
+      "rho": 0.351,
+      "ci95": [
+       0.077,
+       0.539
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.259,
+      "ci95": [
+       -0.499,
+       -0.015
+      ]
+     },
+     "probe_love": {
+      "rho": -0.155,
+      "ci95": [
+       -0.367,
+       0.066
+      ]
+     },
+     "probe_political": {
+      "rho": 0.024,
+      "ci95": [
+       -0.199,
+       0.284
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.313,
+      "ci95": [
+       0.059,
+       0.544
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.17,
+      "ci95": [
+       -0.396,
+       0.052
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.234,
+      "ci95": [
+       -0.455,
+       0.005
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.117,
+      "ci95": [
+       -0.349,
+       0.153
+      ]
+     },
+     "verse_share": {
+      "rho": -0.077,
+      "ci95": [
+       -0.296,
+       0.152
+      ]
+     },
+     "date_mid": {
+      "rho": 0.296,
+      "ci95": [
+       0.054,
+       0.477
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.121,
+      "ci95": [
+       -0.365,
+       0.099
+      ]
+     },
+     "probe_love": {
+      "rho": -0.173,
+      "ci95": [
+       -0.372,
+       0.073
+      ]
+     },
+     "probe_political": {
+      "rho": 0.026,
+      "ci95": [
+       -0.227,
+       0.274
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.045,
+      "ci95": [
+       -0.322,
+       0.205
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.056,
+      "ci95": [
+       -0.317,
+       0.163
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.338,
+      "ci95": [
+       -0.572,
+       -0.09
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.024,
+      "ci95": [
+       -0.253,
+       0.229
+      ]
+     },
+     "verse_share": {
+      "rho": -0.16,
+      "ci95": [
+       -0.356,
+       0.037
+      ]
+     },
+     "date_mid": {
+      "rho": 0.178,
+      "ci95": [
+       -0.102,
+       0.403
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.103,
+      "ci95": [
+       -0.128,
+       0.332
+      ]
+     },
+     "probe_love": {
+      "rho": -0.383,
+      "ci95": [
+       -0.555,
+       -0.179
+      ]
+     },
+     "probe_political": {
+      "rho": 0.195,
+      "ci95": [
+       -0.06,
+       0.398
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.265,
+      "ci95": [
+       0.011,
+       0.498
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.071,
+      "ci95": [
+       -0.146,
+       0.319
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.393,
+      "ci95": [
+       -0.562,
+       -0.176
+      ]
+     }
+    }
+   }
+  },
+  "B": {
+   "n_works": 124,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.4,
+      "ci95": [
+       0.236,
+       0.528
+      ]
+     },
+     "verse_share": {
+      "rho": -0.735,
+      "ci95": [
+       -0.799,
+       -0.666
+      ]
+     },
+     "date_mid": {
+      "rho": -0.027,
+      "ci95": [
+       -0.206,
+       0.169
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.097,
+      "ci95": [
+       -0.25,
+       0.113
+      ]
+     },
+     "probe_love": {
+      "rho": -0.648,
+      "ci95": [
+       -0.746,
+       -0.503
+      ]
+     },
+     "probe_political": {
+      "rho": 0.437,
+      "ci95": [
+       0.267,
+       0.592
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.346,
+      "ci95": [
+       0.201,
+       0.473
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.33,
+      "ci95": [
+       0.156,
+       0.486
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.437,
+      "ci95": [
+       0.306,
+       0.564
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.003,
+      "ci95": [
+       -0.189,
+       0.18
+      ]
+     },
+     "verse_share": {
+      "rho": -0.252,
+      "ci95": [
+       -0.437,
+       -0.086
+      ]
+     },
+     "date_mid": {
+      "rho": -0.03,
+      "ci95": [
+       -0.208,
+       0.143
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.015,
+      "ci95": [
+       -0.171,
+       0.197
+      ]
+     },
+     "probe_love": {
+      "rho": 0.053,
+      "ci95": [
+       -0.126,
+       0.251
+      ]
+     },
+     "probe_political": {
+      "rho": -0.156,
+      "ci95": [
+       -0.332,
+       0.046
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.766,
+      "ci95": [
+       0.67,
+       0.837
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.3,
+      "ci95": [
+       -0.463,
+       -0.121
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.014,
+      "ci95": [
+       -0.171,
+       0.16
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.059,
+      "ci95": [
+       -0.223,
+       0.114
+      ]
+     },
+     "verse_share": {
+      "rho": 0.163,
+      "ci95": [
+       -0.012,
+       0.321
+      ]
+     },
+     "date_mid": {
+      "rho": 0.217,
+      "ci95": [
+       0.044,
+       0.375
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.031,
+      "ci95": [
+       -0.167,
+       0.224
+      ]
+     },
+     "probe_love": {
+      "rho": -0.242,
+      "ci95": [
+       -0.395,
+       -0.096
+      ]
+     },
+     "probe_political": {
+      "rho": 0.176,
+      "ci95": [
+       0.015,
+       0.355
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.023,
+      "ci95": [
+       -0.142,
+       0.19
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.226,
+      "ci95": [
+       -0.395,
+       -0.028
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.276,
+      "ci95": [
+       -0.426,
+       -0.124
+      ]
+     }
+    }
+   }
+  }
+ },
+ "baroque-enlightenment-v3": {
+  "A": {
+   "n_works": 44,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.532,
+      "ci95": [
+       0.265,
+       0.699
+      ]
+     },
+     "verse_share": {
+      "rho": -0.714,
+      "ci95": [
+       -0.86,
+       -0.525
+      ]
+     },
+     "date_mid": {
+      "rho": -0.152,
+      "ci95": [
+       -0.463,
+       0.148
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.048,
+      "ci95": [
+       -0.364,
+       0.275
+      ]
+     },
+     "probe_love": {
+      "rho": -0.524,
+      "ci95": [
+       -0.721,
+       -0.274
+      ]
+     },
+     "probe_political": {
+      "rho": 0.191,
+      "ci95": [
+       -0.086,
+       0.491
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.699,
+      "ci95": [
+       0.525,
+       0.818
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.091,
+      "ci95": [
+       -0.201,
+       0.397
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.305,
+      "ci95": [
+       -0.009,
+       0.547
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.047,
+      "ci95": [
+       -0.253,
+       0.362
+      ]
+     },
+     "verse_share": {
+      "rho": -0.603,
+      "ci95": [
+       -0.78,
+       -0.36
+      ]
+     },
+     "date_mid": {
+      "rho": 0.13,
+      "ci95": [
+       -0.136,
+       0.37
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.248,
+      "ci95": [
+       -0.555,
+       0.101
+      ]
+     },
+     "probe_love": {
+      "rho": -0.394,
+      "ci95": [
+       -0.66,
+       -0.095
+      ]
+     },
+     "probe_political": {
+      "rho": 0.291,
+      "ci95": [
+       0.013,
+       0.556
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.245,
+      "ci95": [
+       -0.091,
+       0.536
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.018,
+      "ci95": [
+       -0.281,
+       0.264
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.043,
+      "ci95": [
+       -0.271,
+       0.32
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.339,
+      "ci95": [
+       -0.571,
+       -0.082
+      ]
+     },
+     "verse_share": {
+      "rho": 0.157,
+      "ci95": [
+       -0.181,
+       0.467
+      ]
+     },
+     "date_mid": {
+      "rho": 0.339,
+      "ci95": [
+       0.047,
+       0.583
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.299,
+      "ci95": [
+       0.029,
+       0.565
+      ]
+     },
+     "probe_love": {
+      "rho": 0.217,
+      "ci95": [
+       -0.053,
+       0.486
+      ]
+     },
+     "probe_political": {
+      "rho": 0.211,
+      "ci95": [
+       -0.108,
+       0.514
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.102,
+      "ci95": [
+       -0.25,
+       0.422
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.122,
+      "ci95": [
+       -0.169,
+       0.361
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.236,
+      "ci95": [
+       -0.556,
+       0.174
+      ]
+     }
+    }
+   }
+  },
+  "A-verse": {
+   "n_works": 20,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": -0.395,
+      "ci95": [
+       -0.743,
+       0.067
+      ]
+     },
+     "verse_share": {
+      "rho": 0.058,
+      "ci95": [
+       -0.396,
+       0.467
+      ]
+     },
+     "date_mid": {
+      "rho": 0.34,
+      "ci95": [
+       -0.161,
+       0.685
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.15,
+      "ci95": [
+       -0.351,
+       0.553
+      ]
+     },
+     "probe_love": {
+      "rho": 0.251,
+      "ci95": [
+       -0.238,
+       0.643
+      ]
+     },
+     "probe_political": {
+      "rho": 0.296,
+      "ci95": [
+       -0.117,
+       0.72
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.162,
+      "ci95": [
+       -0.611,
+       0.356
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.06,
+      "ci95": [
+       -0.44,
+       0.503
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.137,
+      "ci95": [
+       -0.637,
+       0.36
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.743,
+      "ci95": [
+       0.426,
+       0.914
+      ]
+     },
+     "verse_share": {
+      "rho": -0.287,
+      "ci95": [
+       -0.653,
+       0.304
+      ]
+     },
+     "date_mid": {
+      "rho": -0.102,
+      "ci95": [
+       -0.517,
+       0.426
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.514,
+      "ci95": [
+       -0.795,
+       -0.055
+      ]
+     },
+     "probe_love": {
+      "rho": -0.774,
+      "ci95": [
+       -0.907,
+       -0.495
+      ]
+     },
+     "probe_political": {
+      "rho": -0.018,
+      "ci95": [
+       -0.511,
+       0.434
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.293,
+      "ci95": [
+       -0.734,
+       0.185
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.072,
+      "ci95": [
+       -0.595,
+       0.393
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.075,
+      "ci95": [
+       -0.392,
+       0.554
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.078,
+      "ci95": [
+       -0.459,
+       0.425
+      ]
+     },
+     "verse_share": {
+      "rho": -0.375,
+      "ci95": [
+       -0.658,
+       0.012
+      ]
+     },
+     "date_mid": {
+      "rho": 0.047,
+      "ci95": [
+       -0.516,
+       0.586
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.23,
+      "ci95": [
+       -0.245,
+       0.62
+      ]
+     },
+     "probe_love": {
+      "rho": -0.143,
+      "ci95": [
+       -0.574,
+       0.371
+      ]
+     },
+     "probe_political": {
+      "rho": 0.056,
+      "ci95": [
+       -0.444,
+       0.531
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.558,
+      "ci95": [
+       0.09,
+       0.82
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.131,
+      "ci95": [
+       -0.394,
+       0.577
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.275,
+      "ci95": [
+       -0.638,
+       0.208
+      ]
+     }
+    }
+   }
+  },
+  "A-prose": {
+   "n_works": 27,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.266,
+      "ci95": [
+       -0.126,
+       0.64
+      ]
+     },
+     "verse_share": {
+      "rho": -0.239,
+      "ci95": [
+       -0.496,
+       0.127
+      ]
+     },
+     "date_mid": {
+      "rho": -0.032,
+      "ci95": [
+       -0.508,
+       0.347
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.183,
+      "ci95": [
+       -0.205,
+       0.575
+      ]
+     },
+     "probe_love": {
+      "rho": -0.274,
+      "ci95": [
+       -0.554,
+       0.085
+      ]
+     },
+     "probe_political": {
+      "rho": 0.1,
+      "ci95": [
+       -0.384,
+       0.5
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.387,
+      "ci95": [
+       -0.001,
+       0.684
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.053,
+      "ci95": [
+       -0.374,
+       0.475
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.09,
+      "ci95": [
+       -0.313,
+       0.463
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.178,
+      "ci95": [
+       -0.539,
+       0.18
+      ]
+     },
+     "verse_share": {
+      "rho": -0.168,
+      "ci95": [
+       -0.501,
+       0.203
+      ]
+     },
+     "date_mid": {
+      "rho": 0.393,
+      "ci95": [
+       -0.041,
+       0.706
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.056,
+      "ci95": [
+       -0.417,
+       0.472
+      ]
+     },
+     "probe_love": {
+      "rho": -0.044,
+      "ci95": [
+       -0.467,
+       0.374
+      ]
+     },
+     "probe_political": {
+      "rho": 0.25,
+      "ci95": [
+       -0.127,
+       0.595
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.016,
+      "ci95": [
+       -0.416,
+       0.38
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.025,
+      "ci95": [
+       -0.352,
+       0.376
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.215,
+      "ci95": [
+       -0.551,
+       0.211
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.063,
+      "ci95": [
+       -0.4,
+       0.354
+      ]
+     },
+     "verse_share": {
+      "rho": 0.026,
+      "ci95": [
+       -0.455,
+       0.501
+      ]
+     },
+     "date_mid": {
+      "rho": 0.043,
+      "ci95": [
+       -0.392,
+       0.362
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.223,
+      "ci95": [
+       -0.525,
+       0.127
+      ]
+     },
+     "probe_love": {
+      "rho": -0.238,
+      "ci95": [
+       -0.588,
+       0.187
+      ]
+     },
+     "probe_political": {
+      "rho": 0.024,
+      "ci95": [
+       -0.316,
+       0.366
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.044,
+      "ci95": [
+       -0.328,
+       0.498
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.048,
+      "ci95": [
+       -0.407,
+       0.337
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.198,
+      "ci95": [
+       -0.535,
+       0.171
+      ]
+     }
+    }
+   }
+  },
+  "B": {
+   "n_works": 44,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": -0.455,
+      "ci95": [
+       -0.644,
+       -0.207
+      ]
+     },
+     "verse_share": {
+      "rho": 0.679,
+      "ci95": [
+       0.479,
+       0.835
+      ]
+     },
+     "date_mid": {
+      "rho": 0.226,
+      "ci95": [
+       -0.055,
+       0.558
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.062,
+      "ci95": [
+       -0.212,
+       0.405
+      ]
+     },
+     "probe_love": {
+      "rho": 0.507,
+      "ci95": [
+       0.205,
+       0.731
+      ]
+     },
+     "probe_political": {
+      "rho": -0.256,
+      "ci95": [
+       -0.57,
+       0.06
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.759,
+      "ci95": [
+       -0.856,
+       -0.617
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.12,
+      "ci95": [
+       -0.396,
+       0.199
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.331,
+      "ci95": [
+       -0.613,
+       0.003
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.319,
+      "ci95": [
+       0.054,
+       0.56
+      ]
+     },
+     "verse_share": {
+      "rho": -0.402,
+      "ci95": [
+       -0.636,
+       -0.128
+      ]
+     },
+     "date_mid": {
+      "rho": 0.037,
+      "ci95": [
+       -0.27,
+       0.32
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.404,
+      "ci95": [
+       -0.634,
+       -0.143
+      ]
+     },
+     "probe_love": {
+      "rho": -0.606,
+      "ci95": [
+       -0.724,
+       -0.423
+      ]
+     },
+     "probe_political": {
+      "rho": 0.157,
+      "ci95": [
+       -0.141,
+       0.468
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.232,
+      "ci95": [
+       -0.522,
+       0.06
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.179,
+      "ci95": [
+       -0.09,
+       0.461
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.215,
+      "ci95": [
+       -0.129,
+       0.546
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.211,
+      "ci95": [
+       -0.151,
+       0.483
+      ]
+     },
+     "verse_share": {
+      "rho": 0.11,
+      "ci95": [
+       -0.171,
+       0.376
+      ]
+     },
+     "date_mid": {
+      "rho": -0.337,
+      "ci95": [
+       -0.612,
+       -0.015
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.236,
+      "ci95": [
+       -0.503,
+       0.053
+      ]
+     },
+     "probe_love": {
+      "rho": -0.281,
+      "ci95": [
+       -0.611,
+       0.021
+      ]
+     },
+     "probe_political": {
+      "rho": -0.12,
+      "ci95": [
+       -0.385,
+       0.175
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.006,
+      "ci95": [
+       -0.352,
+       0.268
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.236,
+      "ci95": [
+       -0.488,
+       0.05
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.209,
+      "ci95": [
+       -0.048,
+       0.515
+      ]
+     }
+    }
+   }
+  }
+ },
+ "global-v2": {
+  "A": {
+   "n_works": 80,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.446,
+      "ci95": [
+       0.245,
+       0.627
+      ]
+     },
+     "verse_share": {
+      "rho": -0.837,
+      "ci95": [
+       -0.868,
+       -0.781
+      ]
+     },
+     "date_mid": {
+      "rho": 0.209,
+      "ci95": [
+       -0.018,
+       0.4
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.244,
+      "ci95": [
+       -0.46,
+       -0.017
+      ]
+     },
+     "probe_love": {
+      "rho": -0.625,
+      "ci95": [
+       -0.769,
+       -0.459
+      ]
+     },
+     "probe_political": {
+      "rho": 0.317,
+      "ci95": [
+       0.1,
+       0.518
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.431,
+      "ci95": [
+       0.245,
+       0.602
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.111,
+      "ci95": [
+       -0.092,
+       0.283
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.358,
+      "ci95": [
+       0.157,
+       0.518
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.033,
+      "ci95": [
+       -0.223,
+       0.195
+      ]
+     },
+     "verse_share": {
+      "rho": -0.297,
+      "ci95": [
+       -0.497,
+       -0.103
+      ]
+     },
+     "date_mid": {
+      "rho": -0.217,
+      "ci95": [
+       -0.379,
+       -0.026
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.199,
+      "ci95": [
+       -0.021,
+       0.406
+      ]
+     },
+     "probe_love": {
+      "rho": -0.304,
+      "ci95": [
+       -0.46,
+       -0.124
+      ]
+     },
+     "probe_political": {
+      "rho": 0.027,
+      "ci95": [
+       -0.215,
+       0.234
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.076,
+      "ci95": [
+       -0.158,
+       0.3
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.171,
+      "ci95": [
+       -0.022,
+       0.385
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.237,
+      "ci95": [
+       -0.008,
+       0.45
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.103,
+      "ci95": [
+       -0.337,
+       0.131
+      ]
+     },
+     "verse_share": {
+      "rho": 0.19,
+      "ci95": [
+       -0.022,
+       0.358
+      ]
+     },
+     "date_mid": {
+      "rho": 0.459,
+      "ci95": [
+       0.283,
+       0.604
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.223,
+      "ci95": [
+       -0.438,
+       -0.017
+      ]
+     },
+     "probe_love": {
+      "rho": 0.16,
+      "ci95": [
+       -0.037,
+       0.365
+      ]
+     },
+     "probe_political": {
+      "rho": -0.202,
+      "ci95": [
+       -0.48,
+       0.046
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.028,
+      "ci95": [
+       -0.224,
+       0.263
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.14,
+      "ci95": [
+       -0.382,
+       0.102
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.173,
+      "ci95": [
+       -0.405,
+       0.07
+      ]
+     }
+    }
+   }
+  },
+  "A-verse": {
+   "n_works": 44,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.134,
+      "ci95": [
+       -0.173,
+       0.45
+      ]
+     },
+     "verse_share": {
+      "rho": 0.059,
+      "ci95": [
+       -0.197,
+       0.329
+      ]
+     },
+     "date_mid": {
+      "rho": 0.355,
+      "ci95": [
+       0.078,
+       0.594
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.069,
+      "ci95": [
+       -0.274,
+       0.406
+      ]
+     },
+     "probe_love": {
+      "rho": -0.025,
+      "ci95": [
+       -0.338,
+       0.333
+      ]
+     },
+     "probe_political": {
+      "rho": 0.042,
+      "ci95": [
+       -0.257,
+       0.387
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.264,
+      "ci95": [
+       -0.505,
+       0.019
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.16,
+      "ci95": [
+       -0.206,
+       0.453
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.197,
+      "ci95": [
+       -0.511,
+       0.146
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.44,
+      "ci95": [
+       0.138,
+       0.68
+      ]
+     },
+     "verse_share": {
+      "rho": 0.008,
+      "ci95": [
+       -0.244,
+       0.275
+      ]
+     },
+     "date_mid": {
+      "rho": 0.493,
+      "ci95": [
+       0.221,
+       0.689
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.209,
+      "ci95": [
+       -0.549,
+       0.1
+      ]
+     },
+     "probe_love": {
+      "rho": -0.291,
+      "ci95": [
+       -0.531,
+       0.025
+      ]
+     },
+     "probe_political": {
+      "rho": 0.275,
+      "ci95": [
+       -0.071,
+       0.537
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.074,
+      "ci95": [
+       -0.375,
+       0.267
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.126,
+      "ci95": [
+       -0.205,
+       0.431
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.214,
+      "ci95": [
+       -0.071,
+       0.514
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.182,
+      "ci95": [
+       -0.107,
+       0.425
+      ]
+     },
+     "verse_share": {
+      "rho": 0.111,
+      "ci95": [
+       -0.17,
+       0.44
+      ]
+     },
+     "date_mid": {
+      "rho": -0.229,
+      "ci95": [
+       -0.526,
+       0.076
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.216,
+      "ci95": [
+       -0.491,
+       0.114
+      ]
+     },
+     "probe_love": {
+      "rho": -0.327,
+      "ci95": [
+       -0.568,
+       -0.031
+      ]
+     },
+     "probe_political": {
+      "rho": -0.079,
+      "ci95": [
+       -0.401,
+       0.246
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.37,
+      "ci95": [
+       -0.625,
+       -0.043
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.15,
+      "ci95": [
+       -0.153,
+       0.426
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.263,
+      "ci95": [
+       -0.009,
+       0.552
+      ]
+     }
+    }
+   }
+  },
+  "A-prose": {
+   "n_works": 42,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.172,
+      "ci95": [
+       -0.181,
+       0.484
+      ]
+     },
+     "verse_share": {
+      "rho": 0.101,
+      "ci95": [
+       -0.189,
+       0.384
+      ]
+     },
+     "date_mid": {
+      "rho": 0.265,
+      "ci95": [
+       -0.02,
+       0.529
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.501,
+      "ci95": [
+       -0.696,
+       -0.283
+      ]
+     },
+     "probe_love": {
+      "rho": 0.072,
+      "ci95": [
+       -0.233,
+       0.402
+      ]
+     },
+     "probe_political": {
+      "rho": 0.054,
+      "ci95": [
+       -0.294,
+       0.397
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.134,
+      "ci95": [
+       -0.186,
+       0.439
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.29,
+      "ci95": [
+       -0.509,
+       -0.017
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.25,
+      "ci95": [
+       -0.509,
+       0.103
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.11,
+      "ci95": [
+       -0.185,
+       0.418
+      ]
+     },
+     "verse_share": {
+      "rho": -0.006,
+      "ci95": [
+       -0.298,
+       0.311
+      ]
+     },
+     "date_mid": {
+      "rho": -0.34,
+      "ci95": [
+       -0.616,
+       -0.039
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.26,
+      "ci95": [
+       -0.09,
+       0.54
+      ]
+     },
+     "probe_love": {
+      "rho": -0.201,
+      "ci95": [
+       -0.489,
+       0.1
+      ]
+     },
+     "probe_political": {
+      "rho": 0.355,
+      "ci95": [
+       0.029,
+       0.648
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.297,
+      "ci95": [
+       -0.04,
+       0.618
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.047,
+      "ci95": [
+       -0.351,
+       0.25
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.052,
+      "ci95": [
+       -0.236,
+       0.361
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.036,
+      "ci95": [
+       -0.25,
+       0.347
+      ]
+     },
+     "verse_share": {
+      "rho": -0.063,
+      "ci95": [
+       -0.359,
+       0.275
+      ]
+     },
+     "date_mid": {
+      "rho": -0.297,
+      "ci95": [
+       -0.518,
+       -0.014
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.15,
+      "ci95": [
+       -0.186,
+       0.455
+      ]
+     },
+     "probe_love": {
+      "rho": -0.507,
+      "ci95": [
+       -0.742,
+       -0.214
+      ]
+     },
+     "probe_political": {
+      "rho": 0.209,
+      "ci95": [
+       -0.068,
+       0.495
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.204,
+      "ci95": [
+       -0.088,
+       0.495
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.009,
+      "ci95": [
+       -0.335,
+       0.306
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.282,
+      "ci95": [
+       -0.577,
+       0.01
+      ]
+     }
+    }
+   }
+  },
+  "B": {
+   "n_works": 80,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": -0.373,
+      "ci95": [
+       -0.555,
+       -0.175
+      ]
+     },
+     "verse_share": {
+      "rho": 0.665,
+      "ci95": [
+       0.516,
+       0.765
+      ]
+     },
+     "date_mid": {
+      "rho": -0.122,
+      "ci95": [
+       -0.334,
+       0.076
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.094,
+      "ci95": [
+       -0.116,
+       0.31
+      ]
+     },
+     "probe_love": {
+      "rho": 0.661,
+      "ci95": [
+       0.492,
+       0.773
+      ]
+     },
+     "probe_political": {
+      "rho": -0.519,
+      "ci95": [
+       -0.703,
+       -0.321
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.057,
+      "ci95": [
+       -0.269,
+       0.173
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.474,
+      "ci95": [
+       -0.641,
+       -0.286
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.487,
+      "ci95": [
+       -0.653,
+       -0.275
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.041,
+      "ci95": [
+       -0.258,
+       0.178
+      ]
+     },
+     "verse_share": {
+      "rho": 0.404,
+      "ci95": [
+       0.214,
+       0.588
+      ]
+     },
+     "date_mid": {
+      "rho": 0.072,
+      "ci95": [
+       -0.125,
+       0.297
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.108,
+      "ci95": [
+       -0.151,
+       0.345
+      ]
+     },
+     "probe_love": {
+      "rho": -0.008,
+      "ci95": [
+       -0.222,
+       0.232
+      ]
+     },
+     "probe_political": {
+      "rho": 0.118,
+      "ci95": [
+       -0.126,
+       0.344
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.72,
+      "ci95": [
+       -0.816,
+       -0.591
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.113,
+      "ci95": [
+       -0.105,
+       0.33
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.312,
+      "ci95": [
+       -0.483,
+       -0.106
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.119,
+      "ci95": [
+       -0.384,
+       0.102
+      ]
+     },
+     "verse_share": {
+      "rho": -0.107,
+      "ci95": [
+       -0.337,
+       0.094
+      ]
+     },
+     "date_mid": {
+      "rho": -0.184,
+      "ci95": [
+       -0.393,
+       0.009
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.374,
+      "ci95": [
+       0.163,
+       0.566
+      ]
+     },
+     "probe_love": {
+      "rho": -0.276,
+      "ci95": [
+       -0.46,
+       -0.085
+      ]
+     },
+     "probe_political": {
+      "rho": 0.195,
+      "ci95": [
+       -0.047,
+       0.418
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.214,
+      "ci95": [
+       -0.04,
+       0.462
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.186,
+      "ci95": [
+       -0.404,
+       0.054
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.297,
+      "ci95": [
+       -0.505,
+       -0.079
+      ]
+     }
+    }
+   }
+  }
+ },
+ "medieval-v2": {
+  "A": {
+   "n_works": 33,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.553,
+      "ci95": [
+       0.276,
+       0.744
+      ]
+     },
+     "verse_share": {
+      "rho": -0.844,
+      "ci95": [
+       -0.865,
+       -0.751
+      ]
+     },
+     "date_mid": {
+      "rho": 0.412,
+      "ci95": [
+       0.093,
+       0.659
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.376,
+      "ci95": [
+       0.049,
+       0.652
+      ]
+     },
+     "probe_love": {
+      "rho": -0.64,
+      "ci95": [
+       -0.813,
+       -0.382
+      ]
+     },
+     "probe_political": {
+      "rho": 0.479,
+      "ci95": [
+       0.188,
+       0.738
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.242,
+      "ci95": [
+       -0.149,
+       0.564
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.117,
+      "ci95": [
+       -0.225,
+       0.417
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.532,
+      "ci95": [
+       0.28,
+       0.734
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.18,
+      "ci95": [
+       -0.546,
+       0.182
+      ]
+     },
+     "verse_share": {
+      "rho": -0.04,
+      "ci95": [
+       -0.361,
+       0.304
+      ]
+     },
+     "date_mid": {
+      "rho": -0.355,
+      "ci95": [
+       -0.645,
+       -0.042
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.152,
+      "ci95": [
+       -0.207,
+       0.455
+      ]
+     },
+     "probe_love": {
+      "rho": -0.282,
+      "ci95": [
+       -0.562,
+       0.128
+      ]
+     },
+     "probe_political": {
+      "rho": -0.054,
+      "ci95": [
+       -0.485,
+       0.283
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.141,
+      "ci95": [
+       -0.521,
+       0.27
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.015,
+      "ci95": [
+       -0.337,
+       0.312
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.254,
+      "ci95": [
+       -0.548,
+       0.062
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.09,
+      "ci95": [
+       -0.305,
+       0.459
+      ]
+     },
+     "verse_share": {
+      "rho": 0.17,
+      "ci95": [
+       -0.253,
+       0.536
+      ]
+     },
+     "date_mid": {
+      "rho": 0.267,
+      "ci95": [
+       -0.096,
+       0.592
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.123,
+      "ci95": [
+       -0.47,
+       0.188
+      ]
+     },
+     "probe_love": {
+      "rho": 0.121,
+      "ci95": [
+       -0.249,
+       0.462
+      ]
+     },
+     "probe_political": {
+      "rho": -0.113,
+      "ci95": [
+       -0.465,
+       0.359
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.114,
+      "ci95": [
+       -0.241,
+       0.426
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.261,
+      "ci95": [
+       -0.566,
+       0.106
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.072,
+      "ci95": [
+       -0.419,
+       0.265
+      ]
+     }
+    }
+   }
+  },
+  "A-verse": {
+   "n_works": 20,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.102,
+      "ci95": [
+       -0.361,
+       0.52
+      ]
+     },
+     "verse_share": {
+      "rho": -0.179,
+      "ci95": [
+       -0.424,
+       -0.02
+      ]
+     },
+     "date_mid": {
+      "rho": -0.271,
+      "ci95": [
+       -0.736,
+       0.233
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.256,
+      "ci95": [
+       -0.63,
+       0.26
+      ]
+     },
+     "probe_love": {
+      "rho": 0.198,
+      "ci95": [
+       -0.328,
+       0.614
+      ]
+     },
+     "probe_political": {
+      "rho": 0.29,
+      "ci95": [
+       -0.25,
+       0.741
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.319,
+      "ci95": [
+       -0.227,
+       0.701
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.11,
+      "ci95": [
+       -0.485,
+       0.377
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.257,
+      "ci95": [
+       -0.334,
+       0.712
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.275,
+      "ci95": [
+       -0.182,
+       0.59
+      ]
+     },
+     "verse_share": {
+      "rho": 0.06,
+      "ci95": [
+       -0.166,
+       0.29
+      ]
+     },
+     "date_mid": {
+      "rho": 0.753,
+      "ci95": [
+       0.502,
+       0.895
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.159,
+      "ci95": [
+       -0.556,
+       0.333
+      ]
+     },
+     "probe_love": {
+      "rho": 0.2,
+      "ci95": [
+       -0.279,
+       0.59
+      ]
+     },
+     "probe_political": {
+      "rho": 0.247,
+      "ci95": [
+       -0.242,
+       0.716
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.146,
+      "ci95": [
+       -0.329,
+       0.574
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.242,
+      "ci95": [
+       -0.203,
+       0.639
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.371,
+      "ci95": [
+       -0.15,
+       0.729
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.371,
+      "ci95": [
+       -0.024,
+       0.709
+      ]
+     },
+     "verse_share": {
+      "rho": 0.179,
+      "ci95": [
+       0.02,
+       0.465
+      ]
+     },
+     "date_mid": {
+      "rho": 0.441,
+      "ci95": [
+       0.004,
+       0.793
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.047,
+      "ci95": [
+       -0.446,
+       0.543
+      ]
+     },
+     "probe_love": {
+      "rho": -0.143,
+      "ci95": [
+       -0.542,
+       0.278
+      ]
+     },
+     "probe_political": {
+      "rho": 0.074,
+      "ci95": [
+       -0.527,
+       0.618
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.238,
+      "ci95": [
+       -0.595,
+       0.279
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.044,
+      "ci95": [
+       -0.443,
+       0.576
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.075,
+      "ci95": [
+       -0.367,
+       0.578
+      ]
+     }
+    }
+   }
+  },
+  "A-prose": {
+   "n_works": 14,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.086,
+      "ci95": [
+       -0.439,
+       0.528
+      ]
+     },
+     "verse_share": {
+      "rho": -0.103,
+      "ci95": [
+       -0.413,
+       0.174
+      ]
+     },
+     "date_mid": {
+      "rho": 0.407,
+      "ci95": [
+       -0.157,
+       0.774
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.099,
+      "ci95": [
+       -0.693,
+       0.531
+      ]
+     },
+     "probe_love": {
+      "rho": 0.341,
+      "ci95": [
+       -0.237,
+       0.729
+      ]
+     },
+     "probe_political": {
+      "rho": -0.38,
+      "ci95": [
+       -0.894,
+       0.157
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.007,
+      "ci95": [
+       -0.586,
+       0.556
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.516,
+      "ci95": [
+       -0.868,
+       -0.019
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.029,
+      "ci95": [
+       -0.608,
+       0.608
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.134,
+      "ci95": [
+       -0.461,
+       0.646
+      ]
+     },
+     "verse_share": {
+      "rho": 0.31,
+      "ci95": [
+       0.173,
+       0.616
+      ]
+     },
+     "date_mid": {
+      "rho": -0.055,
+      "ci95": [
+       -0.649,
+       0.51
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.376,
+      "ci95": [
+       -0.145,
+       0.735
+      ]
+     },
+     "probe_love": {
+      "rho": -0.363,
+      "ci95": [
+       -0.791,
+       0.234
+      ]
+     },
+     "probe_political": {
+      "rho": -0.165,
+      "ci95": [
+       -0.686,
+       0.445
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.424,
+      "ci95": [
+       -0.253,
+       0.892
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.363,
+      "ci95": [
+       -0.796,
+       0.167
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.459,
+      "ci95": [
+       -0.799,
+       0.112
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.297,
+      "ci95": [
+       -0.745,
+       0.308
+      ]
+     },
+     "verse_share": {
+      "rho": 0.241,
+      "ci95": [
+       0.018,
+       0.612
+      ]
+     },
+     "date_mid": {
+      "rho": 0.077,
+      "ci95": [
+       -0.486,
+       0.581
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.613,
+      "ci95": [
+       0.143,
+       0.933
+      ]
+     },
+     "probe_love": {
+      "rho": -0.433,
+      "ci95": [
+       -0.779,
+       0.092
+      ]
+     },
+     "probe_political": {
+      "rho": 0.09,
+      "ci95": [
+       -0.43,
+       0.672
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.011,
+      "ci95": [
+       -0.54,
+       0.559
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.103,
+      "ci95": [
+       -0.671,
+       0.447
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.125,
+      "ci95": [
+       -0.674,
+       0.361
+      ]
+     }
+    }
+   }
+  },
+  "B": {
+   "n_works": 33,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": -0.365,
+      "ci95": [
+       -0.598,
+       -0.037
+      ]
+     },
+     "verse_share": {
+      "rho": 0.598,
+      "ci95": [
+       0.281,
+       0.84
+      ]
+     },
+     "date_mid": {
+      "rho": -0.292,
+      "ci95": [
+       -0.562,
+       0.036
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.236,
+      "ci95": [
+       -0.534,
+       0.137
+      ]
+     },
+     "probe_love": {
+      "rho": 0.749,
+      "ci95": [
+       0.51,
+       0.876
+      ]
+     },
+     "probe_political": {
+      "rho": -0.626,
+      "ci95": [
+       -0.83,
+       -0.278
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.269,
+      "ci95": [
+       -0.075,
+       0.563
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.633,
+      "ci95": [
+       -0.801,
+       -0.345
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.541,
+      "ci95": [
+       -0.778,
+       -0.287
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.179,
+      "ci95": [
+       -0.493,
+       0.204
+      ]
+     },
+     "verse_share": {
+      "rho": -0.171,
+      "ci95": [
+       -0.557,
+       0.194
+      ]
+     },
+     "date_mid": {
+      "rho": -0.243,
+      "ci95": [
+       -0.617,
+       0.174
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.546,
+      "ci95": [
+       0.19,
+       0.784
+      ]
+     },
+     "probe_love": {
+      "rho": 0.027,
+      "ci95": [
+       -0.331,
+       0.392
+      ]
+     },
+     "probe_political": {
+      "rho": -0.14,
+      "ci95": [
+       -0.423,
+       0.227
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.542,
+      "ci95": [
+       0.246,
+       0.73
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.144,
+      "ci95": [
+       -0.439,
+       0.202
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.173,
+      "ci95": [
+       -0.192,
+       0.481
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.352,
+      "ci95": [
+       -0.021,
+       0.622
+      ]
+     },
+     "verse_share": {
+      "rho": -0.305,
+      "ci95": [
+       -0.596,
+       0.085
+      ]
+     },
+     "date_mid": {
+      "rho": 0.552,
+      "ci95": [
+       0.239,
+       0.721
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.057,
+      "ci95": [
+       -0.419,
+       0.361
+      ]
+     },
+     "probe_love": {
+      "rho": 0.093,
+      "ci95": [
+       -0.221,
+       0.393
+      ]
+     },
+     "probe_political": {
+      "rho": 0.203,
+      "ci95": [
+       -0.172,
+       0.534
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.457,
+      "ci95": [
+       0.119,
+       0.696
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.086,
+      "ci95": [
+       -0.411,
+       0.251
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.54,
+      "ci95": [
+       0.241,
+       0.768
+      ]
+     }
+    }
+   }
+  }
+ },
+ "renaissance-v2": {
+  "A": {
+   "n_works": 47,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.367,
+      "ci95": [
+       0.106,
+       0.583
+      ]
+     },
+     "verse_share": {
+      "rho": -0.812,
+      "ci95": [
+       -0.889,
+       -0.692
+      ]
+     },
+     "date_mid": {
+      "rho": -0.261,
+      "ci95": [
+       -0.55,
+       0.042
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.537,
+      "ci95": [
+       -0.733,
+       -0.27
+      ]
+     },
+     "probe_love": {
+      "rho": -0.56,
+      "ci95": [
+       -0.748,
+       -0.283
+      ]
+     },
+     "probe_political": {
+      "rho": 0.179,
+      "ci95": [
+       -0.131,
+       0.497
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.551,
+      "ci95": [
+       0.352,
+       0.703
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.067,
+      "ci95": [
+       -0.179,
+       0.31
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.378,
+      "ci95": [
+       0.06,
+       0.638
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.035,
+      "ci95": [
+       -0.339,
+       0.268
+      ]
+     },
+     "verse_share": {
+      "rho": -0.431,
+      "ci95": [
+       -0.67,
+       -0.161
+      ]
+     },
+     "date_mid": {
+      "rho": -0.13,
+      "ci95": [
+       -0.424,
+       0.153
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.124,
+      "ci95": [
+       -0.452,
+       0.211
+      ]
+     },
+     "probe_love": {
+      "rho": -0.467,
+      "ci95": [
+       -0.677,
+       -0.24
+      ]
+     },
+     "probe_political": {
+      "rho": -0.066,
+      "ci95": [
+       -0.359,
+       0.193
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.34,
+      "ci95": [
+       0.08,
+       0.56
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.039,
+      "ci95": [
+       -0.234,
+       0.322
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.215,
+      "ci95": [
+       -0.061,
+       0.515
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.108,
+      "ci95": [
+       -0.415,
+       0.205
+      ]
+     },
+     "verse_share": {
+      "rho": -0.134,
+      "ci95": [
+       -0.383,
+       0.156
+      ]
+     },
+     "date_mid": {
+      "rho": 0.261,
+      "ci95": [
+       -0.046,
+       0.518
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.22,
+      "ci95": [
+       -0.086,
+       0.486
+      ]
+     },
+     "probe_love": {
+      "rho": 0.185,
+      "ci95": [
+       -0.083,
+       0.446
+      ]
+     },
+     "probe_political": {
+      "rho": -0.005,
+      "ci95": [
+       -0.297,
+       0.286
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.103,
+      "ci95": [
+       -0.146,
+       0.354
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.109,
+      "ci95": [
+       -0.217,
+       0.413
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.012,
+      "ci95": [
+       -0.309,
+       0.264
+      ]
+     }
+    }
+   }
+  },
+  "A-verse": {
+   "n_works": 24,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.173,
+      "ci95": [
+       -0.282,
+       0.595
+      ]
+     },
+     "verse_share": {
+      "rho": 0.038,
+      "ci95": [
+       -0.355,
+       0.45
+      ]
+     },
+     "date_mid": {
+      "rho": 0.541,
+      "ci95": [
+       0.107,
+       0.773
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.051,
+      "ci95": [
+       -0.43,
+       0.536
+      ]
+     },
+     "probe_love": {
+      "rho": 0.222,
+      "ci95": [
+       -0.185,
+       0.64
+      ]
+     },
+     "probe_political": {
+      "rho": 0.107,
+      "ci95": [
+       -0.417,
+       0.644
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.15,
+      "ci95": [
+       -0.577,
+       0.192
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.24,
+      "ci95": [
+       -0.219,
+       0.611
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.187,
+      "ci95": [
+       -0.509,
+       0.236
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": 0.37,
+      "ci95": [
+       0.005,
+       0.699
+      ]
+     },
+     "verse_share": {
+      "rho": 0.179,
+      "ci95": [
+       -0.163,
+       0.518
+      ]
+     },
+     "date_mid": {
+      "rho": -0.258,
+      "ci95": [
+       -0.622,
+       0.188
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.45,
+      "ci95": [
+       -0.775,
+       -0.008
+      ]
+     },
+     "probe_love": {
+      "rho": -0.553,
+      "ci95": [
+       -0.785,
+       -0.184
+      ]
+     },
+     "probe_political": {
+      "rho": 0.115,
+      "ci95": [
+       -0.346,
+       0.535
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.359,
+      "ci95": [
+       -0.638,
+       0.019
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.031,
+      "ci95": [
+       -0.357,
+       0.449
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.496,
+      "ci95": [
+       0.059,
+       0.782
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.413,
+      "ci95": [
+       -0.695,
+       -0.032
+      ]
+     },
+     "verse_share": {
+      "rho": 0.001,
+      "ci95": [
+       -0.49,
+       0.516
+      ]
+     },
+     "date_mid": {
+      "rho": -0.029,
+      "ci95": [
+       -0.374,
+       0.322
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.215,
+      "ci95": [
+       -0.205,
+       0.56
+      ]
+     },
+     "probe_love": {
+      "rho": 0.348,
+      "ci95": [
+       -0.129,
+       0.641
+      ]
+     },
+     "probe_political": {
+      "rho": -0.245,
+      "ci95": [
+       -0.606,
+       0.184
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.117,
+      "ci95": [
+       -0.388,
+       0.525
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.22,
+      "ci95": [
+       -0.618,
+       0.228
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.502,
+      "ci95": [
+       -0.77,
+       -0.086
+      ]
+     }
+    }
+   }
+  },
+  "A-prose": {
+   "n_works": 28,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.235,
+      "ci95": [
+       -0.192,
+       0.615
+      ]
+     },
+     "verse_share": {
+      "rho": -0.023,
+      "ci95": [
+       -0.346,
+       0.349
+      ]
+     },
+     "date_mid": {
+      "rho": -0.3,
+      "ci95": [
+       -0.627,
+       0.063
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.246,
+      "ci95": [
+       -0.609,
+       0.175
+      ]
+     },
+     "probe_love": {
+      "rho": 0.056,
+      "ci95": [
+       -0.336,
+       0.426
+      ]
+     },
+     "probe_political": {
+      "rho": 0.292,
+      "ci95": [
+       -0.129,
+       0.737
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.015,
+      "ci95": [
+       -0.41,
+       0.407
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.17,
+      "ci95": [
+       -0.495,
+       0.208
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.189,
+      "ci95": [
+       -0.546,
+       0.244
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.033,
+      "ci95": [
+       -0.42,
+       0.438
+      ]
+     },
+     "verse_share": {
+      "rho": -0.038,
+      "ci95": [
+       -0.41,
+       0.359
+      ]
+     },
+     "date_mid": {
+      "rho": -0.073,
+      "ci95": [
+       -0.419,
+       0.316
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.185,
+      "ci95": [
+       -0.589,
+       0.205
+      ]
+     },
+     "probe_love": {
+      "rho": -0.331,
+      "ci95": [
+       -0.661,
+       0.053
+      ]
+     },
+     "probe_political": {
+      "rho": -0.047,
+      "ci95": [
+       -0.416,
+       0.449
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.061,
+      "ci95": [
+       -0.35,
+       0.415
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.005,
+      "ci95": [
+       -0.319,
+       0.369
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.633,
+      "ci95": [
+       -0.808,
+       -0.349
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": -0.146,
+      "ci95": [
+       -0.47,
+       0.252
+      ]
+     },
+     "verse_share": {
+      "rho": 0.053,
+      "ci95": [
+       -0.344,
+       0.486
+      ]
+     },
+     "date_mid": {
+      "rho": 0.011,
+      "ci95": [
+       -0.399,
+       0.42
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.152,
+      "ci95": [
+       -0.553,
+       0.225
+      ]
+     },
+     "probe_love": {
+      "rho": -0.385,
+      "ci95": [
+       -0.695,
+       0.051
+      ]
+     },
+     "probe_political": {
+      "rho": 0.284,
+      "ci95": [
+       -0.176,
+       0.58
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.602,
+      "ci95": [
+       0.245,
+       0.823
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.279,
+      "ci95": [
+       -0.629,
+       0.133
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": -0.219,
+      "ci95": [
+       -0.513,
+       0.173
+      ]
+     }
+    }
+   }
+  },
+  "B": {
+   "n_works": 47,
+   "probe_correlations_work_level": {
+    "pc1": {
+     "log_words": {
+      "rho": 0.339,
+      "ci95": [
+       0.07,
+       0.549
+      ]
+     },
+     "verse_share": {
+      "rho": -0.684,
+      "ci95": [
+       -0.786,
+       -0.527
+      ]
+     },
+     "date_mid": {
+      "rho": -0.012,
+      "ci95": [
+       -0.324,
+       0.269
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.264,
+      "ci95": [
+       -0.504,
+       0.034
+      ]
+     },
+     "probe_love": {
+      "rho": -0.546,
+      "ci95": [
+       -0.732,
+       -0.305
+      ]
+     },
+     "probe_political": {
+      "rho": 0.381,
+      "ci95": [
+       0.053,
+       0.644
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.319,
+      "ci95": [
+       0.069,
+       0.481
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.302,
+      "ci95": [
+       0.01,
+       0.52
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.399,
+      "ci95": [
+       0.14,
+       0.636
+      ]
+     }
+    },
+    "pc2": {
+     "log_words": {
+      "rho": -0.047,
+      "ci95": [
+       -0.346,
+       0.269
+      ]
+     },
+     "verse_share": {
+      "rho": -0.365,
+      "ci95": [
+       -0.603,
+       -0.103
+      ]
+     },
+     "date_mid": {
+      "rho": 0.162,
+      "ci95": [
+       -0.134,
+       0.434
+      ]
+     },
+     "probe_religious": {
+      "rho": -0.274,
+      "ci95": [
+       -0.529,
+       0.046
+      ]
+     },
+     "probe_love": {
+      "rho": -0.024,
+      "ci95": [
+       -0.34,
+       0.26
+      ]
+     },
+     "probe_political": {
+      "rho": -0.272,
+      "ci95": [
+       -0.536,
+       0.009
+      ]
+     },
+     "probe_philosophical": {
+      "rho": 0.641,
+      "ci95": [
+       0.444,
+       0.802
+      ]
+     },
+     "probe_mercantile": {
+      "rho": -0.077,
+      "ci95": [
+       -0.355,
+       0.207
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.187,
+      "ci95": [
+       -0.082,
+       0.45
+      ]
+     }
+    },
+    "pc3": {
+     "log_words": {
+      "rho": 0.057,
+      "ci95": [
+       -0.234,
+       0.418
+      ]
+     },
+     "verse_share": {
+      "rho": -0.067,
+      "ci95": [
+       -0.374,
+       0.219
+      ]
+     },
+     "date_mid": {
+      "rho": 0.026,
+      "ci95": [
+       -0.272,
+       0.307
+      ]
+     },
+     "probe_religious": {
+      "rho": 0.18,
+      "ci95": [
+       -0.135,
+       0.473
+      ]
+     },
+     "probe_love": {
+      "rho": 0.283,
+      "ci95": [
+       -0.021,
+       0.563
+      ]
+     },
+     "probe_political": {
+      "rho": -0.373,
+      "ci95": [
+       -0.622,
+       -0.057
+      ]
+     },
+     "probe_philosophical": {
+      "rho": -0.327,
+      "ci95": [
+       -0.559,
+       -0.057
+      ]
+     },
+     "probe_mercantile": {
+      "rho": 0.273,
+      "ci95": [
+       -0.007,
+       0.485
+      ]
+     },
+     "probe_narrative_speech": {
+      "rho": 0.517,
+      "ci95": [
+       0.288,
+       0.684
+      ]
+     }
+    }
+   }
+  }
+ }
+}

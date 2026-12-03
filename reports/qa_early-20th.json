@@ -1,0 +1,165 @@
+{
+ "batch": "early-20th",
+ "stats": {
+  "pirandello-esclusa": {
+   "sections": 29,
+   "words": 57293
+  },
+  "pirandello-mattia-pascal": {
+   "sections": 18,
+   "words": 73614
+  },
+  "pirandello-vecchi-giovani": {
+   "sections": 16,
+   "words": 148663
+  },
+  "pirandello-serafino-gubbio": {
+   "sections": 7,
+   "words": 61640
+  },
+  "pirandello-cosi-e": {
+   "sections": 3,
+   "words": 15302
+  },
+  "pirandello-liola": {
+   "sections": 3,
+   "words": 16180
+  },
+  "gozzano-via-rifugio": {
+   "sections": 25,
+   "words": 7405
+  },
+  "gozzano-colloqui": {
+   "sections": 23,
+   "words": 10249
+  },
+  "corazzini-liriche": {
+   "sections": 53,
+   "words": 9544
+  },
+  "onofri-liriche": {
+   "sections": 31,
+   "words": 8880
+  },
+  "negri-esilio": {
+   "sections": 60,
+   "words": 16050
+  },
+  "dannunzio-merope": {
+   "sections": 10,
+   "words": 13838
+  },
+  "michelstaedter-poesie": {
+   "sections": 10,
+   "words": 2928
+  },
+  "marinetti-manifesti": {
+   "sections": 21,
+   "words": 41449
+  },
+  "tozzi-bestie": {
+   "sections": 1,
+   "words": 15206
+  },
+  "tozzi-occhi-chiusi": {
+   "sections": 1,
+   "words": 46956
+  },
+  "tozzi-tre-croci": {
+   "sections": 15,
+   "words": 28365
+  },
+  "deledda-marianna-sirca": {
+   "sections": 15,
+   "words": 53121
+  },
+  "deledda-madre": {
+   "sections": 32,
+   "words": 36654
+  },
+  "serao-suor-giovanna": {
+   "sections": 4,
+   "words": 46127
+  },
+  "negri-solitarie": {
+   "sections": 18,
+   "words": 49249
+  },
+  "guglielminetti-ore-inutili": {
+   "sections": 13,
+   "words": 31095
+  },
+  "vivanti-naja": {
+   "sections": 32,
+   "words": 32358
+  },
+  "panzini-lanterna": {
+   "sections": 19,
+   "words": 51674
+  },
+  "panzini-viaggio": {
+   "sections": 21,
+   "words": 38206
+  },
+  "morselli-favole": {
+   "sections": 61,
+   "words": 14812
+  },
+  "gozzano-cuna-mondo": {
+   "sections": 15,
+   "words": 37108
+  },
+  "dannunzio-notturno": {
+   "sections": 4,
+   "words": 63050
+  },
+  "benelli-tignola": {
+   "sections": 3,
+   "words": 14238
+  },
+  "michelstaedter-persuasione": {
+   "sections": 15,
+   "words": 31022
+  },
+  "serra-esame": {
+   "sections": 1,
+   "words": 8489
+  },
+  "slataper-confini": {
+   "sections": 5,
+   "words": 6667
+  },
+  "corradini-nuovo-impero": {
+   "sections": 22,
+   "words": 39778
+  }
+ },
+ "flags": {
+  "michelstaedter-poesie": [
+   [
+    "Il canto delle Crisalidi",
+    "digits",
+    "7% numeric tokens"
+   ]
+  ],
+  "marinetti-manifesti": [
+   [
+    "La distruzione della quadratura",
+    "digits",
+    "8% numeric tokens"
+   ]
+  ],
+  "morselli-favole": [
+   [
+    "Introduzione",
+    "editorial",
+    "«Un giorno la Verità, nuda così, com’è s"
+   ],
+   [
+    "La Fedeltà",
+    "short",
+    "9 words"
+   ]
+  ]
+ }
+}

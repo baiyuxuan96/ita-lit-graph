@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlante · Coverage</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=23">
+<style>
+  body { display: block; height: auto; }
+  .doc { max-width: 1100px; margin: 0 auto; padding: 20px 16px 60px; background: var(--surface); }
+  .doc h2 { font-size: 19px; margin: 30px 0 8px; padding-top: 8px; border-top: 1px solid var(--hair); }
+  .doc p { max-width: 75ch; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 14px 0; }
+  .tile { border: 1px solid var(--hair); border-radius: 8px; padding: 10px 12px; }
+  .tile .v { font-size: 24px; font-weight: 650; }
+  .tile .k { font-size: 12px; color: var(--ink-2); }
+  .tbl { width: 100%; overflow-x: auto; }
+  table { border-collapse: collapse; font-size: 13px; width: 100%; }
+  th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--hair); vertical-align: top; }
+  th { color: var(--ink-2); font-weight: 600; font-size: 12px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .stack { display: flex; height: 14px; min-width: 160px; border-radius: 3px; overflow: hidden; background: var(--hair); gap: 2px; }
+  .stack span { display: block; height: 100%; }
+  .slegend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; margin: 8px 0; }
+  .slegend i { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  .controlsrow { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+  .controlsrow input, .controlsrow select { width: auto; }
+  .controlsrow input { min-width: 220px; flex: 1; }
+  .st { font-size: 11.5px; padding: 1px 7px; border-radius: 999px; white-space: nowrap; }
+  .empty-row td { color: var(--ink-2); }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>Atlante della Letteratura Italiana</h1>
+    <span class="sub">Corpus coverage and catalogue</span>
+  </div>
+  <div style="flex:1"></div>
+  <nav class="navlinks"><a class="navlink" href="index.html">← Map</a> <a class="navlink" href="about.html">Method &amp; validation</a></nav>
+</header>
+<article class="doc" id="doc"><p class="muted">Loading…</p></article>
+<script src="coverage.js?v=23"></script>
+</body>
+</html>

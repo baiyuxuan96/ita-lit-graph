@@ -1,0 +1,102 @@
+# Atlante della Letteratura Italiana — corpus manifest (PROPOSED, Phase 1)
+#
+# This is the proposed corpus from docs/PHASE1_PROPOSAL.md §2.2.
+# Fields marked null still have to be filled in Phase 2 from the actual source.
+# Nothing here has been checked against a source yet: every entry has
+# acquisition.status: unverified. Dates are conventional approximations and
+# will be checked against the edition used.
+#
+# Schema per work:
+#   id, genre and tradition (conventional literary-historical labels, used ONLY for
+#   colouring and for evaluating the computed map - never as analysis input), author, title, date {from, to, note}, form (verse|prose|prosimetrum|mixed),
+#   variety, tier (T1 core | T2 optional), flags [translation, derived_from_latin,
+#   editorial_collection, anthology, disputed_attribution, tuscanised_transmission, very_long],
+#   structure (levels from work to section),
+#   edition {editor, year, title}, source {name, url}, licence {transcription, edition_note},
+#   redistribution (full|excerpts|none), completeness (complete|partial|selection),
+#   acquisition {status, notes}
+
+schema_version: 0.1
+
+works:
+  # --- Origins and religious poetry ---------------------------------------
+  - {id: jacopone-laude, genre: religious verse, tradition: lauda, author: Jacopone da Todi, title: Laude, date: {from: 1270, to: 1306, note: approx}, form: verse, variety: Umbrian, tier: T1, flags: [], structure: [work, lauda]}
+  - {id: laudario-cortona, genre: religious verse, tradition: lauda, author: Anonymous, title: Laudario di Cortona, date: {from: 1250, to: 1300, note: approx}, form: verse, variety: Tuscan-Umbrian, tier: T2, flags: [anthology], structure: [work, lauda]}
+  - {id: francesco-cantico, genre: religious verse, tradition: origins, author: Francesco d'Assisi, title: Cantico di frate Sole, date: {from: 1224, to: 1226, note: approx}, form: verse, variety: Umbrian, tier: T2, flags: [below_length_threshold], structure: [work]}
+  - {id: bonvesin-tre-scritture, genre: didactic-religious verse, tradition: northern didactic, author: Bonvesin da la Riva, title: Libro delle Tre Scritture, date: {from: 1270, to: 1300, note: late 13th c.}, form: verse, variety: Lombard (Milanese), tier: T1, flags: [], structure: [work, scrittura]}
+  - {id: giacomino-jerusalem-babilonia, genre: didactic-religious verse, tradition: northern didactic, author: Giacomino da Verona, title: De Jerusalem celesti; De Babilonia civitate infernali, date: {from: 1250, to: 1300, note: approx}, form: verse, variety: Veronese, tier: T1, flags: [], structure: [work, poem]}
+
+  # --- Sicilian school and Siculo-Tuscan poets ------------------------------
+  - {id: lentini-rime, genre: lyric verse, tradition: Sicilian school, author: Giacomo da Lentini, title: Rime, date: {from: 1230, to: 1250, note: approx}, form: verse, variety: Sicilian (Tuscanised copies), tier: T1, flags: [editorial_collection, tuscanised_transmission], structure: [work, poem]}
+  - {id: siciliani-rime, genre: lyric verse, tradition: Sicilian school, author: Various (Scuola siciliana), title: Rime dei poeti siciliani, date: {from: 1230, to: 1266, note: approx}, form: verse, variety: Sicilian (Tuscanised copies), tier: T1, flags: [anthology, editorial_collection, tuscanised_transmission], structure: [work, author, poem]}
+  - {id: cielo-rosa-fresca, genre: lyric verse, tradition: Sicilian school, author: Cielo d'Alcamo, title: Rosa fresca aulentissima, date: {from: 1231, to: 1250, note: approx}, form: verse, variety: Sicilian/Southern, tier: T2, flags: [below_length_threshold], structure: [work, strofa]}
+  - {id: guittone-rime, genre: lyric verse, tradition: Siculo-Tuscan, author: Guittone d'Arezzo, title: Rime, date: {from: 1250, to: 1294, note: approx}, form: verse, variety: Aretine, tier: T1, flags: [editorial_collection], structure: [work, poem]}
+  - {id: bonagiunta-rime, genre: lyric verse, tradition: Siculo-Tuscan, author: Bonagiunta Orbicciani, title: Rime, date: {from: 1250, to: 1300, note: approx}, form: verse, variety: Lucchese, tier: T2, flags: [editorial_collection], structure: [work, poem]}
+  - {id: davanzati-rime, genre: lyric verse, tradition: Siculo-Tuscan, author: Chiaro Davanzati, title: Rime, date: {from: 1250, to: 1300, note: approx}, form: verse, variety: Florentine, tier: T2, flags: [editorial_collection], structure: [work, poem]}
+
+  # --- Stilnovo --------------------------------------------------------------
+  - {id: guinizzelli-rime, genre: lyric verse, tradition: Stilnovo, author: Guido Guinizzelli, title: Rime, date: {from: 1265, to: 1276, note: approx}, form: verse, variety: Bolognese/Tuscan, tier: T1, flags: [editorial_collection], structure: [work, poem]}
+  - {id: cavalcanti-rime, genre: lyric verse, tradition: Stilnovo, author: Guido Cavalcanti, title: Rime, date: {from: 1280, to: 1300, note: approx}, form: verse, variety: Florentine, tier: T1, flags: [editorial_collection], structure: [work, poem]}
+  - {id: cino-rime, genre: lyric verse, tradition: Stilnovo, author: Cino da Pistoia, title: Rime, date: {from: 1290, to: 1336, note: approx}, form: verse, variety: Pistoiese, tier: T1, flags: [editorial_collection], structure: [work, poem]}
+  - {id: stilnovisti-minori-rime, genre: lyric verse, tradition: Stilnovo, author: "Various (Lapo Gianni, Gianni Alfani, Dino Frescobaldi)", title: Rime dei minori stilnovisti, date: {from: 1290, to: 1320, note: approx}, form: verse, variety: Florentine, tier: T2, flags: [anthology, editorial_collection], structure: [work, author, poem]}
+
+  # --- Comic-realistic poetry ------------------------------------------------
+  - {id: rustico-rime, genre: lyric verse, tradition: comic-realistic, author: Rustico Filippi, title: Rime, date: {from: 1250, to: 1295, note: approx}, form: verse, variety: Florentine, tier: T1, flags: [editorial_collection], structure: [work, poem]}
+  - {id: angiolieri-rime, genre: lyric verse, tradition: comic-realistic, author: Cecco Angiolieri, title: Rime, date: {from: 1280, to: 1312, note: approx}, form: verse, variety: Sienese, tier: T1, flags: [editorial_collection], structure: [work, poem]}
+  - {id: folgore-sonetti, genre: lyric verse, tradition: comic-realistic, author: Folgore da San Gimignano, title: Sonetti, date: {from: 1305, to: 1320, note: approx}, form: verse, variety: Tuscan, tier: T2, flags: [editorial_collection], structure: [work, corona, poem]}
+
+  # --- Didactic, allegorical and encyclopaedic works ------------------------
+  - {id: latini-tesoretto, genre: didactic-allegorical verse, tradition: didactic, author: Brunetto Latini, title: Tesoretto, date: {from: 1260, to: 1266, note: approx}, form: verse, variety: Florentine, tier: T1, flags: [], structure: [work, passage]}
+  - {id: fiore, genre: didactic-allegorical verse, tradition: allegorical, author: "Anonymous (attrib. Dante, disputed)", title: Il Fiore, date: {from: 1285, to: 1300, note: approx}, form: verse, variety: Florentine, tier: T1, flags: [disputed_attribution], structure: [work, poem]}
+  - {id: ristoro-composizione, genre: doctrinal prose, tradition: scientific, author: Ristoro d'Arezzo, title: La composizione del mondo, date: {from: 1282, to: 1282, note: dated by the author}, form: prose, variety: Aretine, tier: T1, flags: [], structure: [work, book, chapter]}
+  - {id: giamboni-vizi-virtudi, genre: doctrinal prose, tradition: allegorical-moral, author: Bono Giamboni, title: Libro de' vizî e delle virtudi, date: {from: 1260, to: 1292, note: approx}, form: prose, variety: Florentine, tier: T1, flags: [], structure: [work, chapter]}
+  - {id: barberino-reggimento, genre: didactic-allegorical verse, tradition: didactic, author: Francesco da Barberino, title: Reggimento e costumi di donna, date: {from: 1318, to: 1320, note: approx}, form: mixed, variety: Tuscan, tier: T2, flags: [], structure: [work, part]}
+  - {id: cecco-ascoli-acerba, genre: didactic-allegorical verse, tradition: encyclopaedic, author: Cecco d'Ascoli, title: L'Acerba, date: {from: 1320, to: 1327, note: before 1327}, form: verse, variety: Central Italian, tier: T1, flags: [], structure: [work, book, chapter]}
+  - {id: uberti-dittamondo, genre: didactic-allegorical verse, tradition: encyclopaedic, author: Fazio degli Uberti, title: Dittamondo, date: {from: 1345, to: 1367, note: approx}, form: verse, variety: Tuscan, tier: T2, flags: [very_long], structure: [work, book, canto]}
+
+  # --- Dante ------------------------------------------------------------------
+  - {id: dante-vita-nuova, genre: prosimetrum, tradition: Stilnovo, author: Dante Alighieri, title: Vita nuova, date: {from: 1292, to: 1295, note: approx}, form: prosimetrum, variety: Florentine, tier: T1, flags: [partial], structure: [work, chapter, part]}
+  - {id: dante-rime, genre: lyric verse, tradition: Stilnovo, author: Dante Alighieri, title: Rime, date: {from: 1283, to: 1307, note: approx}, form: verse, variety: Florentine, tier: T1, flags: [editorial_collection], structure: [work, poem]}
+  - {id: dante-convivio, genre: doctrinal prose, tradition: philosophical, author: Dante Alighieri, title: Convivio, date: {from: 1304, to: 1307, note: approx}, form: prose, variety: Florentine, tier: T1, flags: [contains_verse], structure: [work, trattato, chapter]}
+  - {id: dante-commedia, genre: narrative-allegorical verse, tradition: allegorical, author: Dante Alighieri, title: Commedia, date: {from: 1306, to: 1321, note: approx}, form: verse, variety: Florentine, tier: T1, flags: [], structure: [work, cantica, canto]}
+
+  # --- Petrarca ---------------------------------------------------------------
+  - {id: petrarca-rvf, genre: lyric verse, tradition: Petrarchan, author: Francesco Petrarca, title: Rerum vulgarium fragmenta, date: {from: 1336, to: 1374, note: approx}, form: verse, variety: Tuscan, tier: T1, flags: [], structure: [work, poem]}
+  - {id: petrarca-triumphi, genre: narrative-allegorical verse, tradition: allegorical, author: Francesco Petrarca, title: Triumphi, date: {from: 1351, to: 1374, note: approx}, form: verse, variety: Tuscan, tier: T1, flags: [], structure: [work, triumphus, capitolo]}
+
+  # --- Boccaccio --------------------------------------------------------------
+  - {id: boccaccio-filostrato, genre: narrative verse, tradition: ottava narrative, author: Giovanni Boccaccio, title: Filostrato, date: {from: 1335, to: 1335, note: approx}, form: verse, variety: Florentine, tier: T1, flags: [], structure: [work, part]}
+  - {id: boccaccio-teseida, genre: narrative verse, tradition: ottava narrative, author: Giovanni Boccaccio, title: Teseida delle nozze d'Emilia, date: {from: 1339, to: 1341, note: approx}, form: verse, variety: Florentine, tier: T1, flags: [], structure: [work, book]}
+  - {id: boccaccio-fiammetta, genre: narrative prose, tradition: elegiac romance, author: Giovanni Boccaccio, title: Elegia di Madonna Fiammetta, date: {from: 1343, to: 1344, note: approx}, form: prose, variety: Florentine, tier: T1, flags: [], structure: [work, chapter]}
+  - {id: boccaccio-decameron, genre: narrative prose, tradition: novella, author: Giovanni Boccaccio, title: Decameron, date: {from: 1349, to: 1353, note: approx}, form: prose, variety: Florentine, tier: T1, flags: [very_long], structure: [work, giornata, novella]}
+
+  # --- Narrative prose and novellas -------------------------------------------
+  - {id: novellino, genre: narrative prose, tradition: novella, author: Anonymous, title: Novellino, date: {from: 1280, to: 1300, note: approx}, form: prose, variety: Florentine, tier: T1, flags: [], structure: [work, novella]}
+  - {id: polo-milione-tuscan, genre: travel prose, tradition: travel, author: Marco Polo / Rustichello da Pisa, title: Il Milione (Tuscan version), date: {from: 1300, to: 1320, note: Tuscan version; Franco-Italian original 1298}, form: prose, variety: Tuscan, tier: T1, flags: [translation], structure: [work, chapter]}
+  - {id: sacchetti-trecentonovelle, genre: narrative prose, tradition: novella, author: Franco Sacchetti, title: Trecentonovelle, date: {from: 1392, to: 1400, note: approx}, form: prose, variety: Florentine, tier: T1, flags: [partial_survival], structure: [work, novella]}
+  - {id: sergiovanni-pecorone, genre: narrative prose, tradition: novella, author: Ser Giovanni Fiorentino, title: Il Pecorone, date: {from: 1378, to: 1385, note: begun 1378}, form: prose, variety: Florentine, tier: T2, flags: [], structure: [work, giornata, novella]}
+  - {id: sercambi-novelle, genre: narrative prose, tradition: novella, author: Giovanni Sercambi, title: Novelle, date: {from: 1390, to: 1400, note: approx}, form: prose, variety: Lucchese, tier: T2, flags: [], structure: [work, novella]}
+  - {id: pucci-centiloquio, genre: narrative verse, tradition: historical verse, author: Antonio Pucci, title: Centiloquio, date: {from: 1373, to: 1388, note: approx}, form: verse, variety: Florentine, tier: T2, flags: [control_pair:villani-nuova-cronica], structure: [work, canto]}
+
+  # --- Chronicles and history -------------------------------------------------
+  - {id: compagni-cronica, genre: historiography, tradition: chronicle, author: Dino Compagni, title: Cronica delle cose occorrenti ne' tempi suoi, date: {from: 1310, to: 1312, note: approx}, form: prose, variety: Florentine, tier: T1, flags: [], structure: [work, book, chapter]}
+  - {id: villani-nuova-cronica, genre: historiography, tradition: chronicle, author: Giovanni Villani, title: Nuova Cronica, date: {from: 1322, to: 1348, note: approx}, form: prose, variety: Florentine, tier: T1, flags: [very_long], structure: [work, book, chapter]}
+  - {id: anonimo-romano-cronica, genre: historiography, tradition: chronicle, author: Anonimo Romano, title: Cronica, date: {from: 1357, to: 1360, note: approx}, form: prose, variety: Roman, tier: T1, flags: [partial], structure: [work, chapter]}
+
+  # --- Devotional and moral prose -------------------------------------------
+  - {id: cavalca-vite-padri, genre: devotional prose, tradition: hagiography, author: Domenico Cavalca, title: Vite dei Santi Padri, date: {from: 1320, to: 1342, note: approx}, form: prose, variety: Pisan/Tuscan, tier: T2, flags: [translation], structure: [work, part, chapter]}
+  - {id: passavanti-specchio, genre: devotional prose, tradition: preaching, author: Jacopo Passavanti, title: Specchio di vera penitenza, date: {from: 1354, to: 1355, note: approx}, form: prose, variety: Florentine, tier: T1, flags: [partial], structure: [work, distinzione, chapter]}
+  - {id: fioretti, genre: devotional prose, tradition: hagiography, author: Anonymous, title: Fioretti di San Francesco, date: {from: 1370, to: 1390, note: approx}, form: prose, variety: Tuscan, tier: T1, flags: [derived_from_latin], structure: [work, chapter]}
+  - {id: caterina-lettere, genre: devotional prose, tradition: mystical, author: Caterina da Siena, title: Libro della divina dottrina (Dialogo), date: {from: 1370, to: 1380, note: approx}, form: prose, variety: Sienese, tier: T1, flags: [selection, woman_author], structure: [work, letter]}
+  - {id: certaldo-buoni-costumi, genre: doctrinal prose, tradition: moral-mercantile, author: Paolo da Certaldo, title: Libro di buoni costumi, date: {from: 1360, to: 1370, note: approx}, form: prose, variety: Florentine, tier: T2, flags: [], structure: [work, chapter]}
+
+# Defaults applied to every work until Phase 2 fills them in:
+defaults:
+  edition: {editor: null, year: null, title: null}
+  source: {name: null, url: null}
+  licence: {transcription: null, edition_note: null}
+  redistribution: null
+  completeness: null
+  acquisition: {status: unverified, notes: null}
+
+# Deliberate omissions are documented in docs/PHASE1_PROPOSAL.md §2.3.
